@@ -28,8 +28,9 @@ TEST_FIT_PATTERN = re.compile(
 SEED_PATTERN = re.compile(
     r"(random_state\s*=|np\.random\.seed|np\.random\.default_rng|"
     r"random\.seed|torch\.manual_seed|torch\.cuda\.manual_seed|"
-    r"tf\.random\.set_seed|keras\.utils\.set_random_seed)"
+    r"set_seed\s*\(|tf\.random\.set_seed|keras\.utils\.set_random_seed)"
 )
+STARTER_CELL_PATTERN = re.compile(r"^\s*#\s*Your code here\b", re.MULTILINE | re.IGNORECASE)
 STOCHASTIC_PATTERN = re.compile(
     r"\b(train_test_split|KFold|StratifiedKFold|RandomForest|GradientBoosting|"
     r"SGDClassifier|SGDRegressor|MLPClassifier|MLPRegressor|KMeans|TSNE|UMAP|"
@@ -80,6 +81,7 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
 
     exec_counts: List[Tuple[int, int]] = []
     unexecuted_cells: List[int] = []
+    starter_cells: List[int] = []
     has_any_seed = False
     uses_stochastic = False
     first_split_cell = None
@@ -94,7 +96,10 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
         loc = f"Code Cell #{idx}"
         ec = cell.get("execution_count")
         if ec is None:
-            unexecuted_cells.append(idx)
+            if STARTER_CELL_PATTERN.search(code):
+                starter_cells.append(idx)
+            else:
+                unexecuted_cells.append(idx)
         elif isinstance(ec, int):
             exec_counts.append((idx, ec))
 
@@ -103,9 +108,10 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
         if STOCHASTIC_PATTERN.search(code):
             uses_stochastic = True
 
-        # Detect train_test_split(...) calls vs preprocessor .fit_transform(...)
+        # Detect train_test_split(...) calls vs preprocessor .fit/.fit_transform(...)
         split_match = SPLIT_CALL_PATTERN.search(code)
-        fit_pos = code.find(".fit_transform(")
+        fit_match = re.search(r"\.fit(?:_transform)?\s*\(", code)
+        fit_pos = fit_match.start() if fit_match else -1
         has_preproc = bool(PREPROCESSOR_PATTERN.search(code)) and "Pipeline" not in code
 
         if split_match and first_split_cell is None:
@@ -162,7 +168,8 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
             findings.append((
                 "INFO",
                 loc,
-                f"Large saved cell output ({out_size // 1024} KB). Consider clearing outputs or using `nbstripout` before committing.",
+                f"Large saved cell output ({out_size // 1024} KB). Review whether it can be simplified. "
+                "This course commits executed notebooks, so do not strip required outputs.",
             ))
 
     # Execution order check
@@ -193,6 +200,16 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
             f"{len(unexecuted_cells)} non-empty code cell(s) have no execution count ({sample}{suffix}).",
         ))
 
+    if starter_cells:
+        sample = ", ".join(f"#{i}" for i in starter_cells[:6])
+        suffix = "..." if len(starter_cells) > 6 else ""
+        findings.append((
+            "INFO",
+            "Starter Cells",
+            f"{len(starter_cells)} intentional `# Your code here` starter cell(s) left unexecuted for the learner "
+            f"({sample}{suffix}).",
+        ))
+
     # Pre-split preprocessing leakage check
     if first_split_cell is not None and pre_split_fit_cells:
         cells_str = ", ".join(f"#{i}" for i in pre_split_fit_cells)
@@ -214,7 +231,8 @@ def audit_notebook(nb_path: Path) -> List[Tuple[str, str, str]]:
         findings.append((
             "INFO",
             "Git Hygiene",
-            f"Total saved outputs are {total_output_bytes // 1024} KB. Strip outputs before committing to keep Git diffs clean.",
+            f"Total saved outputs are {total_output_bytes // 1024} KB. Review large outputs; "
+            "this course requires executed outputs, so do not strip them automatically.",
         ))
 
     return findings

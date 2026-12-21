@@ -19,10 +19,12 @@ Always define a short symbolic legend at the top of a trace so dimensions carry 
 
 - **Tabular / Scikit-Learn:** `N` = samples, `F` = features, `K` = classes
 - **Images (PyTorch / NCHW):** `B` = batch, `C` = channels, `H` = height, `W` = width
-- **Images (TensorFlow / NHWC):** `B` = batch, `H` = height, `W` = width, `C` = channels
-- **Sequences / LLMs:** `B` = batch, `T` = sequence length, `D` = model dim (`d_model`), `H` = num heads, `Dh` = head dim (`D // H`), `V` = vocab size
+- **Images (TensorFlow / NHWC, only if the learner uses it):** `B` = batch, `H` = height, `W` = width, `C` = channels
+- **Sequences / LLMs:** `B` = batch, `T` = sequence length, `C` = embedding/model width (some lessons call it `D` or `d_model`), `H` = num heads, `Dh` = head dim (`C // H`), `V` = vocab size
 
-When concrete numbers are available in the notebook, show both symbolic and concrete shapes: `(B, T, D) = (32, 128, 768)`.
+Always prefer the notebook's own letters, and define them first. When concrete numbers are available, show both symbolic and concrete shapes: `(B, T, C) = (32, 128, 768)`.
+
+This course is PyTorch-first: use `show_tensor(name, t)` from `from_scratch_lib.common` when you want shape, dtype, and device in one line, and mention `DEVICE = get_device()` when placement matters.
 
 ## Workflow
 
@@ -30,8 +32,8 @@ When concrete numbers are available in the notebook, show both symbolic and conc
 Trace every variable assignment and operation in order:
 
 ```text
-Input x             : (B, T, D)         = (4, 16, 64)
-  ├─ W_q(x)         : (B, T, D)         = (4, 16, 64)
+Input x             : (B, T, C)         = (4, 16, 64)
+  ├─ W_q(x)         : (B, T, C)         = (4, 16, 64)
   ├─ view/reshape   : (B, T, H, Dh)     = (4, 16, 8, 8)
   ├─ transpose(1,2) : (B, H, T, Dh)     = (4, 8, 16, 8)   <-- Q
   ├─ Q @ K.T        : (B, H, T, T)      = (4, 8, 16, 16)  <-- attention scores
@@ -53,6 +55,8 @@ Flag these common silent traps immediately:
 - `np.mean(arr)` missing `axis=...` or `keepdims=True`, collapsing the array to a scalar or dropping a broadcastable axis.
 - `view()` vs `transpose().contiguous().view()` scrambling spatial/temporal ordering even when the output shape looks right.
 - `squeeze()` without an explicit axis argument dropping the batch dimension when `batch_size == 1`.
+- In this course's attention lessons: `transpose(1, 2)` on `(B, T, H, Dh)` must be followed by `.contiguous()` before `.view()` merges heads, and unbatched inputs need `.unsqueeze(0)`.
+- In pretraining/classification: `.flatten(0, 1)` merges `(B, T, V)` into `(B*T, V)` for cross-entropy, while logits and labels must keep aligned batch/sequence axes.
 
 ### Step 3 — Provide Clean Inline Shape Comments
 When annotating a learner's code cell, append concise right-aligned shape comments without altering their logic unless asked:
@@ -70,3 +74,6 @@ For complex multi-step cells, suggest 1–2 `assert` lines the learner can drop 
 ```python
 assert scores.shape == (B, H, T, T), f"Expected {(B, H, T, T)}, got {scores.shape}"
 ```
+
+### Step 5 — Optional Visual Aid
+When a shape flow is the heart of the lesson, suggest a compact visual: label each tensor axis in a small table, or draw annotated blocks/heatmaps with matplotlib (for example, showing `(B, T, T)` attention scores after the head transpose). Keep it static, offline, deterministic, and close the figure with `plt.close(fig)`.

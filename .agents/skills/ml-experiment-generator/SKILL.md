@@ -42,6 +42,9 @@ Use the **Predict -> Run -> Debrief** loop so the learner commits to a hypothesi
 
 ## Safety & Ergonomics Rules
 
-1. **Never mutate upstream notebook variables.** Always use fresh variable names (`clf_exp`, `X_scaled_exp`, `clone(...)`, or `.copy()`) so the learner does not break later cells in the tutorial.
-2. **Keep runtime fast.** Every experiment must run in seconds on CPU/local GPU; subsample or cap epochs if the base cell is slow.
+1. **Never mutate upstream notebook variables.** Always use fresh variable names (`clf_exp`, `X_scaled_exp`, `clone(...)`, or `.copy()`) so the learner does not break later cells in the tutorial. Work in a scratch cell or a copy of the notebook; never overwrite a committed course notebook as part of an experiment.
+2. **Keep runtime fast.** Every experiment must run in seconds on CPU; subsample or cap epochs if the base cell is slow. Keep the full experiment comfortably inside the course's 60-second notebook budget.
 3. **Hold back the takeaway until they run it.** Put the spoiler explanation in a collapsed mental step or offer to debrief *after* the learner reports what happened vs. what they predicted.
+4. **Stay offline and deterministic.** Do not add downloads, API keys, or new dependencies. Use the course setup's `set_seed(123)`, `DEVICE = get_device()`, and `get_artifacts_dir()` when saving anything. If a fixture is needed, keep it tiny and deterministic.
+5. **Follow the course's PyTorch-first, CPU-friendly style.** Prefer the notebooks' existing variables and `FAST_DEMO` configuration. Do not touch `books/`, governance files, or other tasks' files, and keep all prose original.
+6. **When an experiment produces a figure, make it readable.** Give it a title and labelled axes, close it with `plt.close(fig)`, and ask the learner to predict the plot shape before running.
