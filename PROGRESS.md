@@ -7,8 +7,8 @@
 | Metric | Value |
 | :--- | :--- |
 | Total tasks | 50 |
-| Done | 46 (92.0%) |
-| Ready to author | 4 |
+| Done | 50 (100.0%) |
+| Ready to author | 0 |
 | In progress | 0 |
 | In review | 0 |
 | Ready to integrate | 0 |
@@ -19,8 +19,7 @@
 
 | Status | Count |
 | :--- | ---: |
-| `queued` | 4 |
-| `done` | 46 |
+| `done` | 50 |
 
 ## Waves
 
@@ -33,12 +32,12 @@
 | 5 | 5 | 5 | 0 | 0 |
 | 6 | 2 | 2 | 0 | 0 |
 | 7 | 6 | 6 | 0 | 0 |
-| 8 | 4 | 3 | 0 | 0 |
-| 9 | 4 | 3 | 0 | 0 |
+| 8 | 4 | 4 | 0 | 0 |
+| 9 | 4 | 4 | 0 | 0 |
 | 10 | 2 | 2 | 0 | 0 |
 | 11 | 2 | 2 | 0 | 0 |
-| 12 | 5 | 4 | 0 | 0 |
-| 13 | 5 | 4 | 0 | 0 |
+| 12 | 5 | 5 | 0 | 0 |
+| 13 | 5 | 5 | 0 | 0 |
 | 14 | 4 | 4 | 0 | 0 |
 
 ## M1 — Learning from Data
@@ -73,7 +72,7 @@
 | `m04_01_autoencoders_vaes` | M4.1 Autoencoders and Variational Autoencoders | 7 | `done` | [m04_01_autoencoders_vaes.ipynb](04_representation/m04_01_autoencoders_vaes.ipynb) | 3/3 | 372.0s |
 | `m04_03_self_supervised` | M4.3 Self-Supervised Representation Learning | 7 | `done` | [m04_03_self_supervised.ipynb](04_representation/m04_03_self_supervised.ipynb) | 2/2 | 13.8s |
 | `m04_02_unet_segmentation` | M4.2 U-Nets and Semantic Segmentation | 8 | `done` | [m04_02_unet_segmentation.ipynb](04_representation/m04_02_unet_segmentation.ipynb) | 3/3 | 9.8s |
-| `m04_04_wae_anomaly_detection` | M4.4 Wasserstein Autoencoders and Anomaly Detection | 8 | `queued` | [m04_04_wae_anomaly_detection.ipynb](04_representation/m04_04_wae_anomaly_detection.ipynb) | 0/2 | - |
+| `m04_04_wae_anomaly_detection` | M4.4 Wasserstein Autoencoders and Anomaly Detection | 8 | `done` | [m04_04_wae_anomaly_detection.ipynb](04_representation/m04_04_wae_anomaly_detection.ipynb) | 1/2 | 12.9s |
 
 ## M5 — Sequence Models and Attention
 
@@ -114,7 +113,7 @@
 | `m08_01_gans` | M8.1 Generative Adversarial Networks | 7 | `done` | [m08_01_gans.ipynb](08_generative/m08_01_gans.ipynb) | 2/2 | 25.5s |
 | `m08_02_diffusion` | M8.2 Diffusion Models | 8 | `done` | [m08_02_diffusion.ipynb](08_generative/m08_02_diffusion.ipynb) | 3/3 | 42.9s |
 | `m08_03_text_to_image` | M8.3 Conditioning Diffusion on Text | 9 | `done` | [m08_03_text_to_image.ipynb](08_generative/m08_03_text_to_image.ipynb) | 1/2 | 28.5s |
-| `m08_04_image_translation_gans` | M8.4 Image-to-Image Translation: Pix2Pix and CycleGAN | 9 | `queued` | [m08_04_image_translation_gans.ipynb](08_generative/m08_04_image_translation_gans.ipynb) | 0/2 | - |
+| `m08_04_image_translation_gans` | M8.4 Image-to-Image Translation: Pix2Pix and CycleGAN | 9 | `done` | [m08_04_image_translation_gans.ipynb](08_generative/m08_04_image_translation_gans.ipynb) | 1/2 | 17.3s |
 
 ## M9 — Reinforcement Learning and Reasoning Models
 
@@ -125,7 +124,7 @@
 | `m09_02_dqn` | M9.2 Deep Q-Networks | 5 | `done` | [m09_02_dqn.ipynb](09_reasoning_rl/m09_02_dqn.ipynb) | 3/3 | 423.0s |
 | `m09_04_inference_scaling` | M9.4 Inference-Time Scaling | 12 | `done` | [m09_04_inference_scaling.ipynb](09_reasoning_rl/m09_04_inference_scaling.ipynb) | 3/3 | 307.0s |
 | `m09_05_logprob_refinement` | M9.5 Log Probabilities and Self-Refinement | 12 | `done` | [m09_05_logprob_refinement.ipynb](09_reasoning_rl/m09_05_logprob_refinement.ipynb) | 2/2 | 8.1s |
-| `m09_09_llm_evaluation` | M9.9 Evaluating LLMs: Benchmarks, Elo, and Judges | 12 | `queued` | [m09_09_llm_evaluation.ipynb](09_reasoning_rl/m09_09_llm_evaluation.ipynb) | 0/2 | - |
+| `m09_09_llm_evaluation` | M9.9 Evaluating LLMs: Benchmarks, Elo, and Judges | 12 | `done` | [m09_09_llm_evaluation.ipynb](09_reasoning_rl/m09_09_llm_evaluation.ipynb) | 1/2 | 7.8s |
 | `m09_06_grpo` | M9.6 RLVR with GRPO | 13 | `done` | [m09_06_grpo.ipynb](09_reasoning_rl/m09_06_grpo.ipynb) | 2/2 | 9.2s |
 | `m09_08_distillation` | M9.8 Reasoning Distillation | 13 | `done` | [m09_08_distillation.ipynb](09_reasoning_rl/m09_08_distillation.ipynb) | 2/2 | 503.0s |
 | `m09_07_grpo_stabilization` | M9.7 Stabilizing GRPO | 14 | `done` | [m09_07_grpo_stabilization.ipynb](09_reasoning_rl/m09_07_grpo_stabilization.ipynb) | 3/3 | 10.7s |
@@ -136,7 +135,7 @@
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: |
 | `m10_01_kv_cache_compile` | M10.1 KV Caching and torch.compile | 12 | `done` | [m10_01_kv_cache_compile.ipynb](10_deployment/m10_01_kv_cache_compile.ipynb) | 2/2 | 12.3s |
 | `m10_02_batching_throughput` | M10.2 Batching and Throughput | 13 | `done` | [m10_02_batching_throughput.ipynb](10_deployment/m10_02_batching_throughput.ipynb) | 1/2 | 7.0s |
-| `m10_04_scaling_larger_llms` | M10.4 Scaling Up: Larger LLMs and Memory Budgets | 13 | `queued` | [m10_04_scaling_larger_llms.ipynb](10_deployment/m10_04_scaling_larger_llms.ipynb) | 0/2 | - |
+| `m10_04_scaling_larger_llms` | M10.4 Scaling Up: Larger LLMs and Memory Budgets | 13 | `done` | [m10_04_scaling_larger_llms.ipynb](10_deployment/m10_04_scaling_larger_llms.ipynb) | 1/2 | 7.1s |
 | `m10_03_chat_capstone` | M10.3 Chat Interface and Capstone | 14 | `done` | [m10_03_chat_capstone.ipynb](10_deployment/m10_03_chat_capstone.ipynb) | 2/2 | 18.5s |
 
 ## M11 — Electives

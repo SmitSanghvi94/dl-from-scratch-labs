@@ -6,7 +6,7 @@
   "book": "dl",
   "wave": 8,
   "priority": 28,
-  "status": "queued",
+  "status": "done",
   "depends_on": [
     "m04_01_autoencoders_vaes"
   ],
@@ -39,13 +39,61 @@
   "needs_human": false,
   "claimed_by": null,
   "claimed_at": null,
-  "author_history": [],
-  "attempts": 0,
+  "author_history": [
+    "author-taskboard-completion"
+  ],
+  "attempts": 1,
   "max_attempts": 2,
-  "last_verified_cmd": null,
-  "last_duration_sec": null,
-  "review_report": null,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 12.9,
+  "review_report": "tasks/reviews/m04_04_wae_anomaly_detection.md",
   "request_file": null,
-  "history": [],
-  "updated_at": "2026-12-19T07:24:41Z"
+  "history": [
+    {
+      "ts": "2026-12-21T11:00:10Z",
+      "agent": "author-taskboard-completion",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-21T11:00:10Z",
+      "agent": "author-taskboard-completion",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_04_wae_anomaly_detection.ipynb --device cpu --timeout 60",
+      "duration_sec": 12.9
+    },
+    {
+      "ts": "2026-12-21T11:00:16Z",
+      "agent": "qa-taskboard-completion",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-21T11:00:16Z",
+      "agent": "qa-taskboard-completion",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 12.9,
+      "review_report": "tasks/reviews/m04_04_wae_anomaly_detection.md"
+    },
+    {
+      "ts": "2026-12-21T11:00:22Z",
+      "agent": "integrator-taskboard-completion",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-21T11:00:22Z",
+      "agent": "integrator-taskboard-completion",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-21T11:00:22Z"
 }
