@@ -1,0 +1,104 @@
+{
+  "id": "m06_04_gpt_architecture",
+  "title": "M6.4 Decoder-Only GPT",
+  "part": "course",
+  "module": "M6",
+  "book": "book1",
+  "wave": 9,
+  "priority": 38,
+  "status": "done",
+  "depends_on": [
+    "m06_02_transformer_block",
+    "m07_01_tokenization"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 139,
+  "page_end": 172,
+  "printed_pages": "117-150",
+  "source_refs": [],
+  "notebook_path": "06_transformers/m06_04_gpt_architecture.ipynb",
+  "owned_files": [
+    "06_transformers/m06_04_gpt_architecture.ipynb",
+    "src/from_scratch_lib/book1/gpt.py",
+    "tests/book1/test_gpt.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/gpt.py",
+  "test_file": "tests/book1/test_gpt.py",
+  "owned_gap_apis": [
+    "nn.ModuleList",
+    "weight tying",
+    ".unsqueeze(0)",
+    ".tolist()"
+  ],
+  "referenced_gap_apis": [
+    "nn.Embedding",
+    "torch.argmax"
+  ],
+  "required_lessons": [
+    "6.12 Decoder-only GPT: architecture and shapes",
+    "6.13 Token and positional embeddings",
+    "6.14 Weight tying and parameter budgeting",
+    "6.15 Generating text from an untrained GPT"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf20-m06_04_gpt_architecture"
+  ],
+  "attempts": 1,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 6.2,
+  "review_report": "tasks/reviews/m06_04_gpt_architecture.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T22:33:31Z",
+      "agent": "author-wf20-m06_04_gpt_architecture",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:50:08Z",
+      "agent": "author-wf20-m06_04_gpt_architecture",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_04_gpt_architecture.ipynb --device cpu",
+      "duration_sec": 9.0
+    },
+    {
+      "ts": "2026-12-12T23:16:04Z",
+      "agent": "qa-m06-04",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T23:22:41Z",
+      "agent": "qa-m06-04",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 6.2,
+      "review_report": "tasks/reviews/m06_04_gpt_architecture.md"
+    },
+    {
+      "ts": "2026-12-12T23:23:14Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T23:23:42Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

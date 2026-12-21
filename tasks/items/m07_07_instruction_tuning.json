@@ -1,0 +1,138 @@
+{
+  "id": "m07_07_instruction_tuning",
+  "title": "M7.7 Instruction Tuning and Dynamic Batching",
+  "part": "course",
+  "module": "M7",
+  "book": "book1",
+  "wave": 14,
+  "priority": 16,
+  "status": "done",
+  "depends_on": [
+    "m07_06_classification_finetuning"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 226,
+  "page_end": 271,
+  "printed_pages": "204-249",
+  "source_refs": [],
+  "notebook_path": "07_llm_pipeline/m07_07_instruction_tuning.ipynb",
+  "owned_files": [
+    "07_llm_pipeline/m07_07_instruction_tuning.ipynb",
+    "src/from_scratch_lib/book1/instruction.py",
+    "tests/book1/test_instruction.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/instruction.py",
+  "test_file": "tests/book1/test_instruction.py",
+  "owned_gap_apis": [
+    "functools.partial",
+    "custom collate_fn",
+    "torch.nonzero",
+    "F.cross_entropy(ignore_index=-100)",
+    "dynamic padding"
+  ],
+  "referenced_gap_apis": [
+    "DataLoader",
+    "F.cross_entropy"
+  ],
+  "required_lessons": [
+    "7.22 Instruction tuning and data formatting",
+    "7.23 Dynamic padding with a custom collate function",
+    "7.24 Masking prompt tokens",
+    "7.25 Instruction fine-tuning and response extraction"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf30-m07_07_instruction_tuning",
+    "author-fix-m07-07"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 13.5,
+  "review_report": "tasks/reviews/m07_07_instruction_tuning.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-14T08:48:26Z",
+      "agent": "author-wf30-m07_07_instruction_tuning",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T09:37:38Z",
+      "agent": "author-wf30-m07_07_instruction_tuning",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_07_instruction_tuning.ipynb --device cpu",
+      "duration_sec": 9.0
+    },
+    {
+      "ts": "2026-12-14T09:43:31Z",
+      "agent": "qa-wf30-m07_07_instruction_tuning",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T09:52:03Z",
+      "agent": "qa-wf30-m07_07_instruction_tuning",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (9/10): rubric-5 — cell 29 says 'the first batch ... is 54 wide' but stdout is batch 0=(4,46), batch 1=(4,54); cell 39 says masked targets[0] predicts token 2 but lane 0 targets token 1 (token 2 is graded at lane 1). Reword both walkthrough sentences; no code change needed.",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 9.7,
+      "review_report": "tasks/reviews/m07_07_instruction_tuning.md"
+    },
+    {
+      "ts": "2026-12-14T09:58:07Z",
+      "agent": "author-fix-m07-07",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T10:03:05Z",
+      "agent": "author-fix-m07-07",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author fix after QA; nb_tool execute 07_llm_pipeline/m07_07_instruction_tuning.ipynb --device cpu",
+      "duration_sec": 10.6
+    },
+    {
+      "ts": "2026-12-14T10:05:34Z",
+      "agent": "qa-m07-07-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T10:16:48Z",
+      "agent": "qa-m07-07-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "note": "QA PASS 10/10 (attempt 2): attempt-1 F1 (cell 29 batch widths/longest sequence) and F2 (cell 39 lane/target alignment) fixed and re-measured against fresh stdout; 13.5s CPU run, 0 tracebacks, ruff clean, 61 pytest passed",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 13.5,
+      "review_report": "tasks/reviews/m07_07_instruction_tuning.md"
+    },
+    {
+      "ts": "2026-12-14T10:17:12Z",
+      "agent": "agent-200",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T10:19:10Z",
+      "agent": "agent-200",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

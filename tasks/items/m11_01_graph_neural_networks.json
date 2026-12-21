@@ -1,0 +1,178 @@
+{
+  "id": "m11_01_graph_neural_networks",
+  "title": "M11.1 Graph Neural Networks",
+  "part": "course",
+  "module": "M11",
+  "book": "dl",
+  "wave": 7,
+  "priority": 70,
+  "status": "done",
+  "depends_on": [
+    "m03_02_cnn_classification"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 506,
+  "page_end": 558,
+  "printed_pages": "476-528",
+  "source_refs": [],
+  "notebook_path": "11_electives/m11_01_graph_neural_networks.ipynb",
+  "owned_files": [
+    "11_electives/m11_01_graph_neural_networks.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "graph convolution",
+    "message passing"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear",
+    "torch.zeros"
+  ],
+  "required_lessons": [
+    "11.1 Graphs as data",
+    "11.2 Graph convolutions",
+    "11.3 Message passing",
+    "11.4 Predicting molecular properties"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf21-m11_01_graph_neural_networks",
+    "author-wf23-m11_01_graph_neural_networks",
+    "author-recheck-m11-01"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 452.0,
+  "review_report": "tasks/reviews/m11_01_graph_neural_networks.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T23:24:14Z",
+      "agent": "author-wf21-m11_01_graph_neural_networks",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T23:38:17Z",
+      "agent": "author-wf21-m11_01_graph_neural_networks",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 11_electives/m11_01_graph_neural_networks.ipynb --device cpu",
+      "duration_sec": 9.5
+    },
+    {
+      "ts": "2026-12-12T23:46:08Z",
+      "agent": "qa-m11-01",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T23:58:44Z",
+      "agent": "qa-m11-01",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5): cell 15 Watch out claims loss turns NaN - re-run at 2/4/10/20/30 unnormalized layers, 20-60 epochs, no NaN (all finite MAE); cell 2 claims set_seed(123) fixes fixture draws - set_seed(999) leaves all quoted numbers identical (fixture seeds are local Generators 0/1234 + torch.manual_seed(123)). All 25+ quoted numbers exact, 5/6 gotchas reproduce, 4/4 solutions exact, runtime 8.5s.",
+      "review_report": "tasks/reviews/m11_01_graph_neural_networks.md"
+    },
+    {
+      "ts": "2026-12-13T00:35:57Z",
+      "agent": "author-wf23-m11_01_graph_neural_networks",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T00:41:24Z",
+      "agent": "author-wf23-m11_01_graph_neural_networks",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 11_electives/m11_01_graph_neural_networks.ipynb --device cpu",
+      "duration_sec": 8.1
+    },
+    {
+      "ts": "2026-12-13T00:51:44Z",
+      "agent": "qa-m11-01-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:00:21Z",
+      "agent": "qa-m11-01-final",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (rubric 5): cell 37 Watch out does not reproduce - all 6 bogus entries lie inside molecule 0's atom block (0 cross-molecule), molecules 1-3 isolated (13/19 atoms degree 0), so 'molecule 2's atoms chemically bonded to molecule 1's' is false and the recommended off-diagonal/graph_ids assertion passes on the buggy A. Prior blockers fixed: cell 15 NaN clause gone, cell 2 seed claim corrected. 20+ quoted numbers exact, 5/6 gotchas reproduce, 4/4 solutions exact, 4/4 lessons, 4/4 details, runtime 11.3s. | auto-blocked: attempts >= max_attempts",
+      "duration_sec": 517.0,
+      "review_report": "tasks/reviews/m11_01_graph_neural_networks.md"
+    },
+    {
+      "ts": "2026-12-13T01:01:06Z",
+      "agent": "dbg-m11-01-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-13T01:04:50Z",
+      "agent": "dbg-m11-01-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed GNN offset gotcha; ready for author/QA recheck",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 11_electives/m11_01_graph_neural_networks.ipynb --device cpu --timeout 60",
+      "duration_sec": 8.3
+    },
+    {
+      "ts": "2026-12-13T01:05:12Z",
+      "agent": "author-recheck-m11-01",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T01:08:16Z",
+      "agent": "author-recheck-m11-01",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 185.0
+    },
+    {
+      "ts": "2026-12-13T01:09:08Z",
+      "agent": "qa-m11-01-final2",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:16:45Z",
+      "agent": "qa-m11-01-final2",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 452.0,
+      "review_report": "tasks/reviews/m11_01_graph_neural_networks.md"
+    },
+    {
+      "ts": "2026-12-13T01:17:07Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T01:17:18Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "m07_05_pretrained_weights",
+  "title": "M7.5 Checkpoints and Real GPT-2 Weights",
+  "part": "course",
+  "module": "M7",
+  "book": "book1",
+  "wave": 12,
+  "priority": 14,
+  "status": "done",
+  "depends_on": [
+    "m07_04_decoding",
+    "m01_03_regression_batches"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 181,
+  "page_end": 190,
+  "printed_pages": "159-168",
+  "source_refs": [],
+  "notebook_path": "07_llm_pipeline/m07_05_pretrained_weights.ipynb",
+  "owned_files": [
+    "07_llm_pipeline/m07_05_pretrained_weights.ipynb",
+    "src/from_scratch_lib/book1/gpt2.py",
+    "tests/book1/test_gpt2.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/gpt2.py",
+  "test_file": "tests/book1/test_gpt2.py",
+  "owned_gap_apis": [
+    "optimizer.state_dict()",
+    "map_location",
+    "huggingface_hub",
+    "nn.Parameter(torch.tensor(...))"
+  ],
+  "referenced_gap_apis": [
+    "state_dict",
+    "safetensors.torch"
+  ],
+  "required_lessons": [
+    "7.15 Checkpointing a full training state",
+    "7.16 Loading GPT-2 weights",
+    "7.17 Verifying a pretrained model"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf25-m07_05_pretrained_weights"
+  ],
+  "attempts": 1,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 9.0,
+  "review_report": "tasks/reviews/m07_05_pretrained_weights.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T01:31:03Z",
+      "agent": "author-wf25-m07_05_pretrained_weights",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T01:46:31Z",
+      "agent": "author-wf25-m07_05_pretrained_weights",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_05_pretrained_weights.ipynb --device cpu",
+      "duration_sec": 8.0
+    },
+    {
+      "ts": "2026-12-13T01:59:18Z",
+      "agent": "qa-wf25-m07_05_pretrained_weights",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T02:02:53Z",
+      "agent": "qa-wf25-m07_05_pretrained_weights",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 9.0,
+      "review_report": "tasks/reviews/m07_05_pretrained_weights.md"
+    },
+    {
+      "ts": "2026-12-13T02:09:33Z",
+      "agent": "agent-173",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T02:10:24Z",
+      "agent": "agent-173",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

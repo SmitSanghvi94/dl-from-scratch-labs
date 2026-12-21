@@ -1,0 +1,54 @@
+{
+  "id": "m08_04_image_translation_gans",
+  "title": "M8.4 Image-to-Image Translation: Pix2Pix and CycleGAN",
+  "part": "course",
+  "module": "M8",
+  "book": "dl",
+  "wave": 9,
+  "priority": 48,
+  "status": "queued",
+  "depends_on": [
+    "m08_01_gans",
+    "m04_02_unet_segmentation"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 424,
+  "page_end": 454,
+  "printed_pages": "394-424",
+  "source_refs": [],
+  "notebook_path": "08_generative/m08_04_image_translation_gans.ipynb",
+  "owned_files": [
+    "08_generative/m08_04_image_translation_gans.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "PatchGAN",
+    "cycle-consistency loss",
+    "perceptual loss"
+  ],
+  "referenced_gap_apis": [
+    "nn.BCEWithLogitsLoss",
+    "skip connections",
+    "nn.ConvTranspose2d"
+  ],
+  "required_lessons": [
+    "8.12 Paired image-to-image translation and PatchGAN",
+    "8.13 Feature-space perceptual loss",
+    "8.14 Unpaired translation with CycleGAN",
+    "8.15 Evaluating paired and unpaired translators"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [],
+  "attempts": 0,
+  "max_attempts": 2,
+  "last_verified_cmd": null,
+  "last_duration_sec": null,
+  "review_report": null,
+  "request_file": null,
+  "history": [],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

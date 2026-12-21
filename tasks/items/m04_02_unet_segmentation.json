@@ -1,0 +1,182 @@
+{
+  "id": "m04_02_unet_segmentation",
+  "title": "M4.2 U-Nets and Semantic Segmentation",
+  "part": "course",
+  "module": "M4",
+  "book": "dl",
+  "wave": 8,
+  "priority": 26,
+  "status": "done",
+  "depends_on": [
+    "m04_01_autoencoders_vaes"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 241,
+  "page_end": 280,
+  "printed_pages": "211-250",
+  "source_refs": [],
+  "notebook_path": "04_representation/m04_02_unet_segmentation.ipynb",
+  "owned_files": [
+    "04_representation/m04_02_unet_segmentation.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "F.interpolate",
+    "skip connections",
+    "IoU metric"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d",
+    "nn.ConvTranspose2d"
+  ],
+  "required_lessons": [
+    "4.5 Semantic segmentation with U-Nets",
+    "4.6 Skip connections and multi-scale features",
+    "4.7 Segmentation losses and IoU",
+    "4.8 Counting objects from segmentation masks"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf18-m04_02_unet_segmentation",
+    "author-wf19-m04_02_unet_segmentation",
+    "author-recheck-m04-02"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 9.8,
+  "review_report": "tasks/reviews/m04_02_unet_segmentation.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T21:33:09Z",
+      "agent": "author-wf18-m04_02_unet_segmentation",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T21:51:31Z",
+      "agent": "author-wf18-m04_02_unet_segmentation",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_02_unet_segmentation.ipynb --device cpu",
+      "duration_sec": 8.2
+    },
+    {
+      "ts": "2026-12-12T21:57:13Z",
+      "agent": "qa-wf18-m04_02_unet_segmentation",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:01:51Z",
+      "agent": "qa-wf18-m04_02_unet_segmentation",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (9/10): cell 53 center_of_mass gotcha does not reproduce (scipy returns one combined centre over labels>0, not per-label incl. background); cell 0 missing required 'Previously learned features used' section",
+      "duration_sec": 8.8,
+      "review_report": "tasks/reviews/m04_02_unet_segmentation.md"
+    },
+    {
+      "ts": "2026-12-12T22:06:05Z",
+      "agent": "author-wf19-m04_02_unet_segmentation",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:15:16Z",
+      "agent": "author-wf19-m04_02_unet_segmentation",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_02_unet_segmentation.ipynb --device cpu",
+      "duration_sec": 10.5
+    },
+    {
+      "ts": "2026-12-12T22:15:59Z",
+      "agent": "qa-wf19-m04_02_unet_segmentation",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:47:21Z",
+      "agent": "qa-wf19-m04_02_unet_segmentation",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (9/10): cell 10 walkthrough claims all-zero-logit loss is lower on an imbalanced mask; measured exactly ln(3)=1.0986 for balanced, imbalanced and all-background masks. Fix is one-sentence prose patch (no code change). Prior B1 (cell 53 center_of_mass) and B2 (cell 0 Previously learned features) verified fixed. Else branch FAST_DEMO=False runs end-to-end 239.7s. | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_02_unet_segmentation.ipynb --device cpu --timeout 60",
+      "duration_sec": 9.3,
+      "review_report": "tasks/reviews/m04_02_unet_segmentation.md"
+    },
+    {
+      "ts": "2026-12-12T22:48:57Z",
+      "agent": "dbg-m04-02-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-12T22:51:52Z",
+      "agent": "dbg-m04-02-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed U-Net loss claim; ready for author/QA recheck",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_02_unet_segmentation.ipynb --device cpu --timeout 60",
+      "duration_sec": 10.5
+    },
+    {
+      "ts": "2026-12-12T22:52:15Z",
+      "agent": "author-recheck-m04-02",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:57:00Z",
+      "agent": "author-recheck-m04-02",
+      "from": "in_progress",
+      "to": "review",
+      "note": "Author recheck after Debugger cell-10 fix: independent remeasure gives ln(3)=1.098612 for imbalanced/balanced/all-background masks; corrected prose matches; untrained-head 1.061/1.1967 reproduce; execute 8.9s/21 cells/0 tracebacks; validate PASS; stats 11917 md words (+117 = cell-10 paragraph growth alone); 92 quoted stdout lines + 4 starter solutions match",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 8.9
+    },
+    {
+      "ts": "2026-12-12T22:57:25Z",
+      "agent": "qa-m04-02-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T23:09:57Z",
+      "agent": "qa-m04-02-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 9.8,
+      "review_report": "tasks/reviews/m04_02_unet_segmentation.md"
+    },
+    {
+      "ts": "2026-12-12T23:10:19Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T23:10:29Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

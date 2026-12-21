@@ -1,0 +1,131 @@
+{
+  "id": "m05_02_lstm_seq2seq",
+  "title": "M5.2 LSTM Gates and Sequence-to-Sequence Models",
+  "part": "course",
+  "module": "M5",
+  "book": "dl",
+  "wave": 5,
+  "priority": 31,
+  "status": "done",
+  "depends_on": [
+    "m05_01_rnn_sequences"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 329,
+  "page_end": 354,
+  "printed_pages": "299-324",
+  "source_refs": [],
+  "notebook_path": "05_sequences/m05_02_lstm_seq2seq.ipynb",
+  "owned_files": [
+    "05_sequences/m05_02_lstm_seq2seq.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "nn.LSTM",
+    "nn.GRU",
+    "teacher forcing"
+  ],
+  "referenced_gap_apis": [
+    "nn.RNN",
+    "nn.Embedding"
+  ],
+  "required_lessons": [
+    "5.5 Vanishing and exploding gradients in RNNs",
+    "5.6 LSTM and GRU gates",
+    "5.7 Sequence-to-sequence translation",
+    "5.8 Teacher forcing and inference-time decoding"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf12-m05_02_lstm_seq2seq",
+    "author-wf13-m05_02_lstm_seq2seq"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 672.0,
+  "review_report": "tasks/reviews/m05_02_lstm_seq2seq.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T16:51:52Z",
+      "agent": "author-wf12-m05_02_lstm_seq2seq",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T17:44:54Z",
+      "agent": "author-wf12-m05_02_lstm_seq2seq",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 05_sequences/m05_02_lstm_seq2seq.ipynb --device cpu",
+      "duration_sec": 9.04
+    },
+    {
+      "ts": "2026-12-12T17:47:07Z",
+      "agent": "qa-wf12-m05_02_lstm_seq2seq",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T18:02:39Z",
+      "agent": "qa-wf12-m05_02_lstm_seq2seq",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 4/5/8): cell 26 PyTorch RNN biases are uniform(-1/sqrt(H),1/sqrt(H)), not zero; cell 66 F.cross_entropy ignore_index default is -100, not 0; cell 78 'five 2s after it' measured 4; cell 42 'third pair' measured 4th (in_sentences[3]); cell 4 'four orders' unmeasured/non-reproducing (1.05->6.7x, 1.2->1225x); cells 22/33 ULP magnitudes off 2x; cell 28 10^5/unit not measured; teacher-forcing toy demo (62-63) after first production use (56); else branch frame_width=10 cannot stack the full corpus. Full cell-indexed fixes in tasks/reviews/m05_02_lstm_seq2seq.md",
+      "review_report": "tasks/reviews/m05_02_lstm_seq2seq.md"
+    },
+    {
+      "ts": "2026-12-12T18:14:40Z",
+      "agent": "author-wf13-m05_02_lstm_seq2seq",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T18:45:16Z",
+      "agent": "author-wf13-m05_02_lstm_seq2seq",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 05_sequences/m05_02_lstm_seq2seq.ipynb --device cpu",
+      "duration_sec": 8.2
+    },
+    {
+      "ts": "2026-12-12T18:46:21Z",
+      "agent": "qa-wf13-m05_02_lstm_seq2seq",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T18:57:32Z",
+      "agent": "qa-wf13-m05_02_lstm_seq2seq",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 672.0,
+      "review_report": "tasks/reviews/m05_02_lstm_seq2seq.md"
+    },
+    {
+      "ts": "2026-12-12T18:59:51Z",
+      "agent": "integrator-agent-89",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T19:00:11Z",
+      "agent": "integrator-agent-89",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

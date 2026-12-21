@@ -1,0 +1,181 @@
+{
+  "id": "m09_03_math_verifier",
+  "title": "M9.3 Building a Math Verifier",
+  "part": "course",
+  "module": "M9",
+  "book": "book2",
+  "wave": 2,
+  "priority": 52,
+  "status": "done",
+  "depends_on": [
+    "m01_01_neuron_classification"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 82,
+  "page_end": 118,
+  "printed_pages": "57-93",
+  "source_refs": [],
+  "notebook_path": "09_reasoning_rl/m09_03_math_verifier.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_03_math_verifier.ipynb",
+    "src/from_scratch_lib/book2/verifier.py",
+    "tests/book2/test_verifier.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/verifier.py",
+  "test_file": "tests/book2/test_verifier.py",
+  "owned_gap_apis": [
+    "sympy",
+    "boxed answer extraction",
+    "mathematical equivalence"
+  ],
+  "referenced_gap_apis": [
+    "torch.tensor"
+  ],
+  "required_lessons": [
+    "9.8 Why reasoning needs verification",
+    "9.9 Extracting boxed answers",
+    "9.10 Symbolic equivalence with sympy",
+    "9.11 Grading a math benchmark"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf4-m09_03_math_verifier",
+    "author-wf6-m09_03_math_verifier",
+    "author-recheck-m09-03"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa final execute+validate+offline+all-gotchas",
+  "last_duration_sec": 519.0,
+  "review_report": "tasks/reviews/m09_03_math_verifier.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T09:40:51Z",
+      "agent": "author-wf4-m09_03_math_verifier",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T09:57:27Z",
+      "agent": "author-wf4-m09_03_math_verifier",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_03_math_verifier.ipynb --device cpu",
+      "duration_sec": 6.2
+    },
+    {
+      "ts": "2026-12-12T10:03:46Z",
+      "agent": "qa-wf4-m09_03_math_verifier",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T10:14:49Z",
+      "agent": "qa-wf4-m09_03_math_verifier",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (8/10): rubric 5 - [13] 9-not-10 chars, [32] 5-not-4 leading spaces, [45] simplify diff is +3.33333360913457e-11 not -3.3e-11, [37] 13/4. parses to Float 3.25 not Rational, [53] false f-string/braces rationale; rubric 8 - fixture omits real MATH-500 unique_id key (b2 p.108), [5] 'written once' false. See tasks/reviews/m09_03_math_verifier.md fixes 1-7.",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": -19137.0,
+      "review_report": "tasks/reviews/m09_03_math_verifier.md"
+    },
+    {
+      "ts": "2026-12-12T11:04:33Z",
+      "agent": "author-wf6-m09_03_math_verifier",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T11:17:44Z",
+      "agent": "author-wf6-m09_03_math_verifier",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_03_math_verifier.ipynb --device cpu",
+      "duration_sec": 791.0
+    },
+    {
+      "ts": "2026-12-12T11:18:25Z",
+      "agent": "qa-wf6-m09_03_math_verifier",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T11:31:05Z",
+      "agent": "qa-wf6-m09_03_math_verifier",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (8/10): rubric 5 - [54] 'signals ... inside Jupyter kernels ... not an option' does not reproduce (llm-reasoning-lab kernel runs cells on MainThread; signal.signal accepted). rubric 7 - [46] 'the runner, the naming ... written fresh' is false: 0/16 normalised diffs vs book Listing 3.11 (identical check_1..check_16 names/order; list is printed p.79, not 80). All 7 attempt-1 fixes verified. See tasks/reviews/m09_03_math_verifier.md fixes 1-2. | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 749.0,
+      "review_report": "tasks/reviews/m09_03_math_verifier.md"
+    },
+    {
+      "ts": "2026-12-12T11:34:19Z",
+      "agent": "dbg-m09-03-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-12T11:38:40Z",
+      "agent": "dbg-m09-03-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed verifier precision/fixture claims; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-12T11:39:16Z",
+      "agent": "author-recheck-m09-03",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T11:43:01Z",
+      "agent": "author-recheck-m09-03",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 225.0
+    },
+    {
+      "ts": "2026-12-12T11:43:51Z",
+      "agent": "qa-m09-03-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T11:52:36Z",
+      "agent": "qa-m09-03-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa final execute+validate+offline+all-gotchas",
+      "duration_sec": 519.0,
+      "review_report": "tasks/reviews/m09_03_math_verifier.md"
+    },
+    {
+      "ts": "2026-12-12T12:00:05Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T12:00:53Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

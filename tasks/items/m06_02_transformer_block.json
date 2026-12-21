@@ -1,0 +1,143 @@
+{
+  "id": "m06_02_transformer_block",
+  "title": "M6.2 The Transformer Block and Encoder-Decoders",
+  "part": "course",
+  "module": "M6",
+  "book": "book1",
+  "wave": 8,
+  "priority": 36,
+  "status": "done",
+  "depends_on": [
+    "m06_01_self_attention"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 114,
+  "page_end": 149,
+  "printed_pages": "92-127",
+  "source_refs": [
+    {
+      "book": "dl",
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 372,
+      "page_end": 387,
+      "note": "sentiment transformer project"
+    }
+  ],
+  "notebook_path": "06_transformers/m06_02_transformer_block.ipynb",
+  "owned_files": [
+    "06_transformers/m06_02_transformer_block.ipynb",
+    "src/from_scratch_lib/book1/transformer.py",
+    "tests/book1/test_transformer.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/transformer.py",
+  "test_file": "tests/book1/test_transformer.py",
+  "owned_gap_apis": [
+    "nn.TransformerEncoderLayer",
+    "positional encoding",
+    "encoder-decoder transformer"
+  ],
+  "referenced_gap_apis": [
+    "nn.Dropout",
+    "nn.LayerNorm",
+    "residual connections"
+  ],
+  "required_lessons": [
+    "6.5 The transformer block",
+    "6.6 Positional encodings",
+    "6.7 Encoder-decoder transformers",
+    "6.8 Training a transformer for sentiment analysis"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf18-m06_02_transformer_block",
+    "author-wf19-m06_02_transformer_block"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 8.8,
+  "review_report": "tasks/reviews/m06_02_transformer_block.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T21:33:07Z",
+      "agent": "author-wf18-m06_02_transformer_block",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T21:49:43Z",
+      "agent": "author-wf18-m06_02_transformer_block",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_02_transformer_block.ipynb --device cpu",
+      "duration_sec": 7.5
+    },
+    {
+      "ts": "2026-12-12T21:57:15Z",
+      "agent": "qa-wf18-m06_02_transformer_block",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:04:04Z",
+      "agent": "qa-wf18-m06_02_transformer_block",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: cell 40 else-branch NameError (records unbound) under FAST_DEMO=False; 1 blocking fix + 9 advisories",
+      "duration_sec": 8.8,
+      "review_report": "tasks/reviews/m06_02_transformer_block.md"
+    },
+    {
+      "ts": "2026-12-12T22:06:02Z",
+      "agent": "author-wf19-m06_02_transformer_block",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:13:16Z",
+      "agent": "author-wf19-m06_02_transformer_block",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_02_transformer_block.ipynb --device cpu",
+      "duration_sec": 12.5
+    },
+    {
+      "ts": "2026-12-12T22:15:59Z",
+      "agent": "qa-wf19-m06_02_transformer_block",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:23:08Z",
+      "agent": "qa-wf19-m06_02_transformer_block",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 8.8,
+      "review_report": "tasks/reviews/m06_02_transformer_block.md"
+    },
+    {
+      "ts": "2026-12-12T22:32:08Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T22:32:35Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

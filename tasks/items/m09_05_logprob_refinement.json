@@ -1,0 +1,135 @@
+{
+  "id": "m09_05_logprob_refinement",
+  "title": "M9.5 Log Probabilities and Self-Refinement",
+  "part": "course",
+  "module": "M9",
+  "book": "book2",
+  "wave": 12,
+  "priority": 54,
+  "status": "done",
+  "depends_on": [
+    "m06_06_qwen3_model",
+    "m09_03_math_verifier"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 161,
+  "page_end": 203,
+  "printed_pages": "136-178",
+  "source_refs": [],
+  "notebook_path": "09_reasoning_rl/m09_05_logprob_refinement.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_05_logprob_refinement.ipynb",
+    "src/from_scratch_lib/book2/scoring.py",
+    "tests/book2/test_scoring.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/scoring.py",
+  "test_file": "tests/book2/test_scoring.py",
+  "owned_gap_apis": [
+    "F.log_softmax",
+    "torch.gather",
+    "sequence log-probability",
+    "self-refinement"
+  ],
+  "referenced_gap_apis": [
+    "sympy"
+  ],
+  "required_lessons": [
+    "9.16 Token probabilities and log probabilities",
+    "9.17 Scoring sequences and confidence",
+    "9.18 Self-refinement loops",
+    "9.19 When refinement helps",
+    "9.20 Evaluating inference-time scaling"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf23-m09_05_logprob_refinement",
+    "author-wf24-m09_05_logprob_refinement"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+ruff+pytest+fullmode+127probes+rubric",
+  "last_duration_sec": 8.06,
+  "review_report": "tasks/reviews/m09_05_logprob_refinement.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T00:35:55Z",
+      "agent": "author-wf23-m09_05_logprob_refinement",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T00:57:52Z",
+      "agent": "author-wf23-m09_05_logprob_refinement",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_05_logprob_refinement.ipynb --device cpu",
+      "duration_sec": 9.8
+    },
+    {
+      "ts": "2026-12-13T00:58:15Z",
+      "agent": "qa-wf23-m09_05_logprob_refinement",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:05:45Z",
+      "agent": "qa-wf23-m09_05_logprob_refinement",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: FAST_DEMO=False recorded-assistant collapse (96 rows -> 8 conversations), cell 41 full-mode claim false, cell 55 full-mode table pairs draft with a different text's score; default FAST_DEMO=True path 20/20 numbers, 5/5 solutions, 20/20 gotchas reproduce",
+      "review_report": "tasks/reviews/m09_05_logprob_refinement.md"
+    },
+    {
+      "ts": "2026-12-13T01:09:09Z",
+      "agent": "author-wf24-m09_05_logprob_refinement",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T01:17:10Z",
+      "agent": "author-wf24-m09_05_logprob_refinement",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_05_logprob_refinement.ipynb --device cpu",
+      "duration_sec": 7.6
+    },
+    {
+      "ts": "2026-12-13T01:23:01Z",
+      "agent": "qa-m09-05",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:29:14Z",
+      "agent": "qa-m09-05",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+ruff+pytest+fullmode+127probes+rubric",
+      "duration_sec": 8.06,
+      "review_report": "tasks/reviews/m09_05_logprob_refinement.md"
+    },
+    {
+      "ts": "2026-12-13T01:29:38Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T01:30:21Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

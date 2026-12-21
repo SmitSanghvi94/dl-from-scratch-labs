@@ -1,0 +1,135 @@
+{
+  "id": "m03_02_cnn_classification",
+  "title": "M3.2 Training a CNN on Real Images",
+  "part": "course",
+  "module": "M3",
+  "book": "dl",
+  "wave": 6,
+  "priority": 21,
+  "status": "done",
+  "depends_on": [
+    "m03_01_convolutions",
+    "m02_02_regularization"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 140,
+  "page_end": 174,
+  "printed_pages": "110-144",
+  "source_refs": [],
+  "notebook_path": "03_vision/m03_02_cnn_classification.ipynb",
+  "owned_files": [
+    "03_vision/m03_02_cnn_classification.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "torchvision.transforms",
+    "image dataset pipeline",
+    "nn.AdaptiveAvgPool2d"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d",
+    "DataLoader",
+    "data augmentation"
+  ],
+  "required_lessons": [
+    "3.5 Preparing an image dataset",
+    "3.6 Training a CNN classifier",
+    "3.7 Data augmentation for vision",
+    "3.8 Reading a confusion matrix and per-class metrics"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf10-m03_02_cnn_classification",
+    "author-wf13-m03_02_cnn_classification"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+rubric",
+  "last_duration_sec": 10.7,
+  "review_report": "tasks/reviews/m03_02_cnn_classification.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T13:51:13Z",
+      "agent": "author-wf10-m03_02_cnn_classification",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T14:39:29Z",
+      "agent": "author-wf10-m03_02_cnn_classification",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 03_vision/m03_02_cnn_classification.ipynb --device cpu",
+      "duration_sec": 11.0
+    },
+    {
+      "ts": "2026-12-12T14:40:10Z",
+      "agent": "qa-wf10-m03_02_cnn_classification",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T14:52:23Z",
+      "agent": "qa-wf10-m03_02_cnn_classification",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (8/10): cell 32 flatten/wrong-Linear gotcha does not reproduce (dense_baseline(torch.zeros(2,2352)) -> (2,1), no error); cell 35 named_children labels are indices not attribute names; cells 2/10 claim a FAST_DEMO=False real-dataset path that does not exist in code; cell 43 ln2 comparison wrong; minor cell 2 'five facts' and cell 72 model provenance.",
+      "verified_cmd": "qa execute+validate+read-outputs+gotcha-replay",
+      "duration_sec": 12.2,
+      "review_report": "tasks/reviews/m03_02_cnn_classification.md"
+    },
+    {
+      "ts": "2026-12-12T18:14:34Z",
+      "agent": "author-wf13-m03_02_cnn_classification",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T18:24:50Z",
+      "agent": "author-wf13-m03_02_cnn_classification",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 03_vision/m03_02_cnn_classification.ipynb --device cpu",
+      "duration_sec": 10.9
+    },
+    {
+      "ts": "2026-12-12T18:46:40Z",
+      "agent": "qa-wf13-m03_02_cnn_classification",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T18:56:50Z",
+      "agent": "qa-wf13-m03_02_cnn_classification",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+rubric",
+      "duration_sec": 10.7,
+      "review_report": "tasks/reviews/m03_02_cnn_classification.md"
+    },
+    {
+      "ts": "2026-12-12T18:59:27Z",
+      "agent": "integrator-agent-89",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T18:59:39Z",
+      "agent": "integrator-agent-89",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

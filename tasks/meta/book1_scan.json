@@ -1,0 +1,5209 @@
+{
+  "book_key": "book1",
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "total_physical_pages": 370,
+  "offset_notes": "Uniform offset +22 for the whole body and all appendices: physical_page = printed_page + 22. Verified by reading printed folios at physical pages 23, 39, 72, 114, 150, 191, 226, 273, 311, 322, 335, 344 and 359, which print 1, 17, 50, 92, 128, 169, 204, 251, 289, 300, 313, 322 and 337 (one-page `pages` checks confirmed the matching chapter/appendix heading on each). Front matter (physical 1-22: cover, brief contents, contents, preface, acknowledgments, 'about this book', about the author/cover) carries no printed folios. Appendices A-E and the index (physical 359-370, printed 337-348) use the same +22 offset, so no appendix-specific deviation exists. Physical page 272 is blank (between chapter 7 and appendix A) and is excluded from the chapter 7 range; physical page 370 is the back cover with no folio.",
+  "chapters": [
+    {
+      "id": "ch01",
+      "label": "Chapter 1",
+      "title": "Understanding large language models",
+      "kind": "chapter",
+      "printed_start": 1,
+      "printed_end": 16,
+      "page_start": 23,
+      "page_end": 38,
+      "page_count": 16,
+      "sections": [
+        {
+          "code": "1.1",
+          "title": "What is an LLM?",
+          "page_start": 24,
+          "page_end": 25
+        },
+        {
+          "code": "1.2",
+          "title": "Applications of LLMs",
+          "page_start": 26,
+          "page_end": 26
+        },
+        {
+          "code": "1.3",
+          "title": "Stages of building and using LLMs",
+          "page_start": 27,
+          "page_end": 28
+        },
+        {
+          "code": "1.4",
+          "title": "Introducing the transformer architecture",
+          "page_start": 29,
+          "page_end": 31
+        },
+        {
+          "code": "1.5",
+          "title": "Utilizing large datasets",
+          "page_start": 32,
+          "page_end": 33
+        },
+        {
+          "code": "1.6",
+          "title": "A closer look at the GPT architecture",
+          "page_start": 34,
+          "page_end": 35
+        },
+        {
+          "code": "1.7",
+          "title": "Building a large language model",
+          "page_start": 36,
+          "page_end": 38
+        }
+      ],
+      "exercises_mapped": [],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch01a",
+          "title": "What LLMs are and where they are used",
+          "lesson_topics": [
+            "1.1 What is an LLM?",
+            "1.2 Applications of LLMs",
+            "1.3 Stages of building and using LLMs"
+          ],
+          "page_start": 23,
+          "page_end": 28
+        },
+        {
+          "prefix": "b1_ch01b",
+          "title": "The transformer recipe and the data it eats",
+          "lesson_topics": [
+            "1.4 Introducing the transformer architecture",
+            "1.5 Utilizing large datasets",
+            "pretraining vs fine-tuning stages"
+          ],
+          "page_start": 29,
+          "page_end": 33
+        },
+        {
+          "prefix": "b1_ch01c",
+          "title": "Inside the GPT architecture and the build plan",
+          "lesson_topics": [
+            "1.6 A closer look at the GPT architecture",
+            "1.7 Building a large language model"
+          ],
+          "page_start": 34,
+          "page_end": 38
+        }
+      ],
+      "requires_fast_demo_hint": false,
+      "heavy_resources_hint": []
+    },
+    {
+      "id": "ch02",
+      "label": "Chapter 2",
+      "title": "Working with text data",
+      "kind": "chapter",
+      "printed_start": 17,
+      "printed_end": 49,
+      "page_start": 39,
+      "page_end": 71,
+      "page_count": 33,
+      "sections": [
+        {
+          "code": "2.1",
+          "title": "Understanding word embeddings",
+          "page_start": 40,
+          "page_end": 42
+        },
+        {
+          "code": "2.2",
+          "title": "Tokenizing text",
+          "page_start": 43,
+          "page_end": 45
+        },
+        {
+          "code": "2.3",
+          "title": "Converting tokens into token IDs",
+          "page_start": 46,
+          "page_end": 50
+        },
+        {
+          "code": "2.4",
+          "title": "Adding special context tokens",
+          "page_start": 51,
+          "page_end": 54
+        },
+        {
+          "code": "2.5",
+          "title": "Byte pair encoding",
+          "page_start": 55,
+          "page_end": 56
+        },
+        {
+          "code": "2.6",
+          "title": "Data sampling with a sliding window",
+          "page_start": 57,
+          "page_end": 62
+        },
+        {
+          "code": "2.7",
+          "title": "Creating token embeddings",
+          "page_start": 63,
+          "page_end": 64
+        },
+        {
+          "code": "2.8",
+          "title": "Encoding word positions",
+          "page_start": 65,
+          "page_end": 71
+        }
+      ],
+      "exercises_mapped": [
+        "2.1",
+        "2.2"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch02a",
+          "title": "From raw text to token IDs",
+          "lesson_topics": [
+            "2.1 Understanding word embeddings",
+            "2.2 Tokenizing text",
+            "2.3 Converting tokens into token IDs"
+          ],
+          "page_start": 39,
+          "page_end": 50
+        },
+        {
+          "prefix": "b1_ch02b",
+          "title": "Special context tokens and byte pair encoding",
+          "lesson_topics": [
+            "2.4 Adding special context tokens",
+            "2.5 Byte pair encoding"
+          ],
+          "page_start": 51,
+          "page_end": 56
+        },
+        {
+          "prefix": "b1_ch02c",
+          "title": "Sliding-window sampling and token embeddings",
+          "lesson_topics": [
+            "2.6 Data sampling with a sliding window",
+            "2.7 Creating token embeddings"
+          ],
+          "page_start": 57,
+          "page_end": 64
+        },
+        {
+          "prefix": "b1_ch02d",
+          "title": "Positional encoding of word order",
+          "lesson_topics": [
+            "2.8 Encoding word positions",
+            "summary"
+          ],
+          "page_start": 65,
+          "page_end": 71
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "'the-verdict.txt' training text (book GitHub / Manning download)",
+        "tiktoken GPT-2 BPE vocabulary files (first-use download)"
+      ]
+    },
+    {
+      "id": "ch03",
+      "label": "Chapter 3",
+      "title": "Coding attention mechanisms",
+      "kind": "chapter",
+      "printed_start": 50,
+      "printed_end": 91,
+      "page_start": 72,
+      "page_end": 113,
+      "page_count": 42,
+      "sections": [
+        {
+          "code": "3.1",
+          "title": "The problem with modeling long sequences",
+          "page_start": 74,
+          "page_end": 75
+        },
+        {
+          "code": "3.2",
+          "title": "Capturing data dependencies with attention mechanisms",
+          "page_start": 76,
+          "page_end": 76
+        },
+        {
+          "code": "3.3",
+          "title": "Attending to different parts of the input with self-attention",
+          "page_start": 77,
+          "page_end": 85
+        },
+        {
+          "code": "3.4",
+          "title": "Implementing self-attention with trainable weights",
+          "page_start": 86,
+          "page_end": 95
+        },
+        {
+          "code": "3.5",
+          "title": "Hiding future words with causal attention",
+          "page_start": 96,
+          "page_end": 103
+        },
+        {
+          "code": "3.6",
+          "title": "Extending single-head attention to multi-head attention",
+          "page_start": 104,
+          "page_end": 113
+        }
+      ],
+      "exercises_mapped": [
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch03a",
+          "title": "Why long sequences need attention",
+          "lesson_topics": [
+            "3.1 The problem with modeling long sequences",
+            "3.2 Capturing data dependencies with attention mechanisms"
+          ],
+          "page_start": 72,
+          "page_end": 76
+        },
+        {
+          "prefix": "b1_ch03b",
+          "title": "A weight-free self-attention mechanism",
+          "lesson_topics": [
+            "3.3.1 simple self-attention",
+            "3.3.2 attention weights for all tokens"
+          ],
+          "page_start": 77,
+          "page_end": 85
+        },
+        {
+          "prefix": "b1_ch03c",
+          "title": "Self-attention with trainable weights",
+          "lesson_topics": [
+            "3.4.1 computing attention weights step by step",
+            "3.4.2 a compact self-attention class"
+          ],
+          "page_start": 86,
+          "page_end": 95
+        },
+        {
+          "prefix": "b1_ch03d",
+          "title": "Causal masking and attention dropout",
+          "lesson_topics": [
+            "3.5.1 causal attention mask",
+            "3.5.2 masking with dropout",
+            "3.5.3 a compact causal attention class"
+          ],
+          "page_start": 96,
+          "page_end": 103
+        },
+        {
+          "prefix": "b1_ch03e",
+          "title": "Multi-head attention",
+          "lesson_topics": [
+            "3.6.1 stacking single-head layers",
+            "3.6.2 multi-head attention with weight splits"
+          ],
+          "page_start": 104,
+          "page_end": 113
+        }
+      ],
+      "requires_fast_demo_hint": false,
+      "heavy_resources_hint": []
+    },
+    {
+      "id": "ch04",
+      "label": "Chapter 4",
+      "title": "Implementing a GPT model from scratch to generate text",
+      "kind": "chapter",
+      "printed_start": 92,
+      "printed_end": 127,
+      "page_start": 114,
+      "page_end": 149,
+      "page_count": 36,
+      "sections": [
+        {
+          "code": "4.1",
+          "title": "Coding an LLM architecture",
+          "page_start": 115,
+          "page_end": 120
+        },
+        {
+          "code": "4.2",
+          "title": "Normalizing activations with layer normalization",
+          "page_start": 121,
+          "page_end": 126
+        },
+        {
+          "code": "4.3",
+          "title": "Implementing a feed forward network with GELU activations",
+          "page_start": 127,
+          "page_end": 130
+        },
+        {
+          "code": "4.4",
+          "title": "Adding shortcut connections",
+          "page_start": 131,
+          "page_end": 134
+        },
+        {
+          "code": "4.5",
+          "title": "Connecting attention and linear layers in a transformer block",
+          "page_start": 135,
+          "page_end": 138
+        },
+        {
+          "code": "4.6",
+          "title": "Coding the GPT model",
+          "page_start": 139,
+          "page_end": 143
+        },
+        {
+          "code": "4.7",
+          "title": "Generating text",
+          "page_start": 144,
+          "page_end": 149
+        }
+      ],
+      "exercises_mapped": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch04a",
+          "title": "A GPT-2 blueprint in code",
+          "lesson_topics": [
+            "4.1 Coding an LLM architecture",
+            "GPT-2 config dictionaries",
+            "counting parameters"
+          ],
+          "page_start": 114,
+          "page_end": 120
+        },
+        {
+          "prefix": "b1_ch04b",
+          "title": "Layer normalization and GELU feed-forward layers",
+          "lesson_topics": [
+            "4.2 Normalizing activations with layer normalization",
+            "4.3 Feed forward network with GELU activations"
+          ],
+          "page_start": 121,
+          "page_end": 130
+        },
+        {
+          "prefix": "b1_ch04c",
+          "title": "Shortcuts, transformer block, full GPT model",
+          "lesson_topics": [
+            "4.4 Adding shortcut connections",
+            "4.5 Connecting attention and linear layers",
+            "4.6 Coding the GPT model"
+          ],
+          "page_start": 131,
+          "page_end": 143
+        },
+        {
+          "prefix": "b1_ch04d",
+          "title": "Generating text with the untrained model",
+          "lesson_topics": [
+            "4.7 Generating text",
+            "greedy decoding",
+            "training vs. untrained checkpoints"
+          ],
+          "page_start": 144,
+          "page_end": 149
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "tiktoken GPT-2 BPE vocabulary files (cached download)",
+        "163M-parameter GPT-2 'small' model instantiation — heavy on CPU",
+        "matplotlib loss/embedding plots"
+      ]
+    },
+    {
+      "id": "ch05",
+      "label": "Chapter 5",
+      "title": "Pretraining on unlabeled data",
+      "kind": "chapter",
+      "printed_start": 128,
+      "printed_end": 168,
+      "page_start": 150,
+      "page_end": 190,
+      "page_count": 41,
+      "sections": [
+        {
+          "code": "5.1",
+          "title": "Evaluating generative text models",
+          "page_start": 151,
+          "page_end": 167
+        },
+        {
+          "code": "5.2",
+          "title": "Training an LLM",
+          "page_start": 168,
+          "page_end": 172
+        },
+        {
+          "code": "5.3",
+          "title": "Decoding strategies to control randomness",
+          "page_start": 173,
+          "page_end": 180
+        },
+        {
+          "code": "5.4",
+          "title": "Loading and saving model weights in PyTorch",
+          "page_start": 181,
+          "page_end": 181
+        },
+        {
+          "code": "5.5",
+          "title": "Loading pretrained weights from OpenAI",
+          "page_start": 182,
+          "page_end": 190
+        }
+      ],
+      "exercises_mapped": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch05a",
+          "title": "Text generation and the generation loss",
+          "lesson_topics": [
+            "5.1.1 Using GPT to generate text",
+            "5.1.2 Calculating the text generation loss",
+            "cross entropy in practice"
+          ],
+          "page_start": 150,
+          "page_end": 161
+        },
+        {
+          "prefix": "b1_ch05b",
+          "title": "Training and validation losses, perplexity",
+          "lesson_topics": [
+            "5.1.3 Calculating training and validation losses",
+            "perplexity"
+          ],
+          "page_start": 162,
+          "page_end": 167
+        },
+        {
+          "prefix": "b1_ch05c",
+          "title": "The training loop and decoding strategies",
+          "lesson_topics": [
+            "5.2 Training an LLM",
+            "5.3.1 temperature scaling",
+            "5.3.2 top-k sampling",
+            "5.3.3 a modified generation function"
+          ],
+          "page_start": 168,
+          "page_end": 180
+        },
+        {
+          "prefix": "b1_ch05d",
+          "title": "Saving, reloading, and borrowing OpenAI's weights",
+          "lesson_topics": [
+            "5.4 Loading and saving model weights in PyTorch",
+            "5.5 Loading pretrained weights from OpenAI"
+          ],
+          "page_start": 181,
+          "page_end": 190
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "GPT-2 124M weights (gpt2/124M/model.safetensors download, ~500 MB repo)",
+        "'the-verdict.txt' training text",
+        "full pretraining loop on 1,024-token windows — minutes to hours on CPU",
+        "tiktoken GPT-2 BPE vocabulary files"
+      ]
+    },
+    {
+      "id": "ch06",
+      "label": "Chapter 6",
+      "title": "Fine-tuning for classification",
+      "kind": "chapter",
+      "printed_start": 169,
+      "printed_end": 203,
+      "page_start": 191,
+      "page_end": 225,
+      "page_count": 35,
+      "sections": [
+        {
+          "code": "6.1",
+          "title": "Different categories of fine-tuning",
+          "page_start": 192,
+          "page_end": 193
+        },
+        {
+          "code": "6.2",
+          "title": "Preparing the dataset",
+          "page_start": 194,
+          "page_end": 196
+        },
+        {
+          "code": "6.3",
+          "title": "Creating data loaders",
+          "page_start": 197,
+          "page_end": 202
+        },
+        {
+          "code": "6.4",
+          "title": "Initializing a model with pretrained weights",
+          "page_start": 203,
+          "page_end": 204
+        },
+        {
+          "code": "6.5",
+          "title": "Adding a classification head",
+          "page_start": 205,
+          "page_end": 211
+        },
+        {
+          "code": "6.6",
+          "title": "Calculating the classification loss and accuracy",
+          "page_start": 212,
+          "page_end": 216
+        },
+        {
+          "code": "6.7",
+          "title": "Fine-tuning the model on supervised data",
+          "page_start": 217,
+          "page_end": 221
+        },
+        {
+          "code": "6.8",
+          "title": "Using the LLM as a spam classifier",
+          "page_start": 222,
+          "page_end": 225
+        }
+      ],
+      "exercises_mapped": [
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch06a",
+          "title": "Classification fine-tuning setup",
+          "lesson_topics": [
+            "6.1 Different categories of fine-tuning",
+            "6.2 Preparing the spam dataset",
+            "6.3 Creating data loaders"
+          ],
+          "page_start": 191,
+          "page_end": 202
+        },
+        {
+          "prefix": "b1_ch06b",
+          "title": "Reusing pretrained weights and adding a classification head",
+          "lesson_topics": [
+            "6.4 Initializing a model with pretrained weights",
+            "6.5 Adding a classification head"
+          ],
+          "page_start": 203,
+          "page_end": 211
+        },
+        {
+          "prefix": "b1_ch06c",
+          "title": "Classification loss, accuracy, and the fine-tuning loop",
+          "lesson_topics": [
+            "6.6 Calculating classification loss and accuracy",
+            "6.7 Fine-tuning on supervised data"
+          ],
+          "page_start": 212,
+          "page_end": 221
+        },
+        {
+          "prefix": "b1_ch06d",
+          "title": "Using the fine-tuned model as a spam classifier",
+          "lesson_topics": [
+            "6.8 Using the LLM as a spam classifier",
+            "inference on fresh messages"
+          ],
+          "page_start": 222,
+          "page_end": 225
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "spam dataset download (sms_spam_collection.zip -> SMSSpamCollection.tsv)",
+        "GPT-2 124M weights",
+        "supervised fine-tuning loop (10 epochs in the book)",
+        "psutil-style memory checks / matplotlib curves"
+      ]
+    },
+    {
+      "id": "ch07",
+      "label": "Chapter 7",
+      "title": "Fine-tuning to follow instructions",
+      "kind": "chapter",
+      "printed_start": 204,
+      "printed_end": 249,
+      "page_start": 226,
+      "page_end": 271,
+      "page_count": 46,
+      "sections": [
+        {
+          "code": "7.1",
+          "title": "Introduction to instruction fine-tuning",
+          "page_start": 227,
+          "page_end": 228
+        },
+        {
+          "code": "7.2",
+          "title": "Preparing a dataset for supervised instruction fine-tuning",
+          "page_start": 229,
+          "page_end": 232
+        },
+        {
+          "code": "7.3",
+          "title": "Organizing data into training batches",
+          "page_start": 233,
+          "page_end": 244
+        },
+        {
+          "code": "7.4",
+          "title": "Creating data loaders for an instruction dataset",
+          "page_start": 245,
+          "page_end": 247
+        },
+        {
+          "code": "7.5",
+          "title": "Loading a pretrained LLM",
+          "page_start": 248,
+          "page_end": 250
+        },
+        {
+          "code": "7.6",
+          "title": "Fine-tuning the LLM on instruction data",
+          "page_start": 251,
+          "page_end": 254
+        },
+        {
+          "code": "7.7",
+          "title": "Extracting and saving responses",
+          "page_start": 255,
+          "page_end": 259
+        },
+        {
+          "code": "7.8",
+          "title": "Evaluating the fine-tuned LLM",
+          "page_start": 260,
+          "page_end": 268
+        },
+        {
+          "code": "7.9",
+          "title": "Conclusions",
+          "page_start": 269,
+          "page_end": 271
+        }
+      ],
+      "exercises_mapped": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_ch07a",
+          "title": "Supervised instruction fine-tuning and its dataset",
+          "lesson_topics": [
+            "7.1 Introduction to instruction fine-tuning",
+            "7.2 Preparing a dataset for supervised instruction fine-tuning"
+          ],
+          "page_start": 226,
+          "page_end": 232
+        },
+        {
+          "prefix": "b1_ch07b",
+          "title": "Padding to equal length and batching instructions",
+          "lesson_topics": [
+            "7.3 Organizing data into training batches",
+            "custom collate function",
+            "7.4 Creating data loaders for an instruction dataset"
+          ],
+          "page_start": 233,
+          "page_end": 247
+        },
+        {
+          "prefix": "b1_ch07c",
+          "title": "Loading the pretrained model and instruction fine-tuning",
+          "lesson_topics": [
+            "7.5 Loading a pretrained LLM",
+            "7.6 Fine-tuning the LLM on instruction data"
+          ],
+          "page_start": 248,
+          "page_end": 254
+        },
+        {
+          "prefix": "b1_ch07d",
+          "title": "Extracting responses and evaluating the model",
+          "lesson_topics": [
+            "7.7 Extracting and saving responses",
+            "response export to JSON"
+          ],
+          "page_start": 255,
+          "page_end": 259
+        },
+        {
+          "prefix": "b1_ch07e",
+          "title": "Evaluating the fine-tuned LLM and what comes next",
+          "lesson_topics": [
+            "7.8 Evaluating the fine-tuned LLM",
+            "7.9 Conclusions and next steps"
+          ],
+          "page_start": 260,
+          "page_end": 271
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "instruction-data.json download (chapter 7 instruction dataset, ~1,100 examples)",
+        "GPT-2 355M 'gpt2-medium' weights (~1.4 GB) used in the book",
+        "instruction fine-tuning loop plus batched response generation for evaluation",
+        "psutil + tqdm progress/memory reporting"
+      ]
+    },
+    {
+      "id": "app_a",
+      "label": "Appendix A",
+      "title": "Introduction to PyTorch",
+      "kind": "appendix",
+      "printed_start": 251,
+      "printed_end": 288,
+      "page_start": 273,
+      "page_end": 310,
+      "page_count": 38,
+      "sections": [
+        {
+          "code": "A.1",
+          "title": "What is PyTorch?",
+          "page_start": 273,
+          "page_end": 279
+        },
+        {
+          "code": "A.2",
+          "title": "Understanding tensors",
+          "page_start": 280,
+          "page_end": 282
+        },
+        {
+          "code": "A.3",
+          "title": "Seeing models as computation graphs",
+          "page_start": 283,
+          "page_end": 284
+        },
+        {
+          "code": "A.4",
+          "title": "Automatic differentiation made easy",
+          "page_start": 285,
+          "page_end": 286
+        },
+        {
+          "code": "A.5",
+          "title": "Implementing multilayer neural networks",
+          "page_start": 287,
+          "page_end": 291
+        },
+        {
+          "code": "A.6",
+          "title": "Setting up efficient data loaders",
+          "page_start": 292,
+          "page_end": 295
+        },
+        {
+          "code": "A.7",
+          "title": "A typical training loop",
+          "page_start": 296,
+          "page_end": 299
+        },
+        {
+          "code": "A.8",
+          "title": "Saving and loading models",
+          "page_start": 300,
+          "page_end": 300
+        },
+        {
+          "code": "A.9",
+          "title": "Optimizing training performance with GPUs",
+          "page_start": 301,
+          "page_end": 310
+        }
+      ],
+      "exercises_mapped": [
+        "A.1",
+        "A.2",
+        "A.3",
+        "A.4"
+      ],
+      "suggested_splits": [
+        {
+          "prefix": "b1_appa_a",
+          "title": "What PyTorch is and where it fits",
+          "lesson_topics": [
+            "A.1.1 three core components",
+            "A.1.2 defining deep learning",
+            "A.1.3 installing PyTorch"
+          ],
+          "page_start": 273,
+          "page_end": 279
+        },
+        {
+          "prefix": "b1_appa_b",
+          "title": "Tensors, computation graphs, autograd",
+          "lesson_topics": [
+            "A.2 Understanding tensors",
+            "A.3 Seeing models as computation graphs",
+            "A.4 Automatic differentiation"
+          ],
+          "page_start": 280,
+          "page_end": 286
+        },
+        {
+          "prefix": "b1_appa_c",
+          "title": "Multilayer networks and efficient data loaders",
+          "lesson_topics": [
+            "A.5 Implementing multilayer neural networks",
+            "A.6 Setting up efficient data loaders"
+          ],
+          "page_start": 287,
+          "page_end": 295
+        },
+        {
+          "prefix": "b1_appa_d",
+          "title": "A typical training loop and model persistence",
+          "lesson_topics": [
+            "A.7 A typical training loop",
+            "A.8 Saving and loading models"
+          ],
+          "page_start": 296,
+          "page_end": 300
+        },
+        {
+          "prefix": "b1_appa_e",
+          "title": "Looking at GPUs (CPU fallback required here)",
+          "lesson_topics": [
+            "A.9.1 GPU devices",
+            "A.9.2 Single-GPU training",
+            "A.9.3 Multi-GPU DDP"
+          ],
+          "page_start": 301,
+          "page_end": 310
+        }
+      ],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "A.9 GPU-only demos (torch.cuda, single-GPU, DDP multi-GPU) — no GPU on this host",
+        "A.7 training-loop demo and A.6 toy Dataset/DataLoader (small, in-memory data)"
+      ]
+    },
+    {
+      "id": "app_b",
+      "label": "Appendix B",
+      "title": "References and further reading",
+      "kind": "appendix",
+      "printed_start": 289,
+      "printed_end": 299,
+      "page_start": 311,
+      "page_end": 321,
+      "page_count": 11,
+      "sections": [
+        {
+          "code": "refs_ch01",
+          "title": "Chapter 1",
+          "page_start": 311,
+          "page_end": 311
+        },
+        {
+          "code": "refs_ch02",
+          "title": "Chapter 2",
+          "page_start": 312,
+          "page_end": 312
+        },
+        {
+          "code": "refs_ch03",
+          "title": "Chapter 3",
+          "page_start": 313,
+          "page_end": 313
+        },
+        {
+          "code": "refs_ch04",
+          "title": "Chapter 4",
+          "page_start": 314,
+          "page_end": 314
+        },
+        {
+          "code": "refs_ch05",
+          "title": "Chapter 5",
+          "page_start": 315,
+          "page_end": 316
+        },
+        {
+          "code": "refs_ch06",
+          "title": "Chapter 6",
+          "page_start": 317,
+          "page_end": 317
+        },
+        {
+          "code": "refs_ch07",
+          "title": "Chapter 7",
+          "page_start": 318,
+          "page_end": 319
+        },
+        {
+          "code": "refs_appA",
+          "title": "Appendix A",
+          "page_start": 320,
+          "page_end": 321
+        }
+      ],
+      "exercises_mapped": [],
+      "suggested_splits": [],
+      "requires_fast_demo_hint": false,
+      "heavy_resources_hint": []
+    },
+    {
+      "id": "app_c",
+      "label": "Appendix C",
+      "title": "Exercise solutions",
+      "kind": "appendix",
+      "printed_start": 300,
+      "printed_end": 312,
+      "page_start": 322,
+      "page_end": 334,
+      "page_count": 13,
+      "sections": [
+        {
+          "code": "sol_ch02",
+          "title": "Chapter 2",
+          "page_start": 322,
+          "page_end": 322
+        },
+        {
+          "code": "sol_ch03",
+          "title": "Chapter 3",
+          "page_start": 323,
+          "page_end": 323
+        },
+        {
+          "code": "sol_ch04",
+          "title": "Chapter 4",
+          "page_start": 324,
+          "page_end": 325
+        },
+        {
+          "code": "sol_ch05",
+          "title": "Chapter 5",
+          "page_start": 326,
+          "page_end": 327
+        },
+        {
+          "code": "sol_ch06",
+          "title": "Chapter 6",
+          "page_start": 328,
+          "page_end": 328
+        },
+        {
+          "code": "sol_ch07",
+          "title": "Chapter 7",
+          "page_start": 329,
+          "page_end": 331
+        },
+        {
+          "code": "sol_appA",
+          "title": "Appendix A",
+          "page_start": 332,
+          "page_end": 334
+        }
+      ],
+      "exercises_mapped": [],
+      "suggested_splits": [],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "solutions reuse GPT-2 124M weights, the spam CSV, and the-verdict.txt from the chapters",
+        "several answers quote hardware-specific runtimes (%timeit on a V100)"
+      ]
+    },
+    {
+      "id": "app_d",
+      "label": "Appendix D",
+      "title": "Adding bells and whistles to the training loop",
+      "kind": "appendix",
+      "printed_start": 313,
+      "printed_end": 321,
+      "page_start": 335,
+      "page_end": 343,
+      "page_count": 9,
+      "sections": [
+        {
+          "code": "D.1",
+          "title": "Learning rate warmup",
+          "page_start": 336,
+          "page_end": 337
+        },
+        {
+          "code": "D.2",
+          "title": "Cosine decay",
+          "page_start": 338,
+          "page_end": 338
+        },
+        {
+          "code": "D.3",
+          "title": "Gradient clipping",
+          "page_start": 339,
+          "page_end": 340
+        },
+        {
+          "code": "D.4",
+          "title": "The modified training function",
+          "page_start": 341,
+          "page_end": 343
+        }
+      ],
+      "exercises_mapped": [],
+      "suggested_splits": [],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "'the-verdict.txt' + GPT-2 124M model",
+        "re-runs the full training loop (~5 minutes per the book on a laptop)"
+      ]
+    },
+    {
+      "id": "app_e",
+      "label": "Appendix E",
+      "title": "Parameter-efficient fine-tuning with LoRA",
+      "kind": "appendix",
+      "printed_start": 322,
+      "printed_end": 336,
+      "page_start": 344,
+      "page_end": 358,
+      "page_count": 15,
+      "sections": [
+        {
+          "code": "E.1",
+          "title": "Introduction to LoRA",
+          "page_start": 344,
+          "page_end": 345
+        },
+        {
+          "code": "E.2",
+          "title": "Preparing the dataset",
+          "page_start": 346,
+          "page_end": 347
+        },
+        {
+          "code": "E.3",
+          "title": "Initializing the model",
+          "page_start": 348,
+          "page_end": 349
+        },
+        {
+          "code": "E.4",
+          "title": "Parameter-efficient fine-tuning with LoRA",
+          "page_start": 350,
+          "page_end": 358
+        }
+      ],
+      "exercises_mapped": [],
+      "suggested_splits": [],
+      "requires_fast_demo_hint": true,
+      "heavy_resources_hint": [
+        "GPT-2 124M weights",
+        "spam CSV (SMSSpamCollection.tsv) via chapter-6 loaders",
+        "LoRA fine-tuning loop (matplotlib accuracy curves)"
+      ]
+    }
+  ],
+  "apis_by_section": {
+    "ch01": {
+      "label": "Chapter 1",
+      "title": "Understanding large language models",
+      "page_start": 23,
+      "page_end": 38,
+      "api_count": 2,
+      "hits": {
+        "Dataset": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            33,
+            36
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 11,
+          "pages": [
+            24,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            37,
+            38
+          ]
+        }
+      }
+    },
+    "ch02": {
+      "label": "Chapter 2",
+      "title": "Working with text data",
+      "page_start": 39,
+      "page_end": 71,
+      "api_count": 13,
+      "hits": {
+        ".shape": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            68,
+            69
+          ]
+        },
+        "advantage": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            42,
+            67
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            60,
+            61,
+            62,
+            68
+          ]
+        },
+        "DataLoader": {
+          "category": "data-optim",
+          "count": 6,
+          "pages": [
+            59,
+            60
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            40,
+            59,
+            60
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            60
+          ]
+        },
+        "nn.Embedding": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            64,
+            68,
+            69
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            60
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 12,
+          "pages": [
+            55,
+            56,
+            60
+          ]
+        },
+        "tokenizers": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            56
+          ]
+        },
+        "torch.arange": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            69
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            64
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            60,
+            64,
+            65
+          ]
+        }
+      }
+    },
+    "ch03": {
+      "label": "Chapter 3",
+      "title": "Coding attention mechanisms",
+      "page_start": 72,
+      "page_end": 113,
+      "api_count": 38,
+      "hits": {
+        ".bool": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            99,
+            103,
+            109
+          ]
+        },
+        ".cat": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            106
+          ]
+        },
+        ".contiguous": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            109
+          ]
+        },
+        ".dot": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            80,
+            84,
+            89
+          ]
+        },
+        ".exp": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            82
+          ]
+        },
+        ".masked_fill": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            99
+          ]
+        },
+        ".masked_fill_": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            103,
+            109
+          ]
+        },
+        ".register_buffer": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            103,
+            108
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 32,
+          "pages": [
+            80,
+            82,
+            88,
+            89,
+            90,
+            93,
+            95,
+            97,
+            100,
+            102,
+            103,
+            104,
+            106,
+            107,
+            108,
+            109,
+            112
+          ]
+        },
+        ".softmax": {
+          "category": "tensor-method",
+          "count": 10,
+          "pages": [
+            82,
+            85,
+            90,
+            93,
+            95,
+            97,
+            100,
+            103,
+            109
+          ]
+        },
+        ".stack": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            102
+          ]
+        },
+        ".sum": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            81,
+            82,
+            85,
+            98
+          ]
+        },
+        ".T": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            84,
+            90,
+            93,
+            95,
+            97,
+            111
+          ]
+        },
+        ".transpose": {
+          "category": "tensor-method",
+          "count": 10,
+          "pages": [
+            103,
+            109,
+            111
+          ]
+        },
+        ".tril": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            97
+          ]
+        },
+        ".triu": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            99,
+            103,
+            108
+          ]
+        },
+        ".view": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            109
+          ]
+        },
+        "advantage": {
+          "category": "concept",
+          "count": 1,
+          "pages": [
+            93
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            112
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            73,
+            86
+          ]
+        },
+        "nn.Dropout": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            100,
+            103,
+            108
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 16,
+          "pages": [
+            93,
+            94,
+            95,
+            103,
+            108
+          ]
+        },
+        "nn.Module": {
+          "category": "nn-core",
+          "count": 6,
+          "pages": [
+            92,
+            93,
+            94,
+            103,
+            106,
+            108
+          ]
+        },
+        "nn.ModuleList": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            106
+          ]
+        },
+        "nn.Parameter": {
+          "category": "nn-core",
+          "count": 8,
+          "pages": [
+            88,
+            92,
+            94,
+            95
+          ]
+        },
+        "torch.cat": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            106
+          ]
+        },
+        "torch.dot": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            80,
+            84
+          ]
+        },
+        "torch.empty": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            80,
+            84
+          ]
+        },
+        "torch.exp": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            82
+          ]
+        },
+        "torch.inf": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            99,
+            103,
+            109
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 8,
+          "pages": [
+            88,
+            93,
+            95,
+            100,
+            102,
+            103,
+            106,
+            112
+          ]
+        },
+        "torch.ones": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            97,
+            99,
+            100,
+            103,
+            108
+          ]
+        },
+        "torch.rand": {
+          "category": "torch-core",
+          "count": 8,
+          "pages": [
+            88,
+            92,
+            94,
+            95
+          ]
+        },
+        "torch.stack": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            102
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            79,
+            110
+          ]
+        },
+        "torch.tril": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            97
+          ]
+        },
+        "torch.triu": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            99,
+            103,
+            108
+          ]
+        },
+        "torch.zeros": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            82
+          ]
+        }
+      }
+    },
+    "ch04": {
+      "label": "Chapter 4",
+      "title": "Implementing a GPT model from scratch to generate text",
+      "page_start": 114,
+      "page_end": 149,
+      "api_count": 53,
+      "hits": {
+        ".abs": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            134
+          ]
+        },
+        ".argmax": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            146,
+            147
+          ]
+        },
+        ".backward": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            133,
+            134
+          ]
+        },
+        ".cat": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            146
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            118,
+            141
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            148
+          ]
+        },
+        ".grad": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            134
+          ]
+        },
+        ".item": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            134
+          ]
+        },
+        ".mean": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            123,
+            124,
+            125,
+            126,
+            134
+          ]
+        },
+        ".named_parameters": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            134
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            142,
+            143
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            142,
+            143
+          ]
+        },
+        ".pow": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            127
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 14,
+          "pages": [
+            118,
+            120,
+            130,
+            133,
+            138,
+            141,
+            142,
+            143,
+            147
+          ]
+        },
+        ".softmax": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            146
+          ]
+        },
+        ".sqrt": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            124,
+            125,
+            127
+          ]
+        },
+        ".squeeze": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            149
+          ]
+        },
+        ".stack": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            119
+          ]
+        },
+        ".tanh": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            127
+          ]
+        },
+        ".tolist": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            149
+          ]
+        },
+        ".unsqueeze": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            147
+          ]
+        },
+        ".var": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 6,
+          "pages": [
+            118,
+            124,
+            138,
+            141,
+            144
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            115
+          ]
+        },
+        "matplotlib": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            128
+          ]
+        },
+        "nn.Dropout": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            118,
+            137,
+            141
+          ]
+        },
+        "nn.Embedding": {
+          "category": "nn-core",
+          "count": 4,
+          "pages": [
+            118,
+            141
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 10,
+          "pages": [
+            118,
+            122,
+            129,
+            133,
+            141
+          ]
+        },
+        "nn.Module": {
+          "category": "nn-core",
+          "count": 10,
+          "pages": [
+            118,
+            119,
+            125,
+            127,
+            129,
+            132,
+            137,
+            141
+          ]
+        },
+        "nn.ModuleList": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            132
+          ]
+        },
+        "nn.MSELoss": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            133
+          ]
+        },
+        "nn.Parameter": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            125
+          ]
+        },
+        "nn.ReLU": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            122,
+            128
+          ]
+        },
+        "nn.Sequential": {
+          "category": "nn-core",
+          "count": 9,
+          "pages": [
+            118,
+            122,
+            129,
+            133,
+            141
+          ]
+        },
+        "SwiGLU": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            127
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 3,
+          "pages": [
+            119
+          ]
+        },
+        "torch.arange": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            118,
+            141
+          ]
+        },
+        "torch.argmax": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            146,
+            147
+          ]
+        },
+        "torch.cat": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            146
+          ]
+        },
+        "torch.linspace": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            128
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 6,
+          "pages": [
+            120,
+            122,
+            133,
+            134,
+            138,
+            142
+          ]
+        },
+        "torch.no_grad": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            146
+          ]
+        },
+        "torch.ones": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            125
+          ]
+        },
+        "torch.pi": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            127
+          ]
+        },
+        "torch.pow": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            127
+          ]
+        },
+        "torch.rand": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            130,
+            138
+          ]
+        },
+        "torch.randn": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            122
+          ]
+        },
+        "torch.set_printoptions": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            124
+          ]
+        },
+        "torch.sqrt": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            124,
+            125,
+            127
+          ]
+        },
+        "torch.stack": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            119
+          ]
+        },
+        "torch.tanh": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            127
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 6,
+          "pages": [
+            119,
+            127,
+            133,
+            147
+          ]
+        },
+        "torch.zeros": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            125
+          ]
+        }
+      }
+    },
+    "ch05": {
+      "label": "Chapter 5",
+      "title": "Pretraining on unlabeled data",
+      "page_start": 150,
+      "page_end": 190,
+      "api_count": 62,
+      "hits": {
+        ".argmax": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            155,
+            156,
+            174,
+            175,
+            180
+          ]
+        },
+        ".backward": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            169
+          ]
+        },
+        ".bincount": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            175
+          ]
+        },
+        ".cat": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            159,
+            180
+          ]
+        },
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            167
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            167,
+            180
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            152,
+            170,
+            173,
+            182,
+            186
+          ]
+        },
+        ".exp": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            162
+          ]
+        },
+        ".flatten": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            156,
+            161,
+            166
+          ]
+        },
+        ".item": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            166,
+            175
+          ]
+        },
+        ".load_state_dict": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            182
+          ]
+        },
+        ".log": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            159
+          ]
+        },
+        ".mean": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            160
+          ]
+        },
+        ".multinomial": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            175,
+            180
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            169
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            151,
+            171,
+            182,
+            183
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 15,
+          "pages": [
+            156,
+            160,
+            161,
+            165,
+            170,
+            184,
+            187
+          ]
+        },
+        ".softmax": {
+          "category": "tensor-method",
+          "count": 6,
+          "pages": [
+            155,
+            156,
+            175,
+            176,
+            179,
+            180
+          ]
+        },
+        ".squeeze": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            154
+          ]
+        },
+        ".state_dict": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            181,
+            182
+          ]
+        },
+        ".step": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            169
+          ]
+        },
+        ".T": {
+          "category": "tensor-method",
+          "count": 6,
+          "pages": [
+            187,
+            188
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 9,
+          "pages": [
+            166,
+            167,
+            170,
+            171,
+            173,
+            180,
+            188,
+            189
+          ]
+        },
+        ".tolist": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            154
+          ]
+        },
+        ".topk": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            178,
+            180
+          ]
+        },
+        ".train": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            169,
+            170,
+            182
+          ]
+        },
+        ".unsqueeze": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            154
+          ]
+        },
+        ".where": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            179,
+            180
+          ]
+        },
+        ".zero_grad": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            169
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 11,
+          "pages": [
+            170,
+            171,
+            182,
+            190
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            165
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            151
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 4,
+          "pages": [
+            162,
+            164
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            165
+          ]
+        },
+        "entropy": {
+          "category": "concept",
+          "count": 9,
+          "pages": [
+            160,
+            161,
+            162,
+            166,
+            190
+          ]
+        },
+        "map_location": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            182
+          ]
+        },
+        "matplotlib": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            172
+          ]
+        },
+        "nn.functional": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            161,
+            166
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            151
+          ]
+        },
+        "nn.Parameter": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            187
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            165
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 3,
+          "pages": [
+            153,
+            154,
+            174
+          ]
+        },
+        "top_k": {
+          "category": "concept",
+          "count": 8,
+          "pages": [
+            178,
+            179,
+            180,
+            189
+          ]
+        },
+        "torch.arange": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            176
+          ]
+        },
+        "torch.argmax": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            156,
+            174,
+            175,
+            180
+          ]
+        },
+        "torch.bincount": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            175
+          ]
+        },
+        "torch.cat": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            159,
+            180
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            167
+          ]
+        },
+        "torch.exp": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            162
+          ]
+        },
+        "torch.linspace": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            172
+          ]
+        },
+        "torch.load": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            182
+          ]
+        },
+        "torch.log": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            159
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 7,
+          "pages": [
+            152,
+            165,
+            171,
+            175,
+            180,
+            189
+          ]
+        },
+        "torch.multinomial": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            175,
+            180
+          ]
+        },
+        "torch.no_grad": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            156,
+            167,
+            170,
+            179
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            171,
+            182
+          ]
+        },
+        "torch.save": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            181,
+            182
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 8,
+          "pages": [
+            154,
+            155,
+            175,
+            179,
+            180,
+            187
+          ]
+        },
+        "torch.topk": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            178,
+            180
+          ]
+        },
+        "torch.where": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            179,
+            180
+          ]
+        },
+        "tqdm": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            183
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            171,
+            182
+          ]
+        }
+      }
+    },
+    "ch06": {
+      "label": "Chapter 6",
+      "title": "Fine-tuning for classification",
+      "page_start": 191,
+      "page_end": 225,
+      "api_count": 44,
+      "hits": {
+        ".argmax": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            213,
+            214,
+            223
+          ]
+        },
+        ".backward": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            218
+          ]
+        },
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            215
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            215
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            204,
+            214,
+            218,
+            223
+          ]
+        },
+        ".item": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            214,
+            215,
+            216,
+            223
+          ]
+        },
+        ".load_state_dict": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            224
+          ]
+        },
+        ".long": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            199
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            208,
+            219
+          ]
+        },
+        ".requires_grad": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            208
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 8,
+          "pages": [
+            196,
+            202,
+            209,
+            210,
+            214,
+            218,
+            223
+          ]
+        },
+        ".softmax": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            214
+          ]
+        },
+        ".state_dict": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            224
+          ]
+        },
+        ".step": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            218
+          ]
+        },
+        ".sum": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            215
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            214,
+            215
+          ]
+        },
+        ".train": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            218,
+            219
+          ]
+        },
+        ".unsqueeze": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            209,
+            223
+          ]
+        },
+        ".zero_grad": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            218
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            219
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 8,
+          "pages": [
+            202,
+            209
+          ]
+        },
+        "DataLoader": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            202
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 9,
+          "pages": [
+            192,
+            194,
+            198,
+            199,
+            203,
+            213,
+            223
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 5,
+          "pages": [
+            193,
+            194,
+            201,
+            207,
+            215
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            202
+          ]
+        },
+        "entropy": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            215,
+            225
+          ]
+        },
+        "map_location": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            224
+          ]
+        },
+        "matplotlib": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            220
+          ]
+        },
+        "nn.functional": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            216
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            208
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            202
+          ]
+        },
+        "pandas": {
+          "category": "ecosystem",
+          "count": 3,
+          "pages": [
+            195
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 4,
+          "pages": [
+            198,
+            200
+          ]
+        },
+        "torch.argmax": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            214,
+            223
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            215
+          ]
+        },
+        "torch.linspace": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            220,
+            221
+          ]
+        },
+        "torch.load": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            224
+          ]
+        },
+        "torch.long": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            199
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            202,
+            208,
+            215,
+            219
+          ]
+        },
+        "torch.no_grad": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            210,
+            214,
+            216,
+            218,
+            223
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            219
+          ]
+        },
+        "torch.save": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            224
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            199,
+            209,
+            223
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            219
+          ]
+        }
+      }
+    },
+    "ch07": {
+      "label": "Chapter 7",
+      "title": "Fine-tuning to follow instructions",
+      "page_start": 226,
+      "page_end": 271,
+      "api_count": 39,
+      "hits": {
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            246
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            246
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            249
+          ]
+        },
+        ".load_state_dict": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            260
+          ]
+        },
+        ".mps": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            246
+          ]
+        },
+        ".nonzero": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            242
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            242
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            253
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            247
+          ]
+        },
+        ".squeeze": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            242
+          ]
+        },
+        ".stack": {
+          "category": "tensor-method",
+          "count": 6,
+          "pages": [
+            237,
+            240,
+            242,
+            246
+          ]
+        },
+        ".state_dict": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            260
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 9,
+          "pages": [
+            237,
+            240,
+            242,
+            246,
+            252,
+            256,
+            259
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            253
+          ]
+        },
+        "advantage": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            244,
+            246
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 8,
+          "pages": [
+            247,
+            255
+          ]
+        },
+        "collate_fn": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            247
+          ]
+        },
+        "DataLoader": {
+          "category": "data-optim",
+          "count": 8,
+          "pages": [
+            233,
+            234,
+            237,
+            246,
+            247
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 14,
+          "pages": [
+            227,
+            228,
+            233,
+            235,
+            245,
+            248,
+            251,
+            256,
+            261,
+            266,
+            267,
+            270
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 3,
+          "pages": [
+            229,
+            240,
+            255
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            247
+          ]
+        },
+        "entropy": {
+          "category": "concept",
+          "count": 6,
+          "pages": [
+            243,
+            244
+          ]
+        },
+        "ignore_index": {
+          "category": "data-optim",
+          "count": 6,
+          "pages": [
+            242,
+            244
+          ]
+        },
+        "nn.functional": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            243
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            247
+          ]
+        },
+        "psutil": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            263
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            236
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            246
+          ]
+        },
+        "torch.linspace": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            254
+          ]
+        },
+        "torch.load": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            260
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            247,
+            250,
+            252,
+            253,
+            256
+          ]
+        },
+        "torch.no_grad": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            252
+          ]
+        },
+        "torch.nonzero": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            242
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            253
+          ]
+        },
+        "torch.save": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            260
+          ]
+        },
+        "torch.stack": {
+          "category": "torch-core",
+          "count": 6,
+          "pages": [
+            237,
+            240,
+            242,
+            246
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 10,
+          "pages": [
+            237,
+            240,
+            242,
+            243
+          ]
+        },
+        "tqdm": {
+          "category": "ecosystem",
+          "count": 7,
+          "pages": [
+            259,
+            264,
+            268
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            253
+          ]
+        }
+      }
+    },
+    "app_a": {
+      "label": "Appendix A",
+      "title": "Introduction to PyTorch",
+      "page_start": 273,
+      "page_end": 310,
+      "api_count": 54,
+      "hits": {
+        ".argmax": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            299,
+            300
+          ]
+        },
+        ".backward": {
+          "category": "tensor-method",
+          "count": 6,
+          "pages": [
+            286,
+            287,
+            297,
+            298,
+            303
+          ]
+        },
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 8,
+          "pages": [
+            278,
+            301,
+            303,
+            304,
+            307,
+            308
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 6,
+          "pages": [
+            303,
+            304
+          ]
+        },
+        ".dtype": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            281
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            297,
+            298,
+            300,
+            303,
+            307
+          ]
+        },
+        ".grad": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            286
+          ]
+        },
+        ".item": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            300
+          ]
+        },
+        ".load_state_dict": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            301
+          ]
+        },
+        ".matmul": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            283
+          ]
+        },
+        ".mps": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            279,
+            304
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            289
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            289,
+            296,
+            303,
+            307
+          ]
+        },
+        ".requires_grad": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            289
+          ]
+        },
+        ".reshape": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            282,
+            283
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 8,
+          "pages": [
+            282,
+            289,
+            293,
+            307
+          ]
+        },
+        ".softmax": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            291,
+            298
+          ]
+        },
+        ".state_dict": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            300
+          ]
+        },
+        ".step": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            297,
+            298,
+            303
+          ]
+        },
+        ".sum": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            299,
+            300
+          ]
+        },
+        ".T": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            283
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 17,
+          "pages": [
+            281,
+            302,
+            303,
+            307,
+            308
+          ]
+        },
+        ".train": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            296,
+            297,
+            298,
+            303
+          ]
+        },
+        ".view": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            282,
+            283
+          ]
+        },
+        ".zero_grad": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            297,
+            298,
+            303
+          ]
+        },
+        "advantage": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            304,
+            310
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            294,
+            295,
+            307
+          ]
+        },
+        "DataLoader": {
+          "category": "data-optim",
+          "count": 14,
+          "pages": [
+            292,
+            293,
+            294,
+            295,
+            307,
+            310
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 15,
+          "pages": [
+            292,
+            293,
+            294,
+            296,
+            310
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 6,
+          "pages": [
+            288,
+            295,
+            296,
+            300
+          ]
+        },
+        "destroy_process_group": {
+          "category": "data-optim",
+          "count": 5,
+          "pages": [
+            306,
+            307,
+            308
+          ]
+        },
+        "DistributedDataParallel": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            306,
+            310
+          ]
+        },
+        "DistributedSampler": {
+          "category": "data-optim",
+          "count": 5,
+          "pages": [
+            305,
+            306,
+            307,
+            308
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            295,
+            307
+          ]
+        },
+        "F.cross_entropy": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            297,
+            303
+          ]
+        },
+        "init_process_group": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            306,
+            307
+          ]
+        },
+        "mp.spawn": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            307,
+            308
+          ]
+        },
+        "nn.functional": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            284,
+            286,
+            296
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 5,
+          "pages": [
+            288,
+            289
+          ]
+        },
+        "nn.Module": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            287,
+            288
+          ]
+        },
+        "nn.ReLU": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            288
+          ]
+        },
+        "nn.Sequential": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            288
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 12,
+          "pages": [
+            294,
+            295,
+            296
+          ]
+        },
+        "pin_memory": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            307
+          ]
+        },
+        "torch.argmax": {
+          "category": "torch-core",
+          "count": 3,
+          "pages": [
+            299,
+            300
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 6,
+          "pages": [
+            303,
+            304
+          ]
+        },
+        "torch.load": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            301
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 7,
+          "pages": [
+            290,
+            294,
+            296,
+            303,
+            307
+          ]
+        },
+        "torch.no_grad": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            291,
+            298,
+            300
+          ]
+        },
+        "torch.optim.SGD": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            296,
+            303,
+            307
+          ]
+        },
+        "torch.rand": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            290
+          ]
+        },
+        "torch.save": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            300
+          ]
+        },
+        "torch.set_printoptions": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            298
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 23,
+          "pages": [
+            280,
+            281,
+            282,
+            284,
+            286,
+            292,
+            302
+          ]
+        }
+      }
+    },
+    "app_b": {
+      "label": "Appendix B",
+      "title": "References and further reading",
+      "page_start": 311,
+      "page_end": 321,
+      "api_count": 7,
+      "hits": {
+        ".zero_grad": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            320
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            316
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 6,
+          "pages": [
+            312,
+            316,
+            317,
+            318
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 7,
+          "pages": [
+            316,
+            318,
+            319
+          ]
+        },
+        "entropy": {
+          "category": "concept",
+          "count": 1,
+          "pages": [
+            316
+          ]
+        },
+        "RMSNorm": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            314
+          ]
+        },
+        "top-p": {
+          "category": "concept",
+          "count": 1,
+          "pages": [
+            317
+          ]
+        }
+      }
+    },
+    "app_c": {
+      "label": "Appendix C",
+      "title": "Exercise solutions",
+      "page_start": 322,
+      "page_end": 334,
+      "api_count": 32,
+      "hits": {
+        ".device": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            326
+          ]
+        },
+        ".load_state_dict": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            327
+          ]
+        },
+        ".nonzero": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            331
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 8,
+          "pages": [
+            324,
+            331,
+            332,
+            333
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 10,
+          "pages": [
+            324,
+            327,
+            328,
+            332,
+            333
+          ]
+        },
+        ".requires_grad": {
+          "category": "tensor-method",
+          "count": 7,
+          "pages": [
+            328,
+            332,
+            333
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            326
+          ]
+        },
+        ".squeeze": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            331
+          ]
+        },
+        ".stack": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            331
+          ]
+        },
+        ".T": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            323
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 8,
+          "pages": [
+            329,
+            331,
+            332,
+            333,
+            334
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            327
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            323,
+            326
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            330
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            328
+          ]
+        },
+        "ignore_index": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            330,
+            331
+          ]
+        },
+        "nn.Dropout": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            325
+          ]
+        },
+        "nn.Embedding": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            325
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            326
+          ]
+        },
+        "nn.Module": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            325
+          ]
+        },
+        "nn.Parameter": {
+          "category": "nn-core",
+          "count": 3,
+          "pages": [
+            323
+          ]
+        },
+        "nn.Sequential": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            326
+          ]
+        },
+        "top_k": {
+          "category": "concept",
+          "count": 2,
+          "pages": [
+            327
+          ]
+        },
+        "torch.arange": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            326
+          ]
+        },
+        "torch.load": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            327
+          ]
+        },
+        "torch.nonzero": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            331
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            327
+          ]
+        },
+        "torch.rand": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            333,
+            334
+          ]
+        },
+        "torch.stack": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            331
+          ]
+        },
+        "torch.tensor": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            330
+          ]
+        },
+        "tqdm": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            329
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            327
+          ]
+        }
+      }
+    },
+    "app_d": {
+      "label": "Appendix D",
+      "title": "Adding bells and whistles to the training loop",
+      "page_start": 335,
+      "page_end": 343,
+      "api_count": 26,
+      "hits": {
+        ".backward": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            340,
+            342
+          ]
+        },
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            335
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            335
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            335
+          ]
+        },
+        ".flatten": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            340
+          ]
+        },
+        ".grad": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            340
+          ]
+        },
+        ".max": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            340
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            342
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            337,
+            340,
+            341,
+            342
+          ]
+        },
+        ".step": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            342
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            335,
+            340,
+            342
+          ]
+        },
+        ".train": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            341
+          ]
+        },
+        ".zero_grad": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            337,
+            338,
+            341
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            337,
+            342
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            336
+          ]
+        },
+        "clip_grad_norm_": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            341,
+            342
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            336
+          ]
+        },
+        "matplotlib": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            337
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            336
+          ]
+        },
+        "optimizer.param_groups": {
+          "category": "nn-core",
+          "count": 6,
+          "pages": [
+            337,
+            339,
+            341,
+            342
+          ]
+        },
+        "param_groups": {
+          "category": "nn-core",
+          "count": 6,
+          "pages": [
+            337,
+            339,
+            341,
+            342
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            342
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            335
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 4,
+          "pages": [
+            335,
+            336,
+            340,
+            342
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            337,
+            342
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 2,
+          "pages": [
+            337,
+            342
+          ]
+        }
+      }
+    },
+    "app_e": {
+      "label": "Appendix E",
+      "title": "Parameter-efficient fine-tuning with LoRA",
+      "page_start": 344,
+      "page_end": 358,
+      "api_count": 31,
+      "hits": {
+        ".cuda": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            349,
+            354
+          ]
+        },
+        ".device": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            349,
+            354
+          ]
+        },
+        ".eval": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            349
+          ]
+        },
+        ".named_children": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            352
+          ]
+        },
+        ".numel": {
+          "category": "tensor-method",
+          "count": 3,
+          "pages": [
+            353,
+            354
+          ]
+        },
+        ".parameters": {
+          "category": "tensor-method",
+          "count": 5,
+          "pages": [
+            353,
+            354,
+            356
+          ]
+        },
+        ".requires_grad": {
+          "category": "tensor-method",
+          "count": 4,
+          "pages": [
+            353,
+            354
+          ]
+        },
+        ".shape": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            348
+          ]
+        },
+        ".sqrt": {
+          "category": "tensor-method",
+          "count": 1,
+          "pages": [
+            351
+          ]
+        },
+        ".to": {
+          "category": "tensor-method",
+          "count": 2,
+          "pages": [
+            349,
+            354
+          ]
+        },
+        "AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            356
+          ]
+        },
+        "batch_size": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            347
+          ]
+        },
+        "DataLoader": {
+          "category": "data-optim",
+          "count": 4,
+          "pages": [
+            347
+          ]
+        },
+        "Dataset": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            347
+          ]
+        },
+        "datasets": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            347,
+            358
+          ]
+        },
+        "drop_last": {
+          "category": "data-optim",
+          "count": 3,
+          "pages": [
+            347
+          ]
+        },
+        "kaiming_uniform_": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            351
+          ]
+        },
+        "nn.init": {
+          "category": "nn-core",
+          "count": 1,
+          "pages": [
+            351
+          ]
+        },
+        "nn.Linear": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            349,
+            352
+          ]
+        },
+        "nn.Module": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            351,
+            352
+          ]
+        },
+        "nn.Parameter": {
+          "category": "nn-core",
+          "count": 2,
+          "pages": [
+            351
+          ]
+        },
+        "num_workers": {
+          "category": "data-optim",
+          "count": 7,
+          "pages": [
+            347
+          ]
+        },
+        "pandas": {
+          "category": "ecosystem",
+          "count": 1,
+          "pages": [
+            346
+          ]
+        },
+        "tiktoken": {
+          "category": "ecosystem",
+          "count": 2,
+          "pages": [
+            347
+          ]
+        },
+        "torch.device": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            349,
+            354
+          ]
+        },
+        "torch.empty": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            351
+          ]
+        },
+        "torch.linspace": {
+          "category": "torch-core",
+          "count": 2,
+          "pages": [
+            357
+          ]
+        },
+        "torch.manual_seed": {
+          "category": "torch-core",
+          "count": 5,
+          "pages": [
+            347,
+            349,
+            350,
+            355,
+            356
+          ]
+        },
+        "torch.optim.AdamW": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            356
+          ]
+        },
+        "torch.zeros": {
+          "category": "torch-core",
+          "count": 1,
+          "pages": [
+            351
+          ]
+        },
+        "weight_decay": {
+          "category": "data-optim",
+          "count": 1,
+          "pages": [
+            356
+          ]
+        }
+      }
+    }
+  },
+  "first_appearance_by_api": {
+    "datasets": {
+      "section": "ch01",
+      "page": 24,
+      "category": "ecosystem"
+    },
+    "Dataset": {
+      "section": "ch01",
+      "page": 33,
+      "category": "data-optim"
+    },
+    "advantage": {
+      "section": "ch02",
+      "page": 42,
+      "category": "concept"
+    },
+    "tiktoken": {
+      "section": "ch02",
+      "page": 55,
+      "category": "ecosystem"
+    },
+    "tokenizers": {
+      "section": "ch02",
+      "page": 56,
+      "category": "ecosystem"
+    },
+    "DataLoader": {
+      "section": "ch02",
+      "page": 59,
+      "category": "data-optim"
+    },
+    "torch.tensor": {
+      "section": "ch02",
+      "page": 60,
+      "category": "torch-core"
+    },
+    "num_workers": {
+      "section": "ch02",
+      "page": 60,
+      "category": "data-optim"
+    },
+    "drop_last": {
+      "section": "ch02",
+      "page": 60,
+      "category": "data-optim"
+    },
+    "batch_size": {
+      "section": "ch02",
+      "page": 60,
+      "category": "data-optim"
+    },
+    "torch.manual_seed": {
+      "section": "ch02",
+      "page": 64,
+      "category": "torch-core"
+    },
+    "nn.Embedding": {
+      "section": "ch02",
+      "page": 64,
+      "category": "nn-core"
+    },
+    ".shape": {
+      "section": "ch02",
+      "page": 68,
+      "category": "tensor-method"
+    },
+    "torch.arange": {
+      "section": "ch02",
+      "page": 69,
+      "category": "torch-core"
+    },
+    "torch.empty": {
+      "section": "ch03",
+      "page": 80,
+      "category": "torch-core"
+    },
+    "torch.dot": {
+      "section": "ch03",
+      "page": 80,
+      "category": "torch-core"
+    },
+    ".dot": {
+      "section": "ch03",
+      "page": 80,
+      "category": "tensor-method"
+    },
+    ".sum": {
+      "section": "ch03",
+      "page": 81,
+      "category": "tensor-method"
+    },
+    "torch.zeros": {
+      "section": "ch03",
+      "page": 82,
+      "category": "torch-core"
+    },
+    "torch.exp": {
+      "section": "ch03",
+      "page": 82,
+      "category": "torch-core"
+    },
+    ".exp": {
+      "section": "ch03",
+      "page": 82,
+      "category": "tensor-method"
+    },
+    ".softmax": {
+      "section": "ch03",
+      "page": 82,
+      "category": "tensor-method"
+    },
+    ".T": {
+      "section": "ch03",
+      "page": 84,
+      "category": "tensor-method"
+    },
+    "torch.rand": {
+      "section": "ch03",
+      "page": 88,
+      "category": "torch-core"
+    },
+    "nn.Parameter": {
+      "section": "ch03",
+      "page": 88,
+      "category": "nn-core"
+    },
+    "nn.Module": {
+      "section": "ch03",
+      "page": 92,
+      "category": "nn-core"
+    },
+    "nn.Linear": {
+      "section": "ch03",
+      "page": 93,
+      "category": "nn-core"
+    },
+    "torch.ones": {
+      "section": "ch03",
+      "page": 97,
+      "category": "torch-core"
+    },
+    "torch.tril": {
+      "section": "ch03",
+      "page": 97,
+      "category": "torch-core"
+    },
+    ".tril": {
+      "section": "ch03",
+      "page": 97,
+      "category": "tensor-method"
+    },
+    "torch.inf": {
+      "section": "ch03",
+      "page": 99,
+      "category": "torch-core"
+    },
+    "torch.triu": {
+      "section": "ch03",
+      "page": 99,
+      "category": "torch-core"
+    },
+    ".masked_fill": {
+      "section": "ch03",
+      "page": 99,
+      "category": "tensor-method"
+    },
+    ".triu": {
+      "section": "ch03",
+      "page": 99,
+      "category": "tensor-method"
+    },
+    ".bool": {
+      "section": "ch03",
+      "page": 99,
+      "category": "tensor-method"
+    },
+    "nn.Dropout": {
+      "section": "ch03",
+      "page": 100,
+      "category": "nn-core"
+    },
+    "torch.stack": {
+      "section": "ch03",
+      "page": 102,
+      "category": "torch-core"
+    },
+    ".stack": {
+      "section": "ch03",
+      "page": 102,
+      "category": "tensor-method"
+    },
+    ".transpose": {
+      "section": "ch03",
+      "page": 103,
+      "category": "tensor-method"
+    },
+    ".masked_fill_": {
+      "section": "ch03",
+      "page": 103,
+      "category": "tensor-method"
+    },
+    ".register_buffer": {
+      "section": "ch03",
+      "page": 103,
+      "category": "tensor-method"
+    },
+    "torch.cat": {
+      "section": "ch03",
+      "page": 106,
+      "category": "torch-core"
+    },
+    ".cat": {
+      "section": "ch03",
+      "page": 106,
+      "category": "tensor-method"
+    },
+    "nn.ModuleList": {
+      "section": "ch03",
+      "page": 106,
+      "category": "nn-core"
+    },
+    ".view": {
+      "section": "ch03",
+      "page": 109,
+      "category": "tensor-method"
+    },
+    ".contiguous": {
+      "section": "ch03",
+      "page": 109,
+      "category": "tensor-method"
+    },
+    ".device": {
+      "section": "ch04",
+      "page": 118,
+      "category": "tensor-method"
+    },
+    "nn.Sequential": {
+      "section": "ch04",
+      "page": 118,
+      "category": "nn-core"
+    },
+    "torch.randn": {
+      "section": "ch04",
+      "page": 122,
+      "category": "torch-core"
+    },
+    "nn.ReLU": {
+      "section": "ch04",
+      "page": 122,
+      "category": "nn-core"
+    },
+    ".mean": {
+      "section": "ch04",
+      "page": 123,
+      "category": "tensor-method"
+    },
+    ".var": {
+      "section": "ch04",
+      "page": 123,
+      "category": "tensor-method"
+    },
+    "torch.set_printoptions": {
+      "section": "ch04",
+      "page": 124,
+      "category": "torch-core"
+    },
+    "torch.sqrt": {
+      "section": "ch04",
+      "page": 124,
+      "category": "torch-core"
+    },
+    ".sqrt": {
+      "section": "ch04",
+      "page": 124,
+      "category": "tensor-method"
+    },
+    "torch.pi": {
+      "section": "ch04",
+      "page": 127,
+      "category": "torch-core"
+    },
+    "torch.pow": {
+      "section": "ch04",
+      "page": 127,
+      "category": "torch-core"
+    },
+    "torch.tanh": {
+      "section": "ch04",
+      "page": 127,
+      "category": "torch-core"
+    },
+    ".pow": {
+      "section": "ch04",
+      "page": 127,
+      "category": "tensor-method"
+    },
+    ".tanh": {
+      "section": "ch04",
+      "page": 127,
+      "category": "tensor-method"
+    },
+    "SwiGLU": {
+      "section": "ch04",
+      "page": 127,
+      "category": "concept"
+    },
+    "torch.linspace": {
+      "section": "ch04",
+      "page": 128,
+      "category": "torch-core"
+    },
+    "matplotlib": {
+      "section": "ch04",
+      "page": 128,
+      "category": "ecosystem"
+    },
+    ".backward": {
+      "section": "ch04",
+      "page": 133,
+      "category": "tensor-method"
+    },
+    "nn.MSELoss": {
+      "section": "ch04",
+      "page": 133,
+      "category": "nn-core"
+    },
+    ".abs": {
+      "section": "ch04",
+      "page": 134,
+      "category": "tensor-method"
+    },
+    ".item": {
+      "section": "ch04",
+      "page": 134,
+      "category": "tensor-method"
+    },
+    ".named_parameters": {
+      "section": "ch04",
+      "page": 134,
+      "category": "tensor-method"
+    },
+    ".grad": {
+      "section": "ch04",
+      "page": 134,
+      "category": "tensor-method"
+    },
+    ".numel": {
+      "section": "ch04",
+      "page": 142,
+      "category": "tensor-method"
+    },
+    ".parameters": {
+      "section": "ch04",
+      "page": 142,
+      "category": "tensor-method"
+    },
+    "torch.no_grad": {
+      "section": "ch04",
+      "page": 146,
+      "category": "torch-core"
+    },
+    "torch.argmax": {
+      "section": "ch04",
+      "page": 146,
+      "category": "torch-core"
+    },
+    ".argmax": {
+      "section": "ch04",
+      "page": 146,
+      "category": "tensor-method"
+    },
+    ".unsqueeze": {
+      "section": "ch04",
+      "page": 147,
+      "category": "tensor-method"
+    },
+    ".eval": {
+      "section": "ch04",
+      "page": 148,
+      "category": "tensor-method"
+    },
+    ".squeeze": {
+      "section": "ch04",
+      "page": 149,
+      "category": "tensor-method"
+    },
+    ".tolist": {
+      "section": "ch04",
+      "page": 149,
+      "category": "tensor-method"
+    },
+    ".flatten": {
+      "section": "ch05",
+      "page": 156,
+      "category": "tensor-method"
+    },
+    "torch.log": {
+      "section": "ch05",
+      "page": 159,
+      "category": "torch-core"
+    },
+    ".log": {
+      "section": "ch05",
+      "page": 159,
+      "category": "tensor-method"
+    },
+    "entropy": {
+      "section": "ch05",
+      "page": 160,
+      "category": "concept"
+    },
+    "nn.functional": {
+      "section": "ch05",
+      "page": 161,
+      "category": "nn-core"
+    },
+    ".to": {
+      "section": "ch05",
+      "page": 166,
+      "category": "tensor-method"
+    },
+    "torch.device": {
+      "section": "ch05",
+      "page": 167,
+      "category": "torch-core"
+    },
+    ".cuda": {
+      "section": "ch05",
+      "page": 167,
+      "category": "tensor-method"
+    },
+    ".train": {
+      "section": "ch05",
+      "page": 169,
+      "category": "tensor-method"
+    },
+    ".zero_grad": {
+      "section": "ch05",
+      "page": 169,
+      "category": "tensor-method"
+    },
+    ".step": {
+      "section": "ch05",
+      "page": 169,
+      "category": "tensor-method"
+    },
+    "AdamW": {
+      "section": "ch05",
+      "page": 170,
+      "category": "data-optim"
+    },
+    "torch.optim.AdamW": {
+      "section": "ch05",
+      "page": 171,
+      "category": "data-optim"
+    },
+    "weight_decay": {
+      "section": "ch05",
+      "page": 171,
+      "category": "data-optim"
+    },
+    "torch.bincount": {
+      "section": "ch05",
+      "page": 175,
+      "category": "torch-core"
+    },
+    "torch.multinomial": {
+      "section": "ch05",
+      "page": 175,
+      "category": "torch-core"
+    },
+    ".multinomial": {
+      "section": "ch05",
+      "page": 175,
+      "category": "tensor-method"
+    },
+    ".bincount": {
+      "section": "ch05",
+      "page": 175,
+      "category": "tensor-method"
+    },
+    "torch.topk": {
+      "section": "ch05",
+      "page": 178,
+      "category": "torch-core"
+    },
+    ".topk": {
+      "section": "ch05",
+      "page": 178,
+      "category": "tensor-method"
+    },
+    "top_k": {
+      "section": "ch05",
+      "page": 178,
+      "category": "concept"
+    },
+    "torch.where": {
+      "section": "ch05",
+      "page": 179,
+      "category": "torch-core"
+    },
+    ".where": {
+      "section": "ch05",
+      "page": 179,
+      "category": "tensor-method"
+    },
+    "torch.save": {
+      "section": "ch05",
+      "page": 181,
+      "category": "torch-core"
+    },
+    ".state_dict": {
+      "section": "ch05",
+      "page": 181,
+      "category": "tensor-method"
+    },
+    "torch.load": {
+      "section": "ch05",
+      "page": 182,
+      "category": "torch-core"
+    },
+    ".load_state_dict": {
+      "section": "ch05",
+      "page": 182,
+      "category": "tensor-method"
+    },
+    "map_location": {
+      "section": "ch05",
+      "page": 182,
+      "category": "data-optim"
+    },
+    "tqdm": {
+      "section": "ch05",
+      "page": 183,
+      "category": "ecosystem"
+    },
+    "pandas": {
+      "section": "ch06",
+      "page": 195,
+      "category": "ecosystem"
+    },
+    "torch.long": {
+      "section": "ch06",
+      "page": 199,
+      "category": "torch-core"
+    },
+    ".long": {
+      "section": "ch06",
+      "page": 199,
+      "category": "tensor-method"
+    },
+    ".requires_grad": {
+      "section": "ch06",
+      "page": 208,
+      "category": "tensor-method"
+    },
+    "torch.nonzero": {
+      "section": "ch07",
+      "page": 242,
+      "category": "torch-core"
+    },
+    ".nonzero": {
+      "section": "ch07",
+      "page": 242,
+      "category": "tensor-method"
+    },
+    "ignore_index": {
+      "section": "ch07",
+      "page": 242,
+      "category": "data-optim"
+    },
+    ".mps": {
+      "section": "ch07",
+      "page": 246,
+      "category": "tensor-method"
+    },
+    "collate_fn": {
+      "section": "ch07",
+      "page": 247,
+      "category": "data-optim"
+    },
+    "psutil": {
+      "section": "ch07",
+      "page": 263,
+      "category": "ecosystem"
+    },
+    ".dtype": {
+      "section": "app_a",
+      "page": 281,
+      "category": "tensor-method"
+    },
+    ".reshape": {
+      "section": "app_a",
+      "page": 282,
+      "category": "tensor-method"
+    },
+    ".matmul": {
+      "section": "app_a",
+      "page": 283,
+      "category": "tensor-method"
+    },
+    "torch.optim.SGD": {
+      "section": "app_a",
+      "page": 296,
+      "category": "data-optim"
+    },
+    "F.cross_entropy": {
+      "section": "app_a",
+      "page": 297,
+      "category": "nn-core"
+    },
+    "DistributedSampler": {
+      "section": "app_a",
+      "page": 305,
+      "category": "data-optim"
+    },
+    "DistributedDataParallel": {
+      "section": "app_a",
+      "page": 306,
+      "category": "data-optim"
+    },
+    "init_process_group": {
+      "section": "app_a",
+      "page": 306,
+      "category": "data-optim"
+    },
+    "destroy_process_group": {
+      "section": "app_a",
+      "page": 306,
+      "category": "data-optim"
+    },
+    "mp.spawn": {
+      "section": "app_a",
+      "page": 307,
+      "category": "data-optim"
+    },
+    "pin_memory": {
+      "section": "app_a",
+      "page": 307,
+      "category": "data-optim"
+    },
+    "RMSNorm": {
+      "section": "app_b",
+      "page": 314,
+      "category": "concept"
+    },
+    "top-p": {
+      "section": "app_b",
+      "page": 317,
+      "category": "concept"
+    },
+    "optimizer.param_groups": {
+      "section": "app_d",
+      "page": 337,
+      "category": "nn-core"
+    },
+    "param_groups": {
+      "section": "app_d",
+      "page": 337,
+      "category": "nn-core"
+    },
+    ".max": {
+      "section": "app_d",
+      "page": 340,
+      "category": "tensor-method"
+    },
+    "clip_grad_norm_": {
+      "section": "app_d",
+      "page": 341,
+      "category": "nn-core"
+    },
+    "nn.init": {
+      "section": "app_e",
+      "page": 351,
+      "category": "nn-core"
+    },
+    "kaiming_uniform_": {
+      "section": "app_e",
+      "page": 351,
+      "category": "nn-core"
+    },
+    ".named_children": {
+      "section": "app_e",
+      "page": 352,
+      "category": "tensor-method"
+    }
+  },
+  "notable_extraction_warnings": [
+    "Bookmark/heading text loses the en dash in appendix titles: the PDF stores 'appendix A' followed by a U+FFFD replacement character before the title. Titles in this file are normalised to 'Appendix A'.",
+    "A few bookmark titles also contain U+FFFD replacement characters (for example subsection 7.9.1, 'What's next?'). Section titles in this file are normalised.",
+    "Chapter-end exercises are not bookmarked; exercise numbers were located with bounded `search` calls.",
+    "Printed folios sometimes merge with the first heading during text extraction (e.g. page 113 extracts '91Summary', page 197 extracts '1756.3 Creating data loaders'); folio detection used standalone lines.",
+    "Section page ranges tile their chapter: the final numbered section of each chapter absorbs the trailing 'Summary' pages, and unnumbered chapter-intro pages before the first section belong to the chapter range only.",
+    "The scan-apis 'ecosystem:datasets' hit is mostly the English word 'datasets' in prose, not the HF package; verify before treating it as a dependency.",
+    "Index pages (physical 359-370) and the blank page 272 are intentionally not mapped to any chapter."
+  ]
+}

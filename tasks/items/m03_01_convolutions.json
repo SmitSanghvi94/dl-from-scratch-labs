@@ -1,0 +1,134 @@
+{
+  "id": "m03_01_convolutions",
+  "title": "M3.1 Convolutions and Feature Maps",
+  "part": "course",
+  "module": "M3",
+  "book": "dl",
+  "wave": 3,
+  "priority": 20,
+  "status": "done",
+  "depends_on": [
+    "m01_02_mlp_multiclass"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 126,
+  "page_end": 139,
+  "printed_pages": "96-109",
+  "source_refs": [],
+  "notebook_path": "03_vision/m03_01_convolutions.ipynb",
+  "owned_files": [
+    "03_vision/m03_01_convolutions.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "nn.Conv2d",
+    "F.conv2d",
+    "nn.MaxPool2d",
+    "stride and padding"
+  ],
+  "referenced_gap_apis": [
+    "nn.Module",
+    "torch.randn"
+  ],
+  "required_lessons": [
+    "3.1 Convolution as a sliding feature detector",
+    "3.2 Padding, stride, and output shapes",
+    "3.3 Channels, kernels, and pooling",
+    "3.4 Building a convolutional block"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf7-m03_01_convolutions",
+    "author-wf8-m03_01_convolutions"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+rubric (7.2s cpu; 3 runs)",
+  "last_duration_sec": 7.2,
+  "review_report": "tasks/reviews/m03_01_convolutions.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T11:34:15Z",
+      "agent": "author-wf7-m03_01_convolutions",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T11:46:14Z",
+      "agent": "author-wf7-m03_01_convolutions",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 03_vision/m03_01_convolutions.ipynb --device cpu",
+      "duration_sec": 6.0
+    },
+    {
+      "ts": "2026-12-12T12:00:41Z",
+      "agent": "qa-wf7-m03_01_convolutions",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T12:08:05Z",
+      "agent": "qa-wf7-m03_01_convolutions",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail 9/10 (rubric 5): cell 7 mislabels window slices - step[1:4] measured [0.0,0.0,0.0] -> 0.0, not [0,0,1] -> 1.0; step[2:5] measured [0,0,1]; [1,1,1] is window 4. All other 21 numeric claims and 4 gotchas reproduce. Fix cell 7 only; see tasks/reviews/m03_01_convolutions.md",
+      "verified_cmd": "qa execute+validate+stats+rubric (7.4s, cpu)",
+      "duration_sec": 7.4,
+      "review_report": "tasks/reviews/m03_01_convolutions.md"
+    },
+    {
+      "ts": "2026-12-12T12:17:41Z",
+      "agent": "author-wf8-m03_01_convolutions",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T12:19:56Z",
+      "agent": "author-wf8-m03_01_convolutions",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 03_vision/m03_01_convolutions.ipynb --device cpu",
+      "duration_sec": 6.2
+    },
+    {
+      "ts": "2026-12-12T12:39:51Z",
+      "agent": "qa-wf8-m03_01_convolutions",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T12:53:08Z",
+      "agent": "qa-wf8-m03_01_convolutions",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+rubric (7.2s cpu; 3 runs)",
+      "duration_sec": 7.2,
+      "review_report": "tasks/reviews/m03_01_convolutions.md"
+    },
+    {
+      "ts": "2026-12-12T12:55:17Z",
+      "agent": "integrator-agent-56",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T12:55:30Z",
+      "agent": "integrator-agent-56",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

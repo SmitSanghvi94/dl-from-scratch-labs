@@ -1,0 +1,183 @@
+{
+  "id": "m04_01_autoencoders_vaes",
+  "title": "M4.1 Autoencoders and Variational Autoencoders",
+  "part": "course",
+  "module": "M4",
+  "book": "dl",
+  "wave": 7,
+  "priority": 25,
+  "status": "done",
+  "depends_on": [
+    "m03_02_cnn_classification"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 198,
+  "page_end": 224,
+  "printed_pages": "168-194",
+  "source_refs": [],
+  "notebook_path": "04_representation/m04_01_autoencoders_vaes.ipynb",
+  "owned_files": [
+    "04_representation/m04_01_autoencoders_vaes.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "nn.ConvTranspose2d",
+    "reconstruction loss",
+    "reparameterization trick",
+    "VAE KL loss",
+    "torch.randn_like"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d"
+  ],
+  "required_lessons": [
+    "4.1 Encoder-decoder architectures and bottlenecks",
+    "4.2 Denoising autoencoders",
+    "4.3 Variational autoencoders: a probabilistic latent space",
+    "4.4 Generating and interpolating with a VAE"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf14-m04_01_autoencoders_vaes",
+    "author-wf15-m04_01_autoencoders_vaes",
+    "author-recheck-m04-01"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute(10.4s,cpu)+validate+stats+replay+rubric",
+  "last_duration_sec": 372.0,
+  "review_report": "tasks/reviews/m04_01_autoencoders_vaes.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T19:03:08Z",
+      "agent": "author-wf14-m04_01_autoencoders_vaes",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T19:29:14Z",
+      "agent": "author-wf14-m04_01_autoencoders_vaes",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_01_autoencoders_vaes.ipynb --device cpu",
+      "duration_sec": 10.0
+    },
+    {
+      "ts": "2026-12-12T19:49:39Z",
+      "agent": "qa-wf14-m04_01_autoencoders_vaes",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T19:54:47Z",
+      "agent": "qa-wf14-m04_01_autoencoders_vaes",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (8/10): cell 9 says 16 bright pixels (actual 4 of 16); cell 48 calls 9569 params 'about a tenth' of 17411 (actually 55%) with a false channel-width reason; cell 92 inverts the 0.183-0.6 pixel range; rubric 8: no model is ever .to(DEVICE) while batches are (cells 28/78) -> device mismatch on any accelerator host",
+      "verified_cmd": "qa execute(11.2s,cpu)+validate+stats+rubric",
+      "duration_sec": 11.0,
+      "review_report": "tasks/reviews/m04_01_autoencoders_vaes.md"
+    },
+    {
+      "ts": "2026-12-12T20:00:07Z",
+      "agent": "author-wf15-m04_01_autoencoders_vaes",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T20:14:28Z",
+      "agent": "author-wf15-m04_01_autoencoders_vaes",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_01_autoencoders_vaes.ipynb --device cpu",
+      "duration_sec": 9.0
+    },
+    {
+      "ts": "2026-12-12T20:14:57Z",
+      "agent": "qa-wf15-m04_01_autoencoders_vaes",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T20:21:06Z",
+      "agent": "qa-wf15-m04_01_autoencoders_vaes",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (9/10): rubric 5 - cell 44 Watch-out claims the printed batch is not the training loop's first batch and that re-running cell 43 changes the frames; both do not reproduce (torch.equal==True; identical sum 8663.5). B1-B4 from round 1 verified fixed. | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "qa execute(9.8s,cpu)+validate+stats+rubric+replay",
+      "duration_sec": 600.0,
+      "review_report": "tasks/reviews/m04_01_autoencoders_vaes.md"
+    },
+    {
+      "ts": "2026-12-12T20:28:51Z",
+      "agent": "dbg-m04-01-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-12T20:34:44Z",
+      "agent": "dbg-m04-01-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed VAE blocking claims; ready for author/QA recheck",
+      "verified_cmd": "debugger execute(10.5s,cpu)+validate+stats+replay",
+      "duration_sec": 10.0
+    },
+    {
+      "ts": "2026-12-12T20:35:45Z",
+      "agent": "author-recheck-m04-01",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T20:40:50Z",
+      "agent": "author-recheck-m04-01",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 15.9
+    },
+    {
+      "ts": "2026-12-12T20:41:57Z",
+      "agent": "qa-m04-01-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T20:48:17Z",
+      "agent": "qa-m04-01-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute(10.4s,cpu)+validate+stats+replay+rubric",
+      "duration_sec": 372.0,
+      "review_report": "tasks/reviews/m04_01_autoencoders_vaes.md"
+    },
+    {
+      "ts": "2026-12-12T20:48:45Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T20:49:06Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

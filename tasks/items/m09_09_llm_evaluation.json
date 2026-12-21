@@ -1,0 +1,61 @@
+{
+  "id": "m09_09_llm_evaluation",
+  "title": "M9.9 Evaluating LLMs: Benchmarks, Elo, and Judges",
+  "part": "course",
+  "module": "M9",
+  "book": "book2",
+  "wave": 12,
+  "priority": 58,
+  "status": "queued",
+  "depends_on": [
+    "m09_03_math_verifier",
+    "m06_06_qwen3_model"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 402,
+  "page_end": 421,
+  "printed_pages": "377-396",
+  "source_refs": [
+    {
+      "book": "book2",
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 26,
+      "page_end": 42,
+      "note": "reasoning model evaluation framing"
+    }
+  ],
+  "notebook_path": "09_reasoning_rl/m09_09_llm_evaluation.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_09_llm_evaluation.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "multiple-choice evaluation",
+    "Elo rating",
+    "LLM-as-a-judge"
+  ],
+  "referenced_gap_apis": [
+    "sympy",
+    "qwen3 model"
+  ],
+  "required_lessons": [
+    "9.34 Evaluation taxonomy for LLMs and reasoning models",
+    "9.35 Multiple-choice evaluation (MMLU-style)",
+    "9.36 Pairwise preferences and Elo leaderboards",
+    "9.37 LLM-as-a-judge rubrics and position bias"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [],
+  "attempts": 0,
+  "max_attempts": 2,
+  "last_verified_cmd": null,
+  "last_duration_sec": null,
+  "review_report": null,
+  "request_file": null,
+  "history": [],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# Source books: copyrighted, read-only study material. Never tracked.
+# ---------------------------------------------------------------------------
+books/
+*.pdf
+
+# ---------------------------------------------------------------------------
+# Python artifacts
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Virtual environments & caches
+.venv/
+.venv*/
+venv/
+uv-cache/
+
+# Notebook state
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Tests / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Generated artifacts: datasets, weights, checkpoints, temp scratch
+# ---------------------------------------------------------------------------
+artifacts/
+artifacts/tmp/
+
+# Model weights / checkpoints / tokenizer blobs
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+*.npz
+*.msgpack
+
+# Dataset / download caches
+.cache/
+cache/
+data_cache/
+hf_cache/
+tiktoken_cache/
+tokenizer_cache/
+*.parquet
+*.arrow
+*.jsonl
+*.csv
+*.tsv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------------------------------------------------------------------------
+# Queue / process locks (owned by scripts/task_ctl.py)
+# ---------------------------------------------------------------------------
+tasks/.lock
+artifacts/.gpu.lock
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# chainlit creates these on first import in some versions
+.chainlit/
+.files/

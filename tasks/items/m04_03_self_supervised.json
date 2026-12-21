@@ -1,0 +1,131 @@
+{
+  "id": "m04_03_self_supervised",
+  "title": "M4.3 Self-Supervised Representation Learning",
+  "part": "course",
+  "module": "M4",
+  "book": "dl",
+  "wave": 7,
+  "priority": 27,
+  "status": "done",
+  "depends_on": [
+    "m03_02_cnn_classification"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 282,
+  "page_end": 308,
+  "printed_pages": "252-278",
+  "source_refs": [],
+  "notebook_path": "04_representation/m04_03_self_supervised.ipynb",
+  "owned_files": [
+    "04_representation/m04_03_self_supervised.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "pretext task",
+    "contrastive loss"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d",
+    "DataLoader"
+  ],
+  "required_lessons": [
+    "4.9 Self-supervised learning without labels",
+    "4.10 Pretext tasks and representation quality",
+    "4.11 Localizing particles with LodeSTAR-style training"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf16-m04_03_self_supervised",
+    "author-wf17-m04_03_self_supervised"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 13.8,
+  "review_report": "tasks/reviews/m04_03_self_supervised.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T20:28:52Z",
+      "agent": "author-wf16-m04_03_self_supervised",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T20:55:41Z",
+      "agent": "author-wf16-m04_03_self_supervised",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_03_self_supervised.ipynb --device cpu",
+      "duration_sec": 12.3
+    },
+    {
+      "ts": "2026-12-12T20:56:15Z",
+      "agent": "qa-wf16-m04_03_self_supervised",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T21:06:12Z",
+      "agent": "qa-wf16-m04_03_self_supervised",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (9/10): cell 10 gotcha claim does not reproduce (mask-before-divide equals divide-before-mask, 0.05472467); cells 30/32 misdescribe probe standardisation (all 144 train feats) and 'without re-running the encoder'",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 14.2,
+      "review_report": "tasks/reviews/m04_03_self_supervised.md"
+    },
+    {
+      "ts": "2026-12-12T21:08:48Z",
+      "agent": "author-wf17-m04_03_self_supervised",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T21:12:10Z",
+      "agent": "author-wf17-m04_03_self_supervised",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 04_representation/m04_03_self_supervised.ipynb --device cpu",
+      "duration_sec": 12.7
+    },
+    {
+      "ts": "2026-12-12T21:14:56Z",
+      "agent": "qa-wf17-m04_03_self_supervised",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T21:30:26Z",
+      "agent": "qa-wf17-m04_03_self_supervised",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 13.8,
+      "review_report": "tasks/reviews/m04_03_self_supervised.md"
+    },
+    {
+      "ts": "2026-12-12T21:31:32Z",
+      "agent": "integrator-agent-117",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T21:31:40Z",
+      "agent": "integrator-agent-117",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

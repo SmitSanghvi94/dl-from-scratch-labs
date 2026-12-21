@@ -1,0 +1,131 @@
+{
+  "id": "m10_03_chat_capstone",
+  "title": "M10.3 Chat Interface and Capstone",
+  "part": "course",
+  "module": "M10",
+  "book": "book2",
+  "wave": 14,
+  "priority": 62,
+  "status": "done",
+  "depends_on": [
+    "m10_02_batching_throughput",
+    "m09_04_inference_scaling"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 422,
+  "page_end": 433,
+  "printed_pages": "397-408",
+  "source_refs": [],
+  "notebook_path": "10_deployment/m10_03_chat_capstone.ipynb",
+  "owned_files": [
+    "10_deployment/m10_03_chat_capstone.ipynb",
+    "src/from_scratch_lib/book2/chat.py",
+    "tests/book2/test_chat.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/chat.py",
+  "test_file": "tests/book2/test_chat.py",
+  "owned_gap_apis": [
+    "chainlit",
+    "chat history"
+  ],
+  "referenced_gap_apis": [
+    "KV cache preallocation"
+  ],
+  "required_lessons": [
+    "10.8 From notebook to chat application",
+    "10.9 A Chainlit single-turn interface",
+    "10.10 Multi-turn chat and a capstone demo"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf27-m10_03_chat_capstone",
+    "author-wf28-m10_03_chat_capstone"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 18.5,
+  "review_report": "tasks/reviews/m10_03_chat_capstone.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-14T07:06:09Z",
+      "agent": "author-wf27-m10_03_chat_capstone",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T07:22:33Z",
+      "agent": "author-wf27-m10_03_chat_capstone",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 10_deployment/m10_03_chat_capstone.ipynb --device cpu",
+      "duration_sec": 18.0
+    },
+    {
+      "ts": "2026-12-14T07:29:36Z",
+      "agent": "qa-wf27-m10_03_chat_capstone",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T07:40:19Z",
+      "agent": "qa-wf27-m10_03_chat_capstone",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: rubric 8 else branch unfaithful/unrunnable (config is not QWEN_CONFIG_06_B; released weights load_state_dict 0/135 keys, 311 unexpected; no official-weights fallback; own checkpoint unreadable); rubric 5 cell 10 gotcha does not reproduce (unmasked 400-step loss 0.038, non-empty replies 5/5) and cells 58/60 claim greedy while LibrarySession samples at temperature 0.7; regenerate stale qwen3_chat_app.py fixture.",
+      "review_report": "tasks/reviews/m10_03_chat_capstone.md"
+    },
+    {
+      "ts": "2026-12-14T07:42:32Z",
+      "agent": "author-wf28-m10_03_chat_capstone",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T08:04:20Z",
+      "agent": "author-wf28-m10_03_chat_capstone",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 10_deployment/m10_03_chat_capstone.ipynb --device cpu",
+      "duration_sec": 22.1
+    },
+    {
+      "ts": "2026-12-14T08:04:47Z",
+      "agent": "qa-wf28-m10_03_chat_capstone",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T08:17:25Z",
+      "agent": "qa-wf28-m10_03_chat_capstone",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 18.5,
+      "review_report": "tasks/reviews/m10_03_chat_capstone.md"
+    },
+    {
+      "ts": "2026-12-14T08:18:27Z",
+      "agent": "agent-190",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T08:21:11Z",
+      "agent": "agent-190",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

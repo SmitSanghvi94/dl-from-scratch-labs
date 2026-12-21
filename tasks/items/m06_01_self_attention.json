@@ -1,0 +1,148 @@
+{
+  "id": "m06_01_self_attention",
+  "title": "M6.1 Self-Attention and Multi-Head Attention",
+  "part": "course",
+  "module": "M6",
+  "book": "book1",
+  "wave": 7,
+  "priority": 35,
+  "status": "done",
+  "depends_on": [
+    "m05_03_attention_alignment",
+    "m01_01_neuron_classification"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 72,
+  "page_end": 113,
+  "printed_pages": "50-91",
+  "source_refs": [
+    {
+      "book": "dl",
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 356,
+      "page_end": 365,
+      "note": "attention intuition and alignment"
+    }
+  ],
+  "notebook_path": "06_transformers/m06_01_self_attention.ipynb",
+  "owned_files": [
+    "06_transformers/m06_01_self_attention.ipynb",
+    "src/from_scratch_lib/book1/attention.py",
+    "tests/book1/test_attention.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/attention.py",
+  "test_file": "tests/book1/test_attention.py",
+  "owned_gap_apis": [
+    "torch.tril",
+    "register_buffer",
+    "4D attention transpose",
+    ".contiguous",
+    "scaled dot-product attention",
+    "masked_fill"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear",
+    ".softmax",
+    "nn.Dropout"
+  ],
+  "required_lessons": [
+    "6.1 Why attention replaced recurrence",
+    "6.2 Queries, keys, values, and scaled dot products",
+    "6.3 Causal masking: hiding the future",
+    "6.4 Multi-head attention"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf16-m06_01_self_attention",
+    "author-wf17-m06_01_self_attention"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 6.4,
+  "review_report": "tasks/reviews/m06_01_self_attention.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T20:28:58Z",
+      "agent": "author-wf16-m06_01_self_attention",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T20:44:54Z",
+      "agent": "author-wf16-m06_01_self_attention",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_01_self_attention.ipynb --device cpu",
+      "duration_sec": 7.2
+    },
+    {
+      "ts": "2026-12-12T20:56:16Z",
+      "agent": "qa-wf16-m06_01_self_attention",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T21:02:31Z",
+      "agent": "qa-wf16-m06_01_self_attention",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5): cell 46 (2,8,8) mask-broadcast gotcha contradicted by RuntimeError; cell 20 second-backward gotcha does not reproduce; 2 cell-indexed Markdown fixes; 9 advisories",
+      "verified_cmd": "qa execute+validate+stats+replay+ruff+pytest+rubric",
+      "duration_sec": 7.0,
+      "review_report": "tasks/reviews/m06_01_self_attention.md"
+    },
+    {
+      "ts": "2026-12-12T21:08:46Z",
+      "agent": "author-wf17-m06_01_self_attention",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T21:14:32Z",
+      "agent": "author-wf17-m06_01_self_attention",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_01_self_attention.ipynb --device cpu",
+      "duration_sec": 6.8
+    },
+    {
+      "ts": "2026-12-12T21:14:56Z",
+      "agent": "qa-wf17-m06_01_self_attention",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T21:19:40Z",
+      "agent": "qa-wf17-m06_01_self_attention",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 6.4,
+      "review_report": "tasks/reviews/m06_01_self_attention.md"
+    },
+    {
+      "ts": "2026-12-12T21:29:08Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T21:29:42Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

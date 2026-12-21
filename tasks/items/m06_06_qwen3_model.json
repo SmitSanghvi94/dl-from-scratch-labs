@@ -1,0 +1,102 @@
+{
+  "id": "m06_06_qwen3_model",
+  "title": "M6.6 Assembling and Running a Qwen3 Model",
+  "part": "course",
+  "module": "M6",
+  "book": "book2",
+  "wave": 11,
+  "priority": 40,
+  "status": "done",
+  "depends_on": [
+    "m06_05_qwen3_primitives"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 378,
+  "page_end": 382,
+  "printed_pages": "353-357",
+  "source_refs": [],
+  "notebook_path": "06_transformers/m06_06_qwen3_model.ipynb",
+  "owned_files": [
+    "06_transformers/m06_06_qwen3_model.ipynb",
+    "src/from_scratch_lib/book2/qwen3_model.py",
+    "tests/book2/test_qwen3_model.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/qwen3_model.py",
+  "test_file": "tests/book2/test_qwen3_model.py",
+  "owned_gap_apis": [
+    "tie embeddings",
+    "qwen3 model",
+    "safetensors.torch"
+  ],
+  "referenced_gap_apis": [
+    "RMSNorm",
+    "GQA",
+    "SwiGLU"
+  ],
+  "required_lessons": [
+    "6.20 Assembling Qwen3",
+    "6.21 Parameter counting and shape checks",
+    "6.22 Loading and running a Qwen3 checkpoint"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf22-m06_06_qwen3_model"
+  ],
+  "attempts": 1,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 8.0,
+  "review_report": "tasks/reviews/m06_06_qwen3_model.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T00:08:28Z",
+      "agent": "author-wf22-m06_06_qwen3_model",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T00:22:51Z",
+      "agent": "author-wf22-m06_06_qwen3_model",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_06_qwen3_model.ipynb --device cpu",
+      "duration_sec": 6.0
+    },
+    {
+      "ts": "2026-12-13T00:23:07Z",
+      "agent": "qa-wf22-m06_06_qwen3_model",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T00:28:44Z",
+      "agent": "qa-wf22-m06_06_qwen3_model",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 8.0,
+      "review_report": "tasks/reviews/m06_06_qwen3_model.md"
+    },
+    {
+      "ts": "2026-12-13T00:29:13Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T00:30:05Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

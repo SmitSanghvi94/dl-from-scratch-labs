@@ -1,0 +1,171 @@
+{
+  "id": "m09_07_grpo_stabilization",
+  "title": "M9.7 Stabilizing GRPO",
+  "part": "course",
+  "module": "M9",
+  "book": "book2",
+  "wave": 14,
+  "priority": 56,
+  "status": "done",
+  "depends_on": [
+    "m09_06_grpo"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 250,
+  "page_end": 291,
+  "printed_pages": "225-266",
+  "source_refs": [],
+  "notebook_path": "09_reasoning_rl/m09_07_grpo_stabilization.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_07_grpo_stabilization.ipynb",
+    "src/from_scratch_lib/book2/grpo_stable.py",
+    "tests/book2/test_grpo_stable.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/grpo_stable.py",
+  "test_file": "tests/book2/test_grpo_stable.py",
+  "owned_gap_apis": [
+    "KL divergence estimation",
+    "entropy tracking"
+  ],
+  "referenced_gap_apis": [
+    "torch.clamp",
+    "clip_grad_norm_",
+    ".detach"
+  ],
+  "required_lessons": [
+    "9.26 Tracking GRPO health",
+    "9.27 Clipped policy ratios",
+    "9.28 The KL penalty",
+    "9.29 Format rewards and a stabilized trainer"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-m09-07",
+    "author-m09-07-2",
+    "author-recheck-m09-07"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 10.7,
+  "review_report": "tasks/reviews/m09_07_grpo_stabilization.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-14T08:21:09Z",
+      "agent": "author-m09-07",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T09:05:17Z",
+      "agent": "lead",
+      "from": "in_progress",
+      "to": "blocked",
+      "note": "author-m09-07 failed mid-task; requeue for fresh author"
+    },
+    {
+      "ts": "2026-12-14T09:05:17Z",
+      "agent": "lead",
+      "from": "blocked",
+      "to": "queued",
+      "note": "requeued for fresh author attempt"
+    },
+    {
+      "ts": "2026-12-14T09:07:28Z",
+      "agent": "author-m09-07-2",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T09:50:12Z",
+      "agent": "author-m09-07-2",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_07_grpo_stabilization.ipynb --device cpu",
+      "duration_sec": 9.0
+    },
+    {
+      "ts": "2026-12-14T09:53:03Z",
+      "agent": "qa-m09-07",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T10:08:27Z",
+      "agent": "qa-m09-07",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA FAIL rubric 5: 9.28 KL micro-lesson cell 57 inverts the r=pi_ref/pi_theta reading and its gradient gotcha contradicts executed cell 58 (at r=20 dk3/dlogp=-19 -> probability pushed up, not down); cell 53 k1 sign also wrong. Advisory: cell 14 'nine-position' (12), cell 2 'two-digit' operands. All else passes. | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 9.1,
+      "review_report": "tasks/reviews/m09_07_grpo_stabilization.md"
+    },
+    {
+      "ts": "2026-12-14T10:09:24Z",
+      "agent": "dbg-m09-07-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T10:21:19Z",
+      "agent": "dbg-m09-07-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger unified KL ratio convention; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T10:22:23Z",
+      "agent": "author-recheck-m09-07",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T10:28:47Z",
+      "agent": "author-recheck-m09-07",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute 09_reasoning_rl/m09_07_grpo_stabilization.ipynb --device cpu",
+      "duration_sec": 384.0
+    },
+    {
+      "ts": "2026-12-14T10:31:20Z",
+      "agent": "qa-m09-07-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T10:46:37Z",
+      "agent": "qa-m09-07-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 10.7,
+      "review_report": "tasks/reviews/m09_07_grpo_stabilization.md"
+    },
+    {
+      "ts": "2026-12-14T10:46:54Z",
+      "agent": "agent-200",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T10:47:43Z",
+      "agent": "agent-200",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

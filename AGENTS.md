@@ -1,0 +1,197 @@
+# AGENTS.md — Deep Learning → Modern LLM Lab Handbook
+
+This is the persistent onboarding guide for every human or agent working here.
+Read it first. Deeper standards live in `STYLE_GUIDE.md`, `CURRICULUM.md`, and
+`INTERFACES.md`.
+
+## Mission
+
+Build a **fundamentals-first deep learning course** that ends with modern LLM
+architectures, reasoning models, and deployment. It is delivered as executable,
+executed, verified Jupyter notebooks, starting from zero PyTorch knowledge.
+
+**The course does not follow any book's table of contents.** The three books are
+authoritative *references* for coverage and correctness; the module order, lesson
+titles, examples, exercises, and notebook structure are designed as a learning path.
+See `CURRICULUM.md`. **PyTorch is taught just in time**: there is no standalone
+PyTorch-fundamentals module. Tensors and autograd are introduced in M1.1, modules and
+data loaders in M1.2, checkpointing in M1.3, `nn.Module` subclasses in M2.3, and every
+later notebook teaches each new API where it is first needed, then links back.
+
+## Course modules
+
+| Module | Theme |
+| :--- | :--- |
+| M1 | Learning from data + just-in-time PyTorch: tensors/autograd → neuron → MLP → multiclass → regression → batches/splits → checkpoints |
+| M2 | Training deep networks: optimizers, regularization, normalization, schedules, debugging |
+| M3 | Convolutional vision: convolutions, CNNs, augmentation, transfer learning |
+| M4 | Representation learning: autoencoders, VAEs, U-Nets, self-supervised |
+| M5 | Sequences: RNN/LSTM, seq2seq, attention |
+| M6 | Transformers and modern LLM architectures: self-attention, GPT, ViT, Qwen3 |
+| M7 | LLM pipeline: tokenization, pretraining, decoding, GPT-2 weights, classification, instruction tuning, LoRA |
+| M8 | Generative models: GANs, diffusion, text-to-image |
+| M9 | RL and reasoning: Q-learning, DQN, verifiers, inference scaling, GRPO, distillation |
+| M10 | Deployment: KV cache, torch.compile, batching, chat UI, capstone |
+| M11 | Electives: graph neural networks, active learning, reservoir computing |
+
+## Source books (read-only; gitignored)
+
+Both the files and their folder are strictly read-only: never move, rename, modify,
+delete, copy outside `books/`, stage, or commit them.
+
+| Alias | Exact filename | Pages | Printed offset | Role |
+| :--- | :--- | ---: | :--- | :--- |
+| `dl` | `[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf` | 683 | +30 | deep-learning fundamentals and projects |
+| `b1` | `Build a Large Language Model (From Scratch).pdf` | 370 | +22 | LLM architecture, pretraining, fine-tuning |
+| `b2` | `Build a Reasoning Model (From Scratch).pdf` | 440 | +25 | reasoning, RLVR/GRPO, distillation, deployment |
+
+### Windows long-path warning
+
+The `dl` filename is 219 characters and its full path is 260 characters, which
+exceeds the default Windows `MAX_PATH`. **Never open it with a normal path.**
+`scripts/inspect_pdf.py` accepts the alias `dl` and internally uses the `\\?\`
+extended-length prefix. All three aliases (`dl`, `b1`, `b2`) work:
+
+```powershell
+uv run python scripts/inspect_pdf.py info dl --json
+uv run python scripts/inspect_pdf.py info b1
+uv run python scripts/inspect_pdf.py info b2
+```
+
+Task manifests store the real `pdf_path`; when calling `inspect_pdf.py`, pass the
+alias from the table above (or the exact path, which the resolver also matches).
+
+Authoritative scan outputs: `tasks/meta/dl_scan.json`, `book1_scan.json`,
+`book2_scan.json`. Page numbers passed between agents are **1-indexed physical PDF
+pages**, inclusive. Never load a whole PDF: `pages` refuses ranges wider than 35
+pages unless `--force` is used.
+
+## Host environment (measured)
+
+| Fact | Value |
+| :--- | :--- |
+| OS / arch | Windows 11, x86_64 |
+| Python | 3.12.12 (managed by `uv`) |
+| PyTorch | 2.15.0+cpu |
+| Accelerators | **CPU only** (no CUDA, no XPU, MPS unavailable on Windows) |
+| Kernel | `llm-reasoning-lab` |
+| Deep-learning extras | `torchvision`, `scikit-learn`, `scipy` (for M3/M4/M8/M11) |
+
+Because the host is CPU-only, every notebook runs `FAST_DEMO = True` on CPU.
+`get_device()` still selects the best device generically; QA forces `cpu` through
+`LLM_LAB_DEVICE=cpu`.
+
+### Dependency decisions
+
+Managed **only** through `uv` (`uv sync --all-groups`; never raw `pip install`).
+
+- Core: `torch>=2.10,<3` (2.15.0+cpu), `numpy`, `matplotlib`, `matplotlib-inline`,
+  `tqdm`, `jupyterlab`, `ipykernel`, `nbformat`, `nbconvert`,
+  `torchvision`, `scikit-learn`, `scipy`.
+- `book1`: `tiktoken`, `pandas`, `safetensors`, `huggingface-hub`, `psutil`.
+- `book2`: `tokenizers>=0.21.2`, `sympy>=1.14.0`.
+- `dev`: `pypdf`, `pytest`, `ruff`.
+- `extra`: `datasets`, `chainlit`, plus **`opentelemetry-sdk<1.30`** to keep
+  `import chainlit` working (`traceloop` imports a `LogExporter` removed in newer
+  OpenTelemetry SDKs). Re-check that import if the lock raises the SDK again.
+- Editable install via `hatchling`, so `import from_scratch_lib` works from any
+  directory without `sys.path` hacks.
+
+## Repository map
+
+```text
+.agents/roles/          scout author qa integrator debugger prompt contracts
+books/                  three read-only PDFs (gitignored)
+artifacts/              datasets, fixtures, checkpoints, scratch (gitignored)
+artifacts/tmp/<task>/   per-task scratch; delete before finishing
+scripts/                inspect_pdf.py nb_tool.py task_ctl.py build_seed.py render_curriculum.py
+src/from_scratch_lib/   common.py + book1/ + book2/ promoted modules
+tests/                  test_common.py + book1/ + book2/ smoke tests
+tasks/meta/             dl_scan.json, book1_scan.json, book2_scan.json, seed_manifest.json
+tasks/items/            one JSON manifest per task
+tasks/reviews/          QA reports (<task_id>.md)
+tasks/requests/         escalations needing Orchestrator/human input
+01_learning/ … 11_electives/  M1-M11 notebooks
+```
+
+## CLI cheat sheet
+
+```powershell
+# PDF inspection (aliases: dl, b1, b2)
+uv run python scripts/inspect_pdf.py info  dl --json
+uv run python scripts/inspect_pdf.py toc   dl --max-pages 12
+uv run python scripts/inspect_pdf.py pages dl --start 32 --end 49
+uv run python scripts/inspect_pdf.py search b2 --query "KV cache" --max-hits 20
+uv run python scripts/inspect_pdf.py scan-apis b1 --ranges-json R.json --out A.json
+
+# Notebooks (never edit raw .ipynb JSON)
+uv run python scripts/nb_tool.py init NB.ipynb --kernel llm-reasoning-lab --overwrite
+uv run python scripts/nb_tool.py append-batch NB.ipynb --from-json SPEC.json
+uv run python scripts/nb_tool.py replace-cell NB.ipynb --index 7 --from-file cell.md
+uv run python scripts/nb_tool.py insert-cell NB.ipynb --index 3 --type code --from-file cell.py
+uv run python scripts/nb_tool.py read-outputs NB.ipynb --max-chars 2000
+uv run python scripts/nb_tool.py stats NB.ipynb --json
+uv run python scripts/nb_tool.py validate NB.ipynb --require-executed
+uv run python scripts/nb_tool.py execute NB.ipynb --device cpu --timeout 60
+
+# Task queue (atomic lock)
+uv run python scripts/task_ctl.py list --summary
+uv run python scripts/task_ctl.py list --ready --json
+uv run python scripts/task_ctl.py claim --role author --agent <id> --task-id <task> --json
+uv run python scripts/task_ctl.py transition <task> --to review --agent <id> --duration <sec>
+uv run python scripts/task_ctl.py heartbeat <task> --agent <id>
+uv run python scripts/task_ctl.py reclaim-stale --stale-minutes 45
+uv run python scripts/task_ctl.py render-progress
+
+# Course-wide structural check (links, execution, gap-API ownership, no M0 refs)
+uv run python scripts/check_course.py --brief
+```
+
+## Task lifecycle
+
+```text
+queued -> in_progress -> review -> in_review -> ready_to_integrate -> integrating -> done
+                 |                      |                               |
+                 v                      v                               v
+              blocked <-----------------+-------------------------------+
+              blocked -> debugging -> queued|blocked
+```
+
+- `claim --role author` increments `attempts` and appends `author_history`.
+- QA must be fresh: `author_history[-1] != qa_agent`.
+- `in_review -> queued` and `integrating -> queued` auto-block once
+  `attempts >= max_attempts`.
+- `reclaim-stale` reverts claims older than 45 minutes.
+
+## Write-ownership matrix (hard rule)
+
+| Role | May write (exclusively) | Must not edit |
+| :--- | :--- | :--- |
+| Orchestrator | `.gitignore`, `pyproject.toml`, `uv.lock`, `AGENTS.md`, `STYLE_GUIDE.md`, `INTERFACES.md`, `CURRICULUM.md`, `.agents/roles/*`, `scripts/*`, `src/from_scratch_lib/common.py`, `tests/test_common.py`, seeding/requeue | `books/`, notebook files |
+| Scout | `tasks/meta/<book>_scan.json` | everything else |
+| Author | only the claimed task's `owned_files` + `artifacts/tmp/<task_id>/*`; escalation in `tasks/requests/<task_id>.md` | `books/`, `__init__.py`, `PROGRESS.md`, `pyproject.toml`, `INTERFACES.md`, `scripts/`, other tasks' files |
+| QA | refreshed outputs of the task notebook, `tasks/reviews/<task_id>.md`, escalation request | notebook prose/code, `src/`, `tests/`, `books/`, `PROGRESS.md` |
+| Integrator | `src/from_scratch_lib/{book1,book2}/__init__.py`, `PROGRESS.md` (via render), scoped commit, review report on regression | `books/`, notebooks, `pyproject.toml`, `INTERFACES.md` |
+| Debugger | diagnostic patch inside `owned_files`, or proposal in `tasks/requests/<task_id>.md` | `books/`, `pyproject.toml`, `INTERFACES.md` |
+
+Package `__init__.py` files are never listed in a task's `owned_files`; the
+Integrator owns them.
+
+## Content rules (non-negotiable)
+
+1. **Original prose only.** The PDFs define coverage and correctness; every
+   sentence, analogy, ASCII diagram, exercise, and comment is freshly written.
+2. **Executable, not illustrative.** Every notebook runs top-to-bottom on CPU in
+   under 60 s. `FAST_DEMO = True` is the default and must not need network access,
+   API keys, gated repos, or >20 MB downloads. Keep the faithful full-scale
+   configuration in the `else:` branch.
+3. **No invented outputs.** Every number, shape, dtype, loss, token, image size,
+   and metric quoted in Markdown must match executed stdout.
+4. **Offline fixtures.** For images, sequences, text, graphs, weights, or datasets,
+   synthesise a tiny deterministic fixture under `get_artifacts_dir()` that has the
+   same format, key names, and loader path as the real asset.
+5. **Device and reproducibility.** Import from `from_scratch_lib.common`; call
+   `set_seed(123)`, resolve `DEVICE = get_device()`, and print both.
+6. `books/` and governance files are never touched by workers.
+
+The full cell contract and 10-point QA rubric are in `STYLE_GUIDE.md`.

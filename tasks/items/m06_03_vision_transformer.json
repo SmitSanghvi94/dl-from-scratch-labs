@@ -1,0 +1,99 @@
+{
+  "id": "m06_03_vision_transformer",
+  "title": "M6.3 Vision Transformers",
+  "part": "course",
+  "module": "M6",
+  "book": "dl",
+  "wave": 9,
+  "priority": 37,
+  "status": "done",
+  "depends_on": [
+    "m03_02_cnn_classification",
+    "m06_02_transformer_block"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 388,
+  "page_end": 402,
+  "printed_pages": "358-372",
+  "source_refs": [],
+  "notebook_path": "06_transformers/m06_03_vision_transformer.ipynb",
+  "owned_files": [
+    "06_transformers/m06_03_vision_transformer.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "patch embedding",
+    "class token"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d",
+    "nn.TransformerEncoderLayer"
+  ],
+  "required_lessons": [
+    "6.9 Images as sequences of patches",
+    "6.10 The class token and ViT training",
+    "6.11 Comparing CNNs and ViTs"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf20-m06_03_vision_transformer"
+  ],
+  "attempts": 1,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 8.7,
+  "review_report": "tasks/reviews/m06_03_vision_transformer.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T22:33:28Z",
+      "agent": "author-wf20-m06_03_vision_transformer",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:46:31Z",
+      "agent": "author-wf20-m06_03_vision_transformer",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_03_vision_transformer.ipynb --device cpu",
+      "duration_sec": 11.5
+    },
+    {
+      "ts": "2026-12-12T23:16:07Z",
+      "agent": "qa-m06-03",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T23:20:20Z",
+      "agent": "qa-m06-03",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 8.7,
+      "review_report": "tasks/reviews/m06_03_vision_transformer.md"
+    },
+    {
+      "ts": "2026-12-12T23:20:40Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T23:20:51Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

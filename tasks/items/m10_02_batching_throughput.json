@@ -1,0 +1,115 @@
+{
+  "id": "m10_02_batching_throughput",
+  "title": "M10.2 Batching and Throughput",
+  "part": "course",
+  "module": "M10",
+  "book": "book2",
+  "wave": 13,
+  "priority": 61,
+  "status": "done",
+  "depends_on": [
+    "m10_01_kv_cache_compile"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 390,
+  "page_end": 401,
+  "printed_pages": "365-376",
+  "source_refs": [],
+  "notebook_path": "10_deployment/m10_02_batching_throughput.ipynb",
+  "owned_files": [
+    "10_deployment/m10_02_batching_throughput.ipynb",
+    "src/from_scratch_lib/book2/batching.py",
+    "tests/book2/test_batching.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/batching.py",
+  "test_file": "tests/book2/test_batching.py",
+  "owned_gap_apis": [
+    "left/right padding masks",
+    "position offsets",
+    "batched generation"
+  ],
+  "referenced_gap_apis": [
+    "KV cache preallocation",
+    ".to(device)"
+  ],
+  "required_lessons": [
+    "10.5 Batching and padding",
+    "10.6 Throughput versus latency",
+    "10.7 Batched generation for evaluation and RL"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-m10-02"
+  ],
+  "attempts": 1,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric (7.0s, 18/18 pytest, 16 gotchas, full FAST_DEMO=False replay)",
+  "last_duration_sec": 7.0,
+  "review_report": "tasks/reviews/m10_02_batching_throughput.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T01:54:04Z",
+      "agent": "author-m10-02",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T02:12:38Z",
+      "agent": "author-m10-02",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 10_deployment/m10_02_batching_throughput.ipynb --device cpu",
+      "duration_sec": 6.3
+    },
+    {
+      "ts": "2026-12-13T02:13:05Z",
+      "agent": "qa-m10-02",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T02:20:27Z",
+      "agent": "qa-m10-02",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric (7.0s, 18/18 pytest, 16 gotchas, full FAST_DEMO=False replay)",
+      "duration_sec": 7.0,
+      "review_report": "tasks/reviews/m10_02_batching_throughput.md"
+    },
+    {
+      "ts": "2026-12-13T02:20:52Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T06:42:45Z",
+      "agent": "reclaim-stale",
+      "from": "integrating",
+      "to": "ready_to_integrate",
+      "note": "reclaimed stale claim older than 1m"
+    },
+    {
+      "ts": "2026-12-14T06:43:24Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T06:44:31Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

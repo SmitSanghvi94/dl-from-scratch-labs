@@ -1,0 +1,139 @@
+{
+  "id": "m06_05_qwen3_primitives",
+  "title": "M6.5 Modern LLM Blocks: Qwen3 Primitives",
+  "part": "course",
+  "module": "M6",
+  "book": "book2",
+  "wave": 10,
+  "priority": 39,
+  "status": "done",
+  "depends_on": [
+    "m06_04_gpt_architecture"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 361,
+  "page_end": 377,
+  "printed_pages": "336-352",
+  "source_refs": [],
+  "notebook_path": "06_transformers/m06_05_qwen3_primitives.ipynb",
+  "owned_files": [
+    "06_transformers/m06_05_qwen3_primitives.ipynb",
+    "src/from_scratch_lib/book2/qwen3_layers.py",
+    "tests/book2/test_qwen3_layers.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/qwen3_layers.py",
+  "test_file": "tests/book2/test_qwen3_layers.py",
+  "owned_gap_apis": [
+    "RMSNorm",
+    "RoPE",
+    "SwiGLU",
+    "GQA",
+    "QK-Norm",
+    "repeat_interleave",
+    "torch.cos",
+    "torch.sin"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear",
+    ".contiguous"
+  ],
+  "required_lessons": [
+    "6.16 RMSNorm",
+    "6.17 SwiGLU feed-forward blocks",
+    "6.18 Rotary position embeddings",
+    "6.19 Grouped-query attention and QK-Norm"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf21-m06_05_qwen3_primitives",
+    "author-fix-m06-05"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa: nb_tool execute --device cpu (6.4s), validate --require-executed, ruff+pytest (43 passed), full rubric re-audit of 5 fixed claims + 20 gotchas",
+  "last_duration_sec": 330.0,
+  "review_report": "tasks/reviews/m06_05_qwen3_primitives.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T23:24:14Z",
+      "agent": "author-wf21-m06_05_qwen3_primitives",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T23:39:43Z",
+      "agent": "author-wf21-m06_05_qwen3_primitives",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 06_transformers/m06_05_qwen3_primitives.ipynb --device cpu",
+      "duration_sec": 6.3
+    },
+    {
+      "ts": "2026-12-12T23:46:04Z",
+      "agent": "qa-m06-05",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T23:51:40Z",
+      "agent": "qa-m06-05",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5): cells 4, 32, 49 gotcha claims do not reproduce; cell 34 Toeplitz count contradicts cell 33 stdout; stale Next/Previous cell reference in cell 30. 9/10 otherwise pass.",
+      "duration_sec": 2280.0,
+      "review_report": "tasks/reviews/m06_05_qwen3_primitives.md"
+    },
+    {
+      "ts": "2026-12-12T23:52:30Z",
+      "agent": "author-fix-m06-05",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T23:55:31Z",
+      "agent": "author-fix-m06-05",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author fix after QA; nb_tool execute --device cpu",
+      "duration_sec": 181.0
+    },
+    {
+      "ts": "2026-12-12T23:55:54Z",
+      "agent": "qa-m06-05-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T00:00:53Z",
+      "agent": "qa-m06-05-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa: nb_tool execute --device cpu (6.4s), validate --require-executed, ruff+pytest (43 passed), full rubric re-audit of 5 fixed claims + 20 gotchas",
+      "duration_sec": 330.0,
+      "review_report": "tasks/reviews/m06_05_qwen3_primitives.md"
+    },
+    {
+      "ts": "2026-12-13T00:00:57Z",
+      "agent": "integrator-agent-141",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T00:01:27Z",
+      "agent": "integrator-agent-141",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

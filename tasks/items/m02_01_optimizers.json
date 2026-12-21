@@ -1,0 +1,143 @@
+{
+  "id": "m02_01_optimizers",
+  "title": "M2.1 Optimizers: From SGD to AdamW",
+  "part": "course",
+  "module": "M2",
+  "book": "dl",
+  "wave": 4,
+  "priority": 15,
+  "status": "done",
+  "depends_on": [
+    "m01_03_regression_batches"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 95,
+  "page_end": 108,
+  "printed_pages": "65-78",
+  "source_refs": [
+    {
+      "book": "book1",
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 335,
+      "page_end": 343,
+      "note": "warmup, cosine decay, gradient clipping"
+    }
+  ],
+  "notebook_path": "02_training/m02_01_optimizers.ipynb",
+  "owned_files": [
+    "02_training/m02_01_optimizers.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "torch.optim.Adam",
+    "torch.optim.AdamW",
+    "torch.optim.RMSprop",
+    "momentum"
+  ],
+  "referenced_gap_apis": [
+    ".zero_grad",
+    ".backward",
+    ".step"
+  ],
+  "required_lessons": [
+    "2.5 SGD, momentum, and the optimizer landscape",
+    "2.6 RMSProp and adaptive learning rates",
+    "2.7 Adam and AdamW: decoupled weight decay",
+    "2.8 Choosing and tuning a learning rate"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf7-m02_01_optimizers",
+    "author-wf8-m02_01_optimizers"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+read-outputs+rubric",
+  "last_duration_sec": 8.8,
+  "review_report": "tasks/reviews/m02_01_optimizers.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T11:34:21Z",
+      "agent": "author-wf7-m02_01_optimizers",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T11:59:46Z",
+      "agent": "author-wf7-m02_01_optimizers",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 02_training/m02_01_optimizers.ipynb --device cpu",
+      "duration_sec": 7.1
+    },
+    {
+      "ts": "2026-12-12T12:00:45Z",
+      "agent": "qa-wf7-m02_01_optimizers",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T12:10:10Z",
+      "agent": "qa-wf7-m02_01_optimizers",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail rubric-5: cell[53] sweep table quotes 38.5 for Adam lr=0.001 but measured 40-step final loss is 37.455585 (38.5 is the start loss); cell[57] 'ten times worse than lr=0.4' measured 42.24x (0.0191 vs 0.0005); cell[16] 'momentum lr=0.05 behaves like plain SGD lr=0.5' contradicted (0.076190 vs 21523026.0); cell[55] 'lr=0.001 might reach 0.017 in 4000 steps' measured 0.352585; cell[47] decay 'compounded into 0.241461' but pure compounding predicts 0.4743. All other 9/10 rubric points pass.",
+      "verified_cmd": "qa execute+validate+stats+read-outputs+rubric",
+      "duration_sec": 8.5,
+      "review_report": "tasks/reviews/m02_01_optimizers.md"
+    },
+    {
+      "ts": "2026-12-12T12:17:41Z",
+      "agent": "author-wf8-m02_01_optimizers",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T12:28:16Z",
+      "agent": "author-wf8-m02_01_optimizers",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 02_training/m02_01_optimizers.ipynb --device cpu",
+      "duration_sec": 8.2
+    },
+    {
+      "ts": "2026-12-12T12:39:44Z",
+      "agent": "qa-wf8-m02_01_optimizers",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T12:47:34Z",
+      "agent": "qa-wf8-m02_01_optimizers",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+read-outputs+rubric",
+      "duration_sec": 8.8,
+      "review_report": "tasks/reviews/m02_01_optimizers.md"
+    },
+    {
+      "ts": "2026-12-12T12:55:03Z",
+      "agent": "integrator-agent-56",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T12:55:12Z",
+      "agent": "integrator-agent-56",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

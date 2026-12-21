@@ -1,0 +1,51 @@
+{
+  "id": "m04_04_wae_anomaly_detection",
+  "title": "M4.4 Wasserstein Autoencoders and Anomaly Detection",
+  "part": "course",
+  "module": "M4",
+  "book": "dl",
+  "wave": 8,
+  "priority": 28,
+  "status": "queued",
+  "depends_on": [
+    "m04_01_autoencoders_vaes"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 218,
+  "page_end": 238,
+  "printed_pages": "188-208",
+  "source_refs": [],
+  "notebook_path": "04_representation/m04_04_wae_anomaly_detection.ipynb",
+  "owned_files": [
+    "04_representation/m04_04_wae_anomaly_detection.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "Wasserstein autoencoder",
+    "anomaly score thresholding"
+  ],
+  "referenced_gap_apis": [
+    "reconstruction loss",
+    "nn.Conv2d"
+  ],
+  "required_lessons": [
+    "4.12 Wasserstein autoencoders and MMD matching",
+    "4.13 Preparing time-series ECG heartbeat data",
+    "4.14 Reconstruction-error thresholding and ROC curves",
+    "4.15 Latent-space nearest-neighbor anomaly scoring"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [],
+  "attempts": 0,
+  "max_attempts": 2,
+  "last_verified_cmd": null,
+  "last_duration_sec": null,
+  "review_report": null,
+  "request_file": null,
+  "history": [],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

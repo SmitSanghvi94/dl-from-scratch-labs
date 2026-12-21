@@ -1,0 +1,133 @@
+{
+  "id": "m08_01_gans",
+  "title": "M8.1 Generative Adversarial Networks",
+  "part": "course",
+  "module": "M8",
+  "book": "dl",
+  "wave": 7,
+  "priority": 45,
+  "status": "done",
+  "depends_on": [
+    "m03_02_cnn_classification"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 406,
+  "page_end": 423,
+  "printed_pages": "376-393",
+  "source_refs": [],
+  "notebook_path": "08_generative/m08_01_gans.ipynb",
+  "owned_files": [
+    "08_generative/m08_01_gans.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "nn.BCEWithLogitsLoss",
+    "adversarial loss",
+    "generator/discriminator"
+  ],
+  "referenced_gap_apis": [
+    "nn.Conv2d",
+    "nn.ConvTranspose2d"
+  ],
+  "required_lessons": [
+    "8.1 The adversarial game",
+    "8.2 Generator and discriminator networks",
+    "8.3 Training stability and mode collapse",
+    "8.4 Conditional GANs"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf18-m08_01_gans",
+    "author-wf19-m08_01_gans"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+rubric+repro",
+  "last_duration_sec": 25.5,
+  "review_report": "tasks/reviews/m08_01_gans.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T21:33:08Z",
+      "agent": "author-wf18-m08_01_gans",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T21:57:00Z",
+      "agent": "author-wf18-m08_01_gans",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 08_generative/m08_01_gans.ipynb --device cpu",
+      "duration_sec": 24.0
+    },
+    {
+      "ts": "2026-12-12T21:57:13Z",
+      "agent": "qa-wf18-m08_01_gans",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:01:26Z",
+      "agent": "qa-wf18-m08_01_gans",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5): executed-output contradictions in cells 104/106 (label 9 template match printed as 5, prose says 3), cell 68 ('0.122 smallest in table' vs table 0.094), cell 97 ('every batch has several of each digit' - 4/19 batches miss a digit). Prose-only fixes; all else 9/10 PASS.",
+      "verified_cmd": "qa execute+validate+stats+rubric+repro",
+      "duration_sec": 25.7,
+      "review_report": "tasks/reviews/m08_01_gans.md"
+    },
+    {
+      "ts": "2026-12-12T22:06:03Z",
+      "agent": "author-wf19-m08_01_gans",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T22:15:10Z",
+      "agent": "author-wf19-m08_01_gans",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 08_generative/m08_01_gans.ipynb --device cpu",
+      "duration_sec": 23.8
+    },
+    {
+      "ts": "2026-12-12T22:15:57Z",
+      "agent": "qa-wf19-m08_01_gans",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T22:22:53Z",
+      "agent": "qa-wf19-m08_01_gans",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+rubric+repro",
+      "duration_sec": 25.5,
+      "review_report": "tasks/reviews/m08_01_gans.md"
+    },
+    {
+      "ts": "2026-12-12T22:32:42Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T22:32:52Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

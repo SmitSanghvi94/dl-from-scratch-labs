@@ -1,0 +1,2144 @@
+{
+  "generated_by": "scripts/build_seed.py",
+  "course": "Deep Learning -> Modern LLM Architectures",
+  "page_offsets": {
+    "book1": 22,
+    "book2": 25,
+    "dl": 30
+  },
+  "task_count": 50,
+  "tasks": [
+    {
+      "id": "m01_01_neuron_classification",
+      "title": "M1.1 A Single Neuron That Classifies",
+      "module": "M1",
+      "part": "course",
+      "book": "dl",
+      "priority": 10,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 32,
+      "page_end": 49,
+      "printed_pages": "2-19",
+      "source_refs": [],
+      "notebook_path": "01_learning/m01_01_neuron_classification.ipynb",
+      "owned_files": [
+        "01_learning/m01_01_neuron_classification.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "torch.tensor",
+        "torch.zeros",
+        "torch.randn",
+        "torch.arange",
+        ".view",
+        ".reshape",
+        ".matmul",
+        ".sum",
+        ".mean",
+        ".long",
+        "requires_grad",
+        ".backward",
+        ".grad",
+        "torch.no_grad",
+        ".detach",
+        "nn.Linear",
+        "torch.optim.SGD",
+        ".zero_grad",
+        ".step",
+        ".parameters",
+        ".numel",
+        "torch.sigmoid",
+        "F.binary_cross_entropy",
+        "logits",
+        "decision boundary"
+      ],
+      "referenced_gap_apis": [],
+      "required_lessons": [
+        "1.0 Tensors, computation graphs, and gradients",
+        "1.1 A neuron as a weighted vote",
+        "1.2 From logits to probabilities with the sigmoid",
+        "1.3 Loss, gradients, and the first learning step",
+        "1.4 Activation functions and decision boundaries"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [],
+      "wave": 1
+    },
+    {
+      "id": "m01_02_mlp_multiclass",
+      "title": "M1.2 Hidden Layers and Multiclass Classification",
+      "module": "M1",
+      "part": "course",
+      "book": "dl",
+      "priority": 11,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 50,
+      "page_end": 80,
+      "printed_pages": "20-50",
+      "source_refs": [],
+      "notebook_path": "01_learning/m01_02_mlp_multiclass.ipynb",
+      "owned_files": [
+        "01_learning/m01_02_mlp_multiclass.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "torch.argmax",
+        "softmax classification",
+        "hidden layers",
+        "nonlinear activation",
+        "nn.Sequential",
+        "nn.ReLU",
+        "Dataset",
+        "DataLoader",
+        ".train",
+        ".eval",
+        ".to(device)"
+      ],
+      "referenced_gap_apis": [
+        "torch.tensor",
+        "nn.Linear",
+        ".parameters",
+        ".numel"
+      ],
+      "required_lessons": [
+        "1.5 Stacking neurons into a multilayer perceptron",
+        "1.6 Why nonlinear activations matter",
+        "1.7 Softmax and cross-entropy for many classes",
+        "1.8 Training an MLP on handwritten digits"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_01_neuron_classification"
+      ],
+      "wave": 2
+    },
+    {
+      "id": "m01_03_regression_batches",
+      "title": "M1.3 Regression, Batches, and Data Splits",
+      "module": "M1",
+      "part": "course",
+      "book": "dl",
+      "priority": 12,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 82,
+      "page_end": 124,
+      "printed_pages": "52-94",
+      "source_refs": [],
+      "notebook_path": "01_learning/m01_03_regression_batches.ipynb",
+      "owned_files": [
+        "01_learning/m01_03_regression_batches.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "F.mse_loss",
+        "nn.MSELoss",
+        "mini-batches",
+        "train/validation/test split",
+        "state_dict",
+        "load_state_dict",
+        "torch.save",
+        "torch.load"
+      ],
+      "referenced_gap_apis": [
+        "torch.optim.SGD",
+        ".backward",
+        "DataLoader"
+      ],
+      "required_lessons": [
+        "2.1 Regression with a single neuron",
+        "2.2 Nonlinear regression with hidden layers",
+        "2.3 Mini-batches and stochastic gradient descent",
+        "2.4 Train, validation, and test splits"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_01_neuron_classification",
+        "m01_02_mlp_multiclass"
+      ],
+      "wave": 3
+    },
+    {
+      "id": "m02_01_optimizers",
+      "title": "M2.1 Optimizers: From SGD to AdamW",
+      "module": "M2",
+      "part": "course",
+      "book": "dl",
+      "priority": 15,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 95,
+      "page_end": 108,
+      "printed_pages": "65-78",
+      "source_refs": [
+        {
+          "book": "book1",
+          "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+          "page_start": 335,
+          "page_end": 343,
+          "note": "warmup, cosine decay, gradient clipping"
+        }
+      ],
+      "notebook_path": "02_training/m02_01_optimizers.ipynb",
+      "owned_files": [
+        "02_training/m02_01_optimizers.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "torch.optim.Adam",
+        "torch.optim.AdamW",
+        "torch.optim.RMSprop",
+        "momentum"
+      ],
+      "referenced_gap_apis": [
+        ".zero_grad",
+        ".backward",
+        ".step"
+      ],
+      "required_lessons": [
+        "2.5 SGD, momentum, and the optimizer landscape",
+        "2.6 RMSProp and adaptive learning rates",
+        "2.7 Adam and AdamW: decoupled weight decay",
+        "2.8 Choosing and tuning a learning rate"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_03_regression_batches"
+      ],
+      "wave": 4
+    },
+    {
+      "id": "m02_02_regularization",
+      "title": "M2.2 Regularization and Generalization",
+      "module": "M2",
+      "part": "course",
+      "book": "dl",
+      "priority": 16,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 103,
+      "page_end": 124,
+      "printed_pages": "73-94",
+      "source_refs": [],
+      "notebook_path": "02_training/m02_02_regularization.ipynb",
+      "owned_files": [
+        "02_training/m02_02_regularization.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "overfitting",
+        "early stopping",
+        "data augmentation",
+        "weight decay",
+        "nn.Dropout"
+      ],
+      "referenced_gap_apis": [
+        "train/validation/test split",
+        "torch.optim.AdamW"
+      ],
+      "required_lessons": [
+        "2.9 Overfitting, underfitting, and the generalization gap",
+        "2.10 Weight decay and dropout",
+        "2.11 Early stopping and model selection",
+        "2.12 Data augmentation as regularization"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m02_01_optimizers"
+      ],
+      "wave": 5
+    },
+    {
+      "id": "m02_03_normalization_init",
+      "title": "M2.3 Normalization, Initialization, and Residuals",
+      "module": "M2",
+      "part": "course",
+      "book": "book1",
+      "priority": 17,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 121,
+      "page_end": 138,
+      "printed_pages": "99-116",
+      "source_refs": [
+        {
+          "book": "dl",
+          "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+          "page_start": 130,
+          "page_end": 139,
+          "note": "PyTorch network implementation details"
+        }
+      ],
+      "notebook_path": "02_training/m02_03_normalization_init.ipynb",
+      "owned_files": [
+        "02_training/m02_03_normalization_init.ipynb",
+        "src/from_scratch_lib/book1/modules.py",
+        "tests/book1/test_modules.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/modules.py",
+      "test_file": "tests/book1/test_modules.py",
+      "owned_gap_apis": [
+        "nn.BatchNorm2d",
+        "nn.Module",
+        "torch.nn.init",
+        "residual connections",
+        "nn.LayerNorm"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        "nn.ReLU"
+      ],
+      "required_lessons": [
+        "2.13 Why deep networks are hard to train",
+        "2.14 BatchNorm and LayerNorm",
+        "2.15 Initialization: keeping variance alive",
+        "2.16 Residual connections and gradient highways"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m02_01_optimizers"
+      ],
+      "wave": 5
+    },
+    {
+      "id": "m02_04_schedules_debugging",
+      "title": "M2.4 Learning-Rate Schedules and Debugging",
+      "module": "M2",
+      "part": "course",
+      "book": "book1",
+      "priority": 18,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 335,
+      "page_end": 343,
+      "printed_pages": "313-321",
+      "source_refs": [],
+      "notebook_path": "02_training/m02_04_schedules_debugging.ipynb",
+      "owned_files": [
+        "02_training/m02_04_schedules_debugging.ipynb",
+        "src/from_scratch_lib/book1/schedules.py",
+        "tests/book1/test_schedules.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/schedules.py",
+      "test_file": "tests/book1/test_schedules.py",
+      "owned_gap_apis": [
+        "optimizer.param_groups",
+        "clip_grad_norm_",
+        "learning-rate warmup",
+        "cosine decay"
+      ],
+      "referenced_gap_apis": [
+        "torch.optim.AdamW",
+        ".step"
+      ],
+      "required_lessons": [
+        "2.17 Learning-rate warmup",
+        "2.18 Cosine decay and schedules",
+        "2.19 Gradient clipping and a training-debug checklist"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m02_01_optimizers"
+      ],
+      "wave": 5
+    },
+    {
+      "id": "m03_01_convolutions",
+      "title": "M3.1 Convolutions and Feature Maps",
+      "module": "M3",
+      "part": "course",
+      "book": "dl",
+      "priority": 20,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 126,
+      "page_end": 139,
+      "printed_pages": "96-109",
+      "source_refs": [],
+      "notebook_path": "03_vision/m03_01_convolutions.ipynb",
+      "owned_files": [
+        "03_vision/m03_01_convolutions.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "nn.Conv2d",
+        "F.conv2d",
+        "nn.MaxPool2d",
+        "stride and padding"
+      ],
+      "referenced_gap_apis": [
+        "nn.Module",
+        "torch.randn"
+      ],
+      "required_lessons": [
+        "3.1 Convolution as a sliding feature detector",
+        "3.2 Padding, stride, and output shapes",
+        "3.3 Channels, kernels, and pooling",
+        "3.4 Building a convolutional block"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_02_mlp_multiclass"
+      ],
+      "wave": 3
+    },
+    {
+      "id": "m03_02_cnn_classification",
+      "title": "M3.2 Training a CNN on Real Images",
+      "module": "M3",
+      "part": "course",
+      "book": "dl",
+      "priority": 21,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 140,
+      "page_end": 174,
+      "printed_pages": "110-144",
+      "source_refs": [],
+      "notebook_path": "03_vision/m03_02_cnn_classification.ipynb",
+      "owned_files": [
+        "03_vision/m03_02_cnn_classification.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "torchvision.transforms",
+        "image dataset pipeline",
+        "nn.AdaptiveAvgPool2d"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "DataLoader",
+        "data augmentation"
+      ],
+      "required_lessons": [
+        "3.5 Preparing an image dataset",
+        "3.6 Training a CNN classifier",
+        "3.7 Data augmentation for vision",
+        "3.8 Reading a confusion matrix and per-class metrics"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_01_convolutions",
+        "m02_02_regularization"
+      ],
+      "wave": 6
+    },
+    {
+      "id": "m03_03_transfer_learning",
+      "title": "M3.3 Transfer Learning and Visual Interpretability",
+      "module": "M3",
+      "part": "course",
+      "book": "dl",
+      "priority": 22,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 175,
+      "page_end": 196,
+      "printed_pages": "145-166",
+      "source_refs": [],
+      "notebook_path": "03_vision/m03_03_transfer_learning.ipynb",
+      "owned_files": [
+        "03_vision/m03_03_transfer_learning.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "torchvision.models",
+        "feature extraction",
+        "Gram matrix"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "requires_grad"
+      ],
+      "required_lessons": [
+        "3.9 Transfer learning: reuse before retrain",
+        "3.10 Feature extraction versus fine-tuning",
+        "3.11 DeepDream: visualizing what a network sees",
+        "3.12 Neural style transfer"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m04_01_autoencoders_vaes",
+      "title": "M4.1 Autoencoders and Variational Autoencoders",
+      "module": "M4",
+      "part": "course",
+      "book": "dl",
+      "priority": 25,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 198,
+      "page_end": 224,
+      "printed_pages": "168-194",
+      "source_refs": [],
+      "notebook_path": "04_representation/m04_01_autoencoders_vaes.ipynb",
+      "owned_files": [
+        "04_representation/m04_01_autoencoders_vaes.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "nn.ConvTranspose2d",
+        "reconstruction loss",
+        "reparameterization trick",
+        "VAE KL loss",
+        "torch.randn_like"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d"
+      ],
+      "required_lessons": [
+        "4.1 Encoder-decoder architectures and bottlenecks",
+        "4.2 Denoising autoencoders",
+        "4.3 Variational autoencoders: a probabilistic latent space",
+        "4.4 Generating and interpolating with a VAE"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m04_02_unet_segmentation",
+      "title": "M4.2 U-Nets and Semantic Segmentation",
+      "module": "M4",
+      "part": "course",
+      "book": "dl",
+      "priority": 26,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 241,
+      "page_end": 280,
+      "printed_pages": "211-250",
+      "source_refs": [],
+      "notebook_path": "04_representation/m04_02_unet_segmentation.ipynb",
+      "owned_files": [
+        "04_representation/m04_02_unet_segmentation.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "F.interpolate",
+        "skip connections",
+        "IoU metric"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "nn.ConvTranspose2d"
+      ],
+      "required_lessons": [
+        "4.5 Semantic segmentation with U-Nets",
+        "4.6 Skip connections and multi-scale features",
+        "4.7 Segmentation losses and IoU",
+        "4.8 Counting objects from segmentation masks"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m04_01_autoencoders_vaes"
+      ],
+      "wave": 8
+    },
+    {
+      "id": "m04_03_self_supervised",
+      "title": "M4.3 Self-Supervised Representation Learning",
+      "module": "M4",
+      "part": "course",
+      "book": "dl",
+      "priority": 27,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 282,
+      "page_end": 308,
+      "printed_pages": "252-278",
+      "source_refs": [],
+      "notebook_path": "04_representation/m04_03_self_supervised.ipynb",
+      "owned_files": [
+        "04_representation/m04_03_self_supervised.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "pretext task",
+        "contrastive loss"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "DataLoader"
+      ],
+      "required_lessons": [
+        "4.9 Self-supervised learning without labels",
+        "4.10 Pretext tasks and representation quality",
+        "4.11 Localizing particles with LodeSTAR-style training"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m04_04_wae_anomaly_detection",
+      "title": "M4.4 Wasserstein Autoencoders and Anomaly Detection",
+      "module": "M4",
+      "part": "course",
+      "book": "dl",
+      "priority": 28,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 218,
+      "page_end": 238,
+      "printed_pages": "188-208",
+      "source_refs": [],
+      "notebook_path": "04_representation/m04_04_wae_anomaly_detection.ipynb",
+      "owned_files": [
+        "04_representation/m04_04_wae_anomaly_detection.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "Wasserstein autoencoder",
+        "anomaly score thresholding"
+      ],
+      "referenced_gap_apis": [
+        "reconstruction loss",
+        "nn.Conv2d"
+      ],
+      "required_lessons": [
+        "4.12 Wasserstein autoencoders and MMD matching",
+        "4.13 Preparing time-series ECG heartbeat data",
+        "4.14 Reconstruction-error thresholding and ROC curves",
+        "4.15 Latent-space nearest-neighbor anomaly scoring"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m04_01_autoencoders_vaes"
+      ],
+      "wave": 8
+    },
+    {
+      "id": "m05_01_rnn_sequences",
+      "title": "M5.1 Recurrent Networks for Sequences",
+      "module": "M5",
+      "part": "course",
+      "book": "dl",
+      "priority": 30,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 309,
+      "page_end": 328,
+      "printed_pages": "279-298",
+      "source_refs": [],
+      "notebook_path": "05_sequences/m05_01_rnn_sequences.ipynb",
+      "owned_files": [
+        "05_sequences/m05_01_rnn_sequences.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "nn.RNN",
+        "backpropagation through time",
+        "sequence padding"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        ".backward"
+      ],
+      "required_lessons": [
+        "5.1 Recurrence: sharing weights across time",
+        "5.2 Backpropagation through time",
+        "5.3 Batching variable-length sequences",
+        "5.4 Forecasting a time series with an RNN"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_03_regression_batches",
+        "m01_02_mlp_multiclass"
+      ],
+      "wave": 4
+    },
+    {
+      "id": "m05_02_lstm_seq2seq",
+      "title": "M5.2 LSTM Gates and Sequence-to-Sequence Models",
+      "module": "M5",
+      "part": "course",
+      "book": "dl",
+      "priority": 31,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 329,
+      "page_end": 354,
+      "printed_pages": "299-324",
+      "source_refs": [],
+      "notebook_path": "05_sequences/m05_02_lstm_seq2seq.ipynb",
+      "owned_files": [
+        "05_sequences/m05_02_lstm_seq2seq.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "nn.LSTM",
+        "nn.GRU",
+        "teacher forcing"
+      ],
+      "referenced_gap_apis": [
+        "nn.RNN",
+        "nn.Embedding"
+      ],
+      "required_lessons": [
+        "5.5 Vanishing and exploding gradients in RNNs",
+        "5.6 LSTM and GRU gates",
+        "5.7 Sequence-to-sequence translation",
+        "5.8 Teacher forcing and inference-time decoding"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m05_01_rnn_sequences"
+      ],
+      "wave": 5
+    },
+    {
+      "id": "m05_03_attention_alignment",
+      "title": "M5.3 Attention and Alignment",
+      "module": "M5",
+      "part": "course",
+      "book": "dl",
+      "priority": 32,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 356,
+      "page_end": 371,
+      "printed_pages": "326-341",
+      "source_refs": [],
+      "notebook_path": "05_sequences/m05_03_attention_alignment.ipynb",
+      "owned_files": [
+        "05_sequences/m05_03_attention_alignment.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "attention alignment",
+        "context vector",
+        ".softmax"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear"
+      ],
+      "required_lessons": [
+        "5.9 Attention as a soft lookup",
+        "5.10 Alignment scores and context vectors",
+        "5.11 Attention for machine translation"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m05_02_lstm_seq2seq"
+      ],
+      "wave": 6
+    },
+    {
+      "id": "m06_01_self_attention",
+      "title": "M6.1 Self-Attention and Multi-Head Attention",
+      "module": "M6",
+      "part": "course",
+      "book": "book1",
+      "priority": 35,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 72,
+      "page_end": 113,
+      "printed_pages": "50-91",
+      "source_refs": [
+        {
+          "book": "dl",
+          "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+          "page_start": 356,
+          "page_end": 365,
+          "note": "attention intuition and alignment"
+        }
+      ],
+      "notebook_path": "06_transformers/m06_01_self_attention.ipynb",
+      "owned_files": [
+        "06_transformers/m06_01_self_attention.ipynb",
+        "src/from_scratch_lib/book1/attention.py",
+        "tests/book1/test_attention.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/attention.py",
+      "test_file": "tests/book1/test_attention.py",
+      "owned_gap_apis": [
+        "torch.tril",
+        "register_buffer",
+        "4D attention transpose",
+        ".contiguous",
+        "scaled dot-product attention",
+        "masked_fill"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        ".softmax",
+        "nn.Dropout"
+      ],
+      "required_lessons": [
+        "6.1 Why attention replaced recurrence",
+        "6.2 Queries, keys, values, and scaled dot products",
+        "6.3 Causal masking: hiding the future",
+        "6.4 Multi-head attention"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m05_03_attention_alignment",
+        "m01_01_neuron_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m06_02_transformer_block",
+      "title": "M6.2 The Transformer Block and Encoder-Decoders",
+      "module": "M6",
+      "part": "course",
+      "book": "book1",
+      "priority": 36,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 114,
+      "page_end": 149,
+      "printed_pages": "92-127",
+      "source_refs": [
+        {
+          "book": "dl",
+          "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+          "page_start": 372,
+          "page_end": 387,
+          "note": "sentiment transformer project"
+        }
+      ],
+      "notebook_path": "06_transformers/m06_02_transformer_block.ipynb",
+      "owned_files": [
+        "06_transformers/m06_02_transformer_block.ipynb",
+        "src/from_scratch_lib/book1/transformer.py",
+        "tests/book1/test_transformer.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/transformer.py",
+      "test_file": "tests/book1/test_transformer.py",
+      "owned_gap_apis": [
+        "nn.TransformerEncoderLayer",
+        "positional encoding",
+        "encoder-decoder transformer"
+      ],
+      "referenced_gap_apis": [
+        "nn.Dropout",
+        "nn.LayerNorm",
+        "residual connections"
+      ],
+      "required_lessons": [
+        "6.5 The transformer block",
+        "6.6 Positional encodings",
+        "6.7 Encoder-decoder transformers",
+        "6.8 Training a transformer for sentiment analysis"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m06_01_self_attention"
+      ],
+      "wave": 8
+    },
+    {
+      "id": "m06_03_vision_transformer",
+      "title": "M6.3 Vision Transformers",
+      "module": "M6",
+      "part": "course",
+      "book": "dl",
+      "priority": 37,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 388,
+      "page_end": 402,
+      "printed_pages": "358-372",
+      "source_refs": [],
+      "notebook_path": "06_transformers/m06_03_vision_transformer.ipynb",
+      "owned_files": [
+        "06_transformers/m06_03_vision_transformer.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "patch embedding",
+        "class token"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "nn.TransformerEncoderLayer"
+      ],
+      "required_lessons": [
+        "6.9 Images as sequences of patches",
+        "6.10 The class token and ViT training",
+        "6.11 Comparing CNNs and ViTs"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification",
+        "m06_02_transformer_block"
+      ],
+      "wave": 9
+    },
+    {
+      "id": "m06_04_gpt_architecture",
+      "title": "M6.4 Decoder-Only GPT",
+      "module": "M6",
+      "part": "course",
+      "book": "book1",
+      "priority": 38,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 139,
+      "page_end": 172,
+      "printed_pages": "117-150",
+      "source_refs": [],
+      "notebook_path": "06_transformers/m06_04_gpt_architecture.ipynb",
+      "owned_files": [
+        "06_transformers/m06_04_gpt_architecture.ipynb",
+        "src/from_scratch_lib/book1/gpt.py",
+        "tests/book1/test_gpt.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/gpt.py",
+      "test_file": "tests/book1/test_gpt.py",
+      "owned_gap_apis": [
+        "nn.ModuleList",
+        "weight tying",
+        ".unsqueeze(0)",
+        ".tolist()"
+      ],
+      "referenced_gap_apis": [
+        "nn.Embedding",
+        "torch.argmax"
+      ],
+      "required_lessons": [
+        "6.12 Decoder-only GPT: architecture and shapes",
+        "6.13 Token and positional embeddings",
+        "6.14 Weight tying and parameter budgeting",
+        "6.15 Generating text from an untrained GPT"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m06_02_transformer_block",
+        "m07_01_tokenization"
+      ],
+      "wave": 9
+    },
+    {
+      "id": "m06_05_qwen3_primitives",
+      "title": "M6.5 Modern LLM Blocks: Qwen3 Primitives",
+      "module": "M6",
+      "part": "course",
+      "book": "book2",
+      "priority": 39,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 361,
+      "page_end": 377,
+      "printed_pages": "336-352",
+      "source_refs": [],
+      "notebook_path": "06_transformers/m06_05_qwen3_primitives.ipynb",
+      "owned_files": [
+        "06_transformers/m06_05_qwen3_primitives.ipynb",
+        "src/from_scratch_lib/book2/qwen3_layers.py",
+        "tests/book2/test_qwen3_layers.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/qwen3_layers.py",
+      "test_file": "tests/book2/test_qwen3_layers.py",
+      "owned_gap_apis": [
+        "RMSNorm",
+        "RoPE",
+        "SwiGLU",
+        "GQA",
+        "QK-Norm",
+        "repeat_interleave",
+        "torch.cos",
+        "torch.sin"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        ".contiguous"
+      ],
+      "required_lessons": [
+        "6.16 RMSNorm",
+        "6.17 SwiGLU feed-forward blocks",
+        "6.18 Rotary position embeddings",
+        "6.19 Grouped-query attention and QK-Norm"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m06_04_gpt_architecture"
+      ],
+      "wave": 10
+    },
+    {
+      "id": "m06_06_qwen3_model",
+      "title": "M6.6 Assembling and Running a Qwen3 Model",
+      "module": "M6",
+      "part": "course",
+      "book": "book2",
+      "priority": 40,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 378,
+      "page_end": 382,
+      "printed_pages": "353-357",
+      "source_refs": [],
+      "notebook_path": "06_transformers/m06_06_qwen3_model.ipynb",
+      "owned_files": [
+        "06_transformers/m06_06_qwen3_model.ipynb",
+        "src/from_scratch_lib/book2/qwen3_model.py",
+        "tests/book2/test_qwen3_model.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/qwen3_model.py",
+      "test_file": "tests/book2/test_qwen3_model.py",
+      "owned_gap_apis": [
+        "tie embeddings",
+        "qwen3 model",
+        "safetensors.torch"
+      ],
+      "referenced_gap_apis": [
+        "RMSNorm",
+        "GQA",
+        "SwiGLU"
+      ],
+      "required_lessons": [
+        "6.20 Assembling Qwen3",
+        "6.21 Parameter counting and shape checks",
+        "6.22 Loading and running a Qwen3 checkpoint"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m06_05_qwen3_primitives"
+      ],
+      "wave": 11
+    },
+    {
+      "id": "m07_01_tokenization",
+      "title": "M7.1 Tokens, Byte Pair Encoding, and Chat Templates",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 10,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 39,
+      "page_end": 56,
+      "printed_pages": "17-34",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_01_tokenization.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_01_tokenization.ipynb",
+        "src/from_scratch_lib/book1/tokenizer.py",
+        "tests/book1/test_tokenizer.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/tokenizer.py",
+      "test_file": "tests/book1/test_tokenizer.py",
+      "owned_gap_apis": [
+        "tiktoken",
+        "BPE vocabulary",
+        "special tokens"
+      ],
+      "referenced_gap_apis": [
+        "torch.tensor",
+        ".long"
+      ],
+      "required_lessons": [
+        "7.1 Tokens, vocabularies, and byte pair encoding",
+        "7.2 A hand-built tokenizer",
+        "7.3 Special tokens and chat templates",
+        "7.4 Tokenizing a real corpus with tiktoken"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m01_01_neuron_classification"
+      ],
+      "wave": 2
+    },
+    {
+      "id": "m07_02_dataset_embeddings",
+      "title": "M7.2 Sliding Windows, Embeddings, and Positions",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 11,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 57,
+      "page_end": 71,
+      "printed_pages": "35-49",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_02_dataset_embeddings.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_02_dataset_embeddings.ipynb",
+        "src/from_scratch_lib/book1/data.py",
+        "tests/book1/test_data.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/data.py",
+      "test_file": "tests/book1/test_data.py",
+      "owned_gap_apis": [
+        "nn.Embedding",
+        "implicit broadcasting addition",
+        "iter()/next() on DataLoader",
+        "positional embeddings"
+      ],
+      "referenced_gap_apis": [
+        "torch.arange",
+        "DataLoader"
+      ],
+      "required_lessons": [
+        "7.5 Sliding-window datasets",
+        "7.6 Embedding lookup tables",
+        "7.7 Positional embeddings and batched inputs"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_01_tokenization",
+        "m01_02_mlp_multiclass"
+      ],
+      "wave": 3
+    },
+    {
+      "id": "m07_03_pretraining",
+      "title": "M7.3 Cross-Entropy, Perplexity, and Pretraining",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 12,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 150,
+      "page_end": 172,
+      "printed_pages": "128-150",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_03_pretraining.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_03_pretraining.ipynb",
+        "src/from_scratch_lib/book1/training.py",
+        "tests/book1/test_training.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/training.py",
+      "test_file": "tests/book1/test_training.py",
+      "owned_gap_apis": [
+        "F.cross_entropy",
+        "nn.CrossEntropyLoss",
+        "perplexity",
+        ".flatten(0, 1)"
+      ],
+      "referenced_gap_apis": [
+        ".view",
+        "torch.optim.AdamW"
+      ],
+      "required_lessons": [
+        "7.8 Cross-entropy for language models",
+        "7.9 Perplexity",
+        "7.10 AdamW and the pretraining loop",
+        "7.11 Evaluating a pretrained model"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_02_dataset_embeddings",
+        "m06_04_gpt_architecture",
+        "m02_01_optimizers"
+      ],
+      "wave": 10
+    },
+    {
+      "id": "m07_04_decoding",
+      "title": "M7.4 Decoding Strategies",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 13,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 173,
+      "page_end": 180,
+      "printed_pages": "151-158",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_04_decoding.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_04_decoding.ipynb",
+        "src/from_scratch_lib/book1/generate.py",
+        "tests/book1/test_generate.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/generate.py",
+      "test_file": "tests/book1/test_generate.py",
+      "owned_gap_apis": [
+        "torch.multinomial",
+        "torch.topk",
+        "torch.bincount",
+        "torch.where"
+      ],
+      "referenced_gap_apis": [
+        ".softmax",
+        "torch.argmax"
+      ],
+      "required_lessons": [
+        "7.12 Greedy decoding",
+        "7.13 Temperature and top-k sampling",
+        "7.14 Top-p sampling and repetition control"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m07_03_pretraining"
+      ],
+      "wave": 11
+    },
+    {
+      "id": "m07_05_pretrained_weights",
+      "title": "M7.5 Checkpoints and Real GPT-2 Weights",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 14,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 181,
+      "page_end": 190,
+      "printed_pages": "159-168",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_05_pretrained_weights.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_05_pretrained_weights.ipynb",
+        "src/from_scratch_lib/book1/gpt2.py",
+        "tests/book1/test_gpt2.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/gpt2.py",
+      "test_file": "tests/book1/test_gpt2.py",
+      "owned_gap_apis": [
+        "optimizer.state_dict()",
+        "map_location",
+        "huggingface_hub",
+        "nn.Parameter(torch.tensor(...))"
+      ],
+      "referenced_gap_apis": [
+        "state_dict",
+        "safetensors.torch"
+      ],
+      "required_lessons": [
+        "7.15 Checkpointing a full training state",
+        "7.16 Loading GPT-2 weights",
+        "7.17 Verifying a pretrained model"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_04_decoding",
+        "m01_03_regression_batches"
+      ],
+      "wave": 12
+    },
+    {
+      "id": "m07_06_classification_finetuning",
+      "title": "M7.6 Fine-Tuning for Classification",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 15,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 191,
+      "page_end": 225,
+      "printed_pages": "169-203",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_06_classification_finetuning.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_06_classification_finetuning.ipynb",
+        "src/from_scratch_lib/book1/classification.py",
+        "tests/book1/test_classification.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/classification.py",
+      "test_file": "tests/book1/test_classification.py",
+      "owned_gap_apis": [
+        "selective layer freezing",
+        "replacing model.out_head",
+        "last-token slicing",
+        "pandas"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        "F.cross_entropy",
+        "requires_grad"
+      ],
+      "required_lessons": [
+        "7.18 Fine-tuning for classification",
+        "7.19 Replacing the language-model head",
+        "7.20 Freezing the backbone and training the head",
+        "7.21 Evaluating a spam classifier"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_05_pretrained_weights"
+      ],
+      "wave": 13
+    },
+    {
+      "id": "m07_07_instruction_tuning",
+      "title": "M7.7 Instruction Tuning and Dynamic Batching",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 16,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 226,
+      "page_end": 271,
+      "printed_pages": "204-249",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_07_instruction_tuning.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_07_instruction_tuning.ipynb",
+        "src/from_scratch_lib/book1/instruction.py",
+        "tests/book1/test_instruction.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/instruction.py",
+      "test_file": "tests/book1/test_instruction.py",
+      "owned_gap_apis": [
+        "functools.partial",
+        "custom collate_fn",
+        "torch.nonzero",
+        "F.cross_entropy(ignore_index=-100)",
+        "dynamic padding"
+      ],
+      "referenced_gap_apis": [
+        "DataLoader",
+        "F.cross_entropy"
+      ],
+      "required_lessons": [
+        "7.22 Instruction tuning and data formatting",
+        "7.23 Dynamic padding with a custom collate function",
+        "7.24 Masking prompt tokens",
+        "7.25 Instruction fine-tuning and response extraction"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_06_classification_finetuning"
+      ],
+      "wave": 14
+    },
+    {
+      "id": "m07_08_lora",
+      "title": "M7.8 Parameter-Efficient Fine-Tuning with LoRA",
+      "module": "M7",
+      "part": "course",
+      "book": "book1",
+      "priority": 17,
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 344,
+      "page_end": 358,
+      "printed_pages": "322-336",
+      "source_refs": [],
+      "notebook_path": "07_llm_pipeline/m07_08_lora.ipynb",
+      "owned_files": [
+        "07_llm_pipeline/m07_08_lora.ipynb",
+        "src/from_scratch_lib/book1/lora.py",
+        "tests/book1/test_lora.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book1/lora.py",
+      "test_file": "tests/book1/test_lora.py",
+      "owned_gap_apis": [
+        "torch.nn.init.kaiming_uniform_",
+        "model.named_children()",
+        "isinstance",
+        "setattr",
+        "trainable-only parameter counting"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        "state_dict",
+        "requires_grad"
+      ],
+      "required_lessons": [
+        "7.26 Low-rank adaptation (LoRA)",
+        "7.27 Implementing LoRALinear",
+        "7.28 Applying LoRA to attention and MLP layers",
+        "7.29 Training and evaluating LoRA adapters"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m07_06_classification_finetuning"
+      ],
+      "wave": 14
+    },
+    {
+      "id": "m08_01_gans",
+      "title": "M8.1 Generative Adversarial Networks",
+      "module": "M8",
+      "part": "course",
+      "book": "dl",
+      "priority": 45,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 406,
+      "page_end": 423,
+      "printed_pages": "376-393",
+      "source_refs": [],
+      "notebook_path": "08_generative/m08_01_gans.ipynb",
+      "owned_files": [
+        "08_generative/m08_01_gans.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "nn.BCEWithLogitsLoss",
+        "adversarial loss",
+        "generator/discriminator"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "nn.ConvTranspose2d"
+      ],
+      "required_lessons": [
+        "8.1 The adversarial game",
+        "8.2 Generator and discriminator networks",
+        "8.3 Training stability and mode collapse",
+        "8.4 Conditional GANs"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m08_02_diffusion",
+      "title": "M8.2 Diffusion Models",
+      "module": "M8",
+      "part": "course",
+      "book": "dl",
+      "priority": 46,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 456,
+      "page_end": 479,
+      "printed_pages": "426-449",
+      "source_refs": [],
+      "notebook_path": "08_generative/m08_02_diffusion.ipynb",
+      "owned_files": [
+        "08_generative/m08_02_diffusion.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "diffusion noise schedule",
+        "denoising loss",
+        "timestep embedding"
+      ],
+      "referenced_gap_apis": [
+        "nn.Conv2d",
+        "F.mse_loss"
+      ],
+      "required_lessons": [
+        "8.5 Forward diffusion: adding noise",
+        "8.6 Reverse diffusion: learning to denoise",
+        "8.7 The DDPM training objective",
+        "8.8 Sampling images from noise"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m08_01_gans",
+        "m02_03_normalization_init"
+      ],
+      "wave": 8
+    },
+    {
+      "id": "m08_03_text_to_image",
+      "title": "M8.3 Conditioning Diffusion on Text",
+      "module": "M8",
+      "part": "course",
+      "book": "dl",
+      "priority": 47,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 480,
+      "page_end": 504,
+      "printed_pages": "450-474",
+      "source_refs": [],
+      "notebook_path": "08_generative/m08_03_text_to_image.ipynb",
+      "owned_files": [
+        "08_generative/m08_03_text_to_image.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "classifier-free guidance",
+        "text conditioning"
+      ],
+      "referenced_gap_apis": [
+        "diffusion noise schedule",
+        "nn.Embedding"
+      ],
+      "required_lessons": [
+        "8.9 Conditioning diffusion on text",
+        "8.10 Classifier-free guidance",
+        "8.11 Super-resolution and image-to-image diffusion"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m08_02_diffusion"
+      ],
+      "wave": 9
+    },
+    {
+      "id": "m08_04_image_translation_gans",
+      "title": "M8.4 Image-to-Image Translation: Pix2Pix and CycleGAN",
+      "module": "M8",
+      "part": "course",
+      "book": "dl",
+      "priority": 48,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 424,
+      "page_end": 454,
+      "printed_pages": "394-424",
+      "source_refs": [],
+      "notebook_path": "08_generative/m08_04_image_translation_gans.ipynb",
+      "owned_files": [
+        "08_generative/m08_04_image_translation_gans.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "PatchGAN",
+        "cycle-consistency loss",
+        "perceptual loss"
+      ],
+      "referenced_gap_apis": [
+        "nn.BCEWithLogitsLoss",
+        "skip connections",
+        "nn.ConvTranspose2d"
+      ],
+      "required_lessons": [
+        "8.12 Paired image-to-image translation and PatchGAN",
+        "8.13 Feature-space perceptual loss",
+        "8.14 Unpaired translation with CycleGAN",
+        "8.15 Evaluating paired and unpaired translators"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m08_01_gans",
+        "m04_02_unet_segmentation"
+      ],
+      "wave": 9
+    },
+    {
+      "id": "m09_01_rl_qlearning",
+      "title": "M9.1 Reinforcement Learning and Q-Learning",
+      "module": "M9",
+      "part": "course",
+      "book": "dl",
+      "priority": 50,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 588,
+      "page_end": 614,
+      "printed_pages": "558-584",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_01_rl_qlearning.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_01_rl_qlearning.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "Q-learning",
+        "epsilon-greedy",
+        "replay buffer"
+      ],
+      "referenced_gap_apis": [
+        "torch.tensor",
+        "torch.argmax"
+      ],
+      "required_lessons": [
+        "9.1 Markov decision processes",
+        "9.2 Q-learning and the Bellman update",
+        "9.3 Epsilon-greedy exploration",
+        "9.4 Playing Tetris with tabular Q-learning"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_03_regression_batches"
+      ],
+      "wave": 4
+    },
+    {
+      "id": "m09_02_dqn",
+      "title": "M9.2 Deep Q-Networks",
+      "module": "M9",
+      "part": "course",
+      "book": "dl",
+      "priority": 51,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 615,
+      "page_end": 630,
+      "printed_pages": "585-600",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_02_dqn.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_02_dqn.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "DQN",
+        "target network"
+      ],
+      "referenced_gap_apis": [
+        "replay buffer",
+        "nn.Linear"
+      ],
+      "required_lessons": [
+        "9.5 Deep Q-networks",
+        "9.6 Replay buffers and target networks",
+        "9.7 Training and evaluating a DQN agent"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m09_01_rl_qlearning"
+      ],
+      "wave": 5
+    },
+    {
+      "id": "m09_03_math_verifier",
+      "title": "M9.3 Building a Math Verifier",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 52,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 82,
+      "page_end": 118,
+      "printed_pages": "57-93",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_03_math_verifier.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_03_math_verifier.ipynb",
+        "src/from_scratch_lib/book2/verifier.py",
+        "tests/book2/test_verifier.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/verifier.py",
+      "test_file": "tests/book2/test_verifier.py",
+      "owned_gap_apis": [
+        "sympy",
+        "boxed answer extraction",
+        "mathematical equivalence"
+      ],
+      "referenced_gap_apis": [
+        "torch.tensor"
+      ],
+      "required_lessons": [
+        "9.8 Why reasoning needs verification",
+        "9.9 Extracting boxed answers",
+        "9.10 Symbolic equivalence with sympy",
+        "9.11 Grading a math benchmark"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_01_neuron_classification"
+      ],
+      "wave": 2
+    },
+    {
+      "id": "m09_04_inference_scaling",
+      "title": "M9.4 Inference-Time Scaling",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 53,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 119,
+      "page_end": 160,
+      "printed_pages": "94-135",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_04_inference_scaling.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_04_inference_scaling.ipynb",
+        "src/from_scratch_lib/book2/sampling.py",
+        "tests/book2/test_sampling.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/sampling.py",
+      "test_file": "tests/book2/test_sampling.py",
+      "owned_gap_apis": [
+        "torch.sort",
+        "torch.cumsum",
+        "top-p nucleus sampling",
+        "self-consistency"
+      ],
+      "referenced_gap_apis": [
+        "torch.multinomial",
+        "sympy"
+      ],
+      "required_lessons": [
+        "9.12 Chain-of-thought prompting",
+        "9.13 Temperature and diversity",
+        "9.14 Top-p sampling",
+        "9.15 Self-consistency voting"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m06_06_qwen3_model",
+        "m09_03_math_verifier",
+        "m07_04_decoding"
+      ],
+      "wave": 12
+    },
+    {
+      "id": "m09_05_logprob_refinement",
+      "title": "M9.5 Log Probabilities and Self-Refinement",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 54,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 161,
+      "page_end": 203,
+      "printed_pages": "136-178",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_05_logprob_refinement.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_05_logprob_refinement.ipynb",
+        "src/from_scratch_lib/book2/scoring.py",
+        "tests/book2/test_scoring.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/scoring.py",
+      "test_file": "tests/book2/test_scoring.py",
+      "owned_gap_apis": [
+        "F.log_softmax",
+        "torch.gather",
+        "sequence log-probability",
+        "self-refinement"
+      ],
+      "referenced_gap_apis": [
+        "sympy"
+      ],
+      "required_lessons": [
+        "9.16 Token probabilities and log probabilities",
+        "9.17 Scoring sequences and confidence",
+        "9.18 Self-refinement loops",
+        "9.19 When refinement helps",
+        "9.20 Evaluating inference-time scaling"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m06_06_qwen3_model",
+        "m09_03_math_verifier"
+      ],
+      "wave": 12
+    },
+    {
+      "id": "m09_06_grpo",
+      "title": "M9.6 RLVR with GRPO",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 55,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 204,
+      "page_end": 249,
+      "printed_pages": "179-224",
+      "source_refs": [
+        {
+          "book": "dl",
+          "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+          "page_start": 588,
+          "page_end": 630,
+          "note": "RL foundations and DQN"
+        }
+      ],
+      "notebook_path": "09_reasoning_rl/m09_06_grpo.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_06_grpo.ipynb",
+        "src/from_scratch_lib/book2/grpo.py",
+        "tests/book2/test_grpo.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/grpo.py",
+      "test_file": "tests/book2/test_grpo.py",
+      "owned_gap_apis": [
+        "GRPO",
+        "group advantage",
+        "clipped policy ratio",
+        "torch.clamp",
+        "torch.min"
+      ],
+      "referenced_gap_apis": [
+        "F.log_softmax",
+        ".detach",
+        "sympy"
+      ],
+      "required_lessons": [
+        "9.21 RL for LLMs and verifiable rewards",
+        "9.22 Group rollouts",
+        "9.23 Rewards and advantages",
+        "9.24 The GRPO loss",
+        "9.25 The GRPO training loop"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m09_04_inference_scaling",
+        "m09_05_logprob_refinement"
+      ],
+      "wave": 13
+    },
+    {
+      "id": "m09_07_grpo_stabilization",
+      "title": "M9.7 Stabilizing GRPO",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 56,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 250,
+      "page_end": 291,
+      "printed_pages": "225-266",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_07_grpo_stabilization.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_07_grpo_stabilization.ipynb",
+        "src/from_scratch_lib/book2/grpo_stable.py",
+        "tests/book2/test_grpo_stable.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/grpo_stable.py",
+      "test_file": "tests/book2/test_grpo_stable.py",
+      "owned_gap_apis": [
+        "KL divergence estimation",
+        "entropy tracking"
+      ],
+      "referenced_gap_apis": [
+        "torch.clamp",
+        "clip_grad_norm_",
+        ".detach"
+      ],
+      "required_lessons": [
+        "9.26 Tracking GRPO health",
+        "9.27 Clipped policy ratios",
+        "9.28 The KL penalty",
+        "9.29 Format rewards and a stabilized trainer"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m09_06_grpo"
+      ],
+      "wave": 14
+    },
+    {
+      "id": "m09_08_distillation",
+      "title": "M9.8 Reasoning Distillation",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 57,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 292,
+      "page_end": 329,
+      "printed_pages": "267-304",
+      "source_refs": [],
+      "notebook_path": "09_reasoning_rl/m09_08_distillation.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_08_distillation.ipynb",
+        "src/from_scratch_lib/book2/distill.py",
+        "tests/book2/test_distill.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/distill.py",
+      "test_file": "tests/book2/test_distill.py",
+      "owned_gap_apis": [
+        "F.kl_div",
+        "soft-target distillation"
+      ],
+      "referenced_gap_apis": [
+        "F.log_softmax",
+        "torch.optim.AdamW"
+      ],
+      "required_lessons": [
+        "9.30 Distilling reasoning behavior",
+        "9.31 Building a distillation dataset",
+        "9.32 Soft-target loss",
+        "9.33 Training and evaluating a distilled student"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m09_05_logprob_refinement",
+        "m09_03_math_verifier"
+      ],
+      "wave": 13
+    },
+    {
+      "id": "m09_09_llm_evaluation",
+      "title": "M9.9 Evaluating LLMs: Benchmarks, Elo, and Judges",
+      "module": "M9",
+      "part": "course",
+      "book": "book2",
+      "priority": 58,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 402,
+      "page_end": 421,
+      "printed_pages": "377-396",
+      "source_refs": [
+        {
+          "book": "book2",
+          "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+          "page_start": 26,
+          "page_end": 42,
+          "note": "reasoning model evaluation framing"
+        }
+      ],
+      "notebook_path": "09_reasoning_rl/m09_09_llm_evaluation.ipynb",
+      "owned_files": [
+        "09_reasoning_rl/m09_09_llm_evaluation.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "multiple-choice evaluation",
+        "Elo rating",
+        "LLM-as-a-judge"
+      ],
+      "referenced_gap_apis": [
+        "sympy",
+        "qwen3 model"
+      ],
+      "required_lessons": [
+        "9.34 Evaluation taxonomy for LLMs and reasoning models",
+        "9.35 Multiple-choice evaluation (MMLU-style)",
+        "9.36 Pairwise preferences and Elo leaderboards",
+        "9.37 LLM-as-a-judge rubrics and position bias"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m09_03_math_verifier",
+        "m06_06_qwen3_model"
+      ],
+      "wave": 12
+    },
+    {
+      "id": "m10_01_kv_cache_compile",
+      "title": "M10.1 KV Caching and torch.compile",
+      "module": "M10",
+      "part": "course",
+      "book": "book2",
+      "priority": 60,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 43,
+      "page_end": 81,
+      "printed_pages": "18-56",
+      "source_refs": [],
+      "notebook_path": "10_deployment/m10_01_kv_cache_compile.ipynb",
+      "owned_files": [
+        "10_deployment/m10_01_kv_cache_compile.ipynb",
+        "src/from_scratch_lib/book2/kv_cache.py",
+        "tests/book2/test_kv_cache.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/kv_cache.py",
+      "test_file": "tests/book2/test_kv_cache.py",
+      "owned_gap_apis": [
+        "torch.bfloat16",
+        "MPS caveats",
+        "KV cache preallocation",
+        "in-place slice writes",
+        "torch.compile",
+        "tokenizers"
+      ],
+      "referenced_gap_apis": [
+        "safetensors.torch"
+      ],
+      "required_lessons": [
+        "10.1 The cost of sequential generation",
+        "10.2 KV caching",
+        "10.3 torch.compile",
+        "10.4 Benchmarking inference speed"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m06_06_qwen3_model"
+      ],
+      "wave": 12
+    },
+    {
+      "id": "m10_02_batching_throughput",
+      "title": "M10.2 Batching and Throughput",
+      "module": "M10",
+      "part": "course",
+      "book": "book2",
+      "priority": 61,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 390,
+      "page_end": 401,
+      "printed_pages": "365-376",
+      "source_refs": [],
+      "notebook_path": "10_deployment/m10_02_batching_throughput.ipynb",
+      "owned_files": [
+        "10_deployment/m10_02_batching_throughput.ipynb",
+        "src/from_scratch_lib/book2/batching.py",
+        "tests/book2/test_batching.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/batching.py",
+      "test_file": "tests/book2/test_batching.py",
+      "owned_gap_apis": [
+        "left/right padding masks",
+        "position offsets",
+        "batched generation"
+      ],
+      "referenced_gap_apis": [
+        "KV cache preallocation",
+        ".to(device)"
+      ],
+      "required_lessons": [
+        "10.5 Batching and padding",
+        "10.6 Throughput versus latency",
+        "10.7 Batched generation for evaluation and RL"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m10_01_kv_cache_compile"
+      ],
+      "wave": 13
+    },
+    {
+      "id": "m10_03_chat_capstone",
+      "title": "M10.3 Chat Interface and Capstone",
+      "module": "M10",
+      "part": "course",
+      "book": "book2",
+      "priority": 62,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 422,
+      "page_end": 433,
+      "printed_pages": "397-408",
+      "source_refs": [],
+      "notebook_path": "10_deployment/m10_03_chat_capstone.ipynb",
+      "owned_files": [
+        "10_deployment/m10_03_chat_capstone.ipynb",
+        "src/from_scratch_lib/book2/chat.py",
+        "tests/book2/test_chat.py"
+      ],
+      "promoted_module": "src/from_scratch_lib/book2/chat.py",
+      "test_file": "tests/book2/test_chat.py",
+      "owned_gap_apis": [
+        "chainlit",
+        "chat history"
+      ],
+      "referenced_gap_apis": [
+        "KV cache preallocation"
+      ],
+      "required_lessons": [
+        "10.8 From notebook to chat application",
+        "10.9 A Chainlit single-turn interface",
+        "10.10 Multi-turn chat and a capstone demo"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m10_02_batching_throughput",
+        "m09_04_inference_scaling"
+      ],
+      "wave": 14
+    },
+    {
+      "id": "m10_04_scaling_larger_llms",
+      "title": "M10.4 Scaling Up: Larger LLMs and Memory Budgets",
+      "module": "M10",
+      "part": "course",
+      "book": "book2",
+      "priority": 63,
+      "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+      "page_start": 383,
+      "page_end": 389,
+      "printed_pages": "358-364",
+      "source_refs": [
+        {
+          "book": "book1",
+          "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+          "page_start": 23,
+          "page_end": 38,
+          "note": "big-picture LLM pipeline and architecture overview"
+        }
+      ],
+      "notebook_path": "10_deployment/m10_04_scaling_larger_llms.ipynb",
+      "owned_files": [
+        "10_deployment/m10_04_scaling_larger_llms.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "VRAM budgeting",
+        "quantized memory sizing"
+      ],
+      "referenced_gap_apis": [
+        "KV cache preallocation",
+        "torch.bfloat16"
+      ],
+      "required_lessons": [
+        "10.11 Larger dense Qwen3 configurations and the LLM pipeline",
+        "10.12 Parameter and KV-cache VRAM budgeting",
+        "10.13 Base versus reasoning checkpoints and practical deployment"
+      ],
+      "requires_fast_demo": true,
+      "depends_on": [
+        "m06_06_qwen3_model",
+        "m10_01_kv_cache_compile"
+      ],
+      "wave": 13
+    },
+    {
+      "id": "m11_01_graph_neural_networks",
+      "title": "M11.1 Graph Neural Networks",
+      "module": "M11",
+      "part": "course",
+      "book": "dl",
+      "priority": 70,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 506,
+      "page_end": 558,
+      "printed_pages": "476-528",
+      "source_refs": [],
+      "notebook_path": "11_electives/m11_01_graph_neural_networks.ipynb",
+      "owned_files": [
+        "11_electives/m11_01_graph_neural_networks.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "graph convolution",
+        "message passing"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        "torch.zeros"
+      ],
+      "required_lessons": [
+        "11.1 Graphs as data",
+        "11.2 Graph convolutions",
+        "11.3 Message passing",
+        "11.4 Predicting molecular properties"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m03_02_cnn_classification"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "m11_02_active_reservoir",
+      "title": "M11.2 Active Learning and Reservoir Computing",
+      "module": "M11",
+      "part": "course",
+      "book": "dl",
+      "priority": 71,
+      "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+      "page_start": 560,
+      "page_end": 586,
+      "printed_pages": "530-556",
+      "source_refs": [
+        {
+          "book": "dl",
+          "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+          "page_start": 631,
+          "page_end": 651,
+          "note": "Lorenz system and reservoir computer implementation"
+        }
+      ],
+      "notebook_path": "11_electives/m11_02_active_reservoir.ipynb",
+      "owned_files": [
+        "11_electives/m11_02_active_reservoir.ipynb"
+      ],
+      "promoted_module": null,
+      "test_file": null,
+      "owned_gap_apis": [
+        "active learning",
+        "reservoir computing"
+      ],
+      "referenced_gap_apis": [
+        "nn.Linear",
+        "torch.randn"
+      ],
+      "required_lessons": [
+        "11.5 Active learning and uncertainty sampling",
+        "11.6 Reservoir computing",
+        "11.7 The Lorenz system",
+        "11.8 Comparing classical and deep approaches"
+      ],
+      "requires_fast_demo": false,
+      "depends_on": [
+        "m01_03_regression_batches"
+      ],
+      "wave": 4
+    }
+  ]
+}

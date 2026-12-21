@@ -1,0 +1,302 @@
+#!/usr/bin/env python
+"""Render ``CURRICULUM.md`` from ``tasks/meta/seed_manifest.json``.
+
+The course is organized by learning modules, not by any book's table of contents.
+Tables, waves, the promoted-library tree, and the single-owner gap-API matrix are
+generated from the same data that seeds the queue, so they cannot drift.
+
+    uv run python scripts/render_curriculum.py
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+MANIFEST = REPO_ROOT / "tasks" / "meta" / "seed_manifest.json"
+OUT = REPO_ROOT / "CURRICULUM.md"
+
+MODULE_TITLES = {
+    "M1": "Learning from Data",
+    "M2": "Training Deep Networks Effectively",
+    "M3": "Convolutional Vision",
+    "M4": "Representation Learning",
+    "M5": "Sequence Models and Attention",
+    "M6": "Transformers and Modern LLM Architectures",
+    "M7": "The LLM Pipeline",
+    "M8": "Generative Models",
+    "M9": "Reinforcement Learning and Reasoning Models",
+    "M10": "Efficient Inference and Deployment",
+    "M11": "Electives",
+}
+MODULE_OUTCOMES = {
+    "M1": "Meet tensors, autograd, layers, data loaders, optimizers, and checkpoints at the moment each is needed; explain and implement a neuron, an MLP, multiclass classification, and regression from scratch.",
+    "M2": "Diagnose and fix training: optimizers, regularization, normalization, initialization, schedules, debugging.",
+    "M3": "Build and train CNNs, use augmentation and transfer learning, and interpret visual features.",
+    "M4": "Learn representations without labels: autoencoders, VAEs, U-Nets, and self-supervised pretext tasks.",
+    "M5": "Model sequences with RNNs/LSTMs, seq2seq, and the attention mechanism that replaced them.",
+    "M6": "Implement self-attention, transformer blocks, ViTs, GPT, and modern Qwen3 blocks (RMSNorm, RoPE, SwiGLU, GQA).",
+    "M7": "Tokenize, pretrain, decode, load real weights, classify, instruction-tune, and apply LoRA.",
+    "M8": "Train GANs and diffusion models, including conditional and text-conditioned generation.",
+    "M9": "Connect RL (Q-learning, DQN) to LLM reasoning: verifiers, inference-time scaling, RLVR/GRPO, and distillation.",
+    "M10": "Make inference practical: KV cache, torch.compile, batching, chat UI, and an end-to-end capstone.",
+    "M11": "Extend the toolkit to graphs, active learning, and reservoir computing.",
+}
+BOOK_LABELS = {"dl": "DL crash course", "book1": "LLM book", "book2": "Reasoning book"}
+
+
+def module_key(name: str) -> tuple[int, str]:
+    match = re.search(r"\d+", name)
+    return (int(match.group()) if match else 99, name)
+
+
+def category(api: str) -> str:
+    low = api.lower()
+    if low.startswith(("torch.", "f.", "nn.")) or low.startswith("."):
+        return "PyTorch API"
+    if low.startswith(("torchvision", "tiktoken", "sympy", "safetensors", "pandas",
+                       "huggingface", "tokenizers", "chainlit")):
+        return "ecosystem"
+    if any(key in low for key in ("dataset", "dataloader", "mini-batch", "split",
+                                  "augmentation", "padding", "batch")):
+        return "data pipeline"
+    if any(key in low for key in ("optimizer", "state_dict", "map_location", "warmup",
+                                  "cosine", "clip", "freezing", "trainable")):
+        return "training / I-O"
+    return "concept / algorithm"
+
+
+def task_table(tasks: list[dict]) -> list[str]:
+    rows = [
+        "| Task | Notebook | Primary source | Lessons | Depends on |",
+        "| :--- | :--- | :--- | ---: | :--- |",
+    ]
+    for task in tasks:
+        deps = ", ".join(f"`{dep}`" for dep in task["depends_on"]) or "—"
+        source = (
+            f"{BOOK_LABELS.get(task['book'], task['book'])} "
+            f"pp. {task['page_start']}–{task['page_end']}"
+        )
+        if task.get("source_refs"):
+            source += f" +{len(task['source_refs'])} ref"
+        rows.append(
+            f"| `{task['id']}`<br>{task['title']} | "
+            f"[{Path(task['notebook_path']).name}]({task['notebook_path']}) | {source} | "
+            f"{len(task['required_lessons'])} | {deps} |"
+        )
+    return rows
+
+
+def main() -> int:
+    payload = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    tasks: list[dict] = payload["tasks"]
+    modules = sorted({task.get("module", "M1") for task in tasks}, key=module_key)
+    referenced_by: dict[str, list[str]] = {}
+    for task in tasks:
+        for api in task.get("referenced_gap_apis", []):
+            referenced_by.setdefault(api, []).append(task["id"])
+    owned = [(api, task) for task in tasks for api in task.get("owned_gap_apis", [])]
+    owned.sort(key=lambda item: (item[1].get("module", ""), item[0].lower()))
+    promoted = [task for task in tasks if task.get("promoted_module")]
+
+    lines: list[str] = []
+    lines += [
+        "# CURRICULUM.md — A Fundamentals-First Deep Learning Course",
+        "",
+        "> Generated by `scripts/render_curriculum.py` from `tasks/meta/seed_manifest.json`.",
+        "> Do not edit by hand: change the manifest generator, re-seed, and re-render.",
+        "",
+        "## This is a course, not a book outline",
+        "",
+        "The three books in `books/` are **references**, not a sequence to transcribe. The",
+        "course follows a deliberate learning path: first how learning works at all, then",
+        "the modern architecture that powers LLMs, then how those models are trained,",
+        "aligned, and deployed. Book chapters are mined for coverage and correctness, but",
+        "the module order, lesson titles, examples, and exercises are designed for the",
+        "learner. No notebook is tied to one book's chapter numbering.",
+        "",
+        "There is **no standalone PyTorch-fundamentals module**. Tensors, autograd,",
+        "layers, data loaders, optimizers, checkpointing, and device placement are",
+        "introduced inside the first lesson that needs them, then referenced from later",
+        "notebooks. That keeps every API tied to a learning problem from the start.",
+        "",
+        "| Module | Theme | Learning outcome |",
+        "| :--- | :--- | :--- |",
+    ]
+    for module in modules:
+        lines.append(
+            f"| **{module}** | {MODULE_TITLES.get(module, module)} | "
+            f"{MODULE_OUTCOMES.get(module, '')} |"
+        )
+    lines += [
+        "",
+        f"**{len(tasks)} notebooks** · {len(promoted)} promoted modules · "
+        f"{len(owned)} single-owner gap APIs",
+        "",
+        "## The path at a glance",
+        "",
+        "```text",
+        "M1  Learning from data   tensors+autograd -> neuron -> MLP -> regression -> batches -> splits -> checkpoints",
+        "M2  Training well        optimizers -> regularization -> normalization -> schedules -> debugging",
+        "M3  Vision               convolution -> CNN -> augmentation -> transfer -> interpretability",
+        "M4  Representation       autoencoder -> VAE -> U-Net -> self-supervised",
+        "M5  Sequences            RNN -> LSTM -> seq2seq -> attention",
+        "M6  Transformers         self-attention -> transformer -> ViT -> GPT -> Qwen3",
+        "M7  LLM pipeline         tokenize -> dataset -> pretrain -> decode -> weights -> classify -> instruct -> LoRA",
+        "M8  Generative           GAN -> cGAN -> diffusion -> text-to-image",
+        "M9  Reasoning + RL       Q-learning -> DQN -> verifier -> inference scaling -> GRPO -> distill",
+        "M10 Deployment           KV cache -> compile -> batching -> chat -> capstone",
+        "M11 Electives            graphs -> active learning -> reservoir computing",
+        "```",
+        "",
+        "Dependencies, not module numbers, gate the queue. A task is claimable only when",
+        "every `depends_on` task is `done`.",
+        "",
+        "## Sources and page offsets",
+        "",
+        "| Key | Exact file | Pages | Verified offset | Role |",
+        "| :--- | :--- | ---: | :--- | :--- |",
+    ]
+    offsets = payload.get("page_offsets", {})
+    seen_books = {}
+    for task in tasks:
+        seen_books.setdefault(task["book"], task["pdf_path"])
+    for book, path in sorted(seen_books.items()):
+        name = Path(path).name
+        pages = {"dl": 683, "book1": 370, "book2": 440}.get(book, "?")
+        role = {
+            "dl": "deep-learning fundamentals and hands-on projects",
+            "book1": "LLM architecture, pretraining, fine-tuning",
+            "book2": "reasoning models, RLVR/GRPO, distillation, deployment",
+        }[book]
+        lines.append(
+            f"| `{book}` | `{name}` | {pages} | +{offsets.get(book, '?')} | {role} |"
+        )
+    lines += [
+        "",
+        "Agents pass the shorthands `dl`, `b1`, or `b2` to `scripts/inspect_pdf.py`; the",
+        "script resolves the real file, including the Deep Learning Crash Course filename",
+        "that exceeds Windows' 260-character path limit.",
+        "",
+        "### How book material is used",
+        "",
+        "| Source material | Feeds modules |",
+        "| :--- | :--- |",
+        "| DL crash course Ch. 1-2 | M1, M2 |",
+        "| DL crash course Ch. 3 | M3 |",
+        "| DL crash course Ch. 4-6 | M4 |",
+        "| DL crash course Ch. 7-8 | M5, M6 |",
+        "| DL crash course Ch. 9-10 | M8 |",
+        "| DL crash course Ch. 11-12, 14 | M11 |",
+        "| DL crash course Ch. 13 | M9 |",
+        "| LLM book Ch. 1-5, App. D | M1, M2, M6, M7 |",
+        "| LLM book Ch. 6-7, App. E | M7 |",
+        "| Reasoning book Ch. 1-8, App. C-G | M6, M9, M10 |",
+        "",
+        "The books' hands-on projects (MNIST digit classification, malaria CNNs, VAEs,",
+        "U-Net segmentation, translation, ViT, GANs, diffusion, Tetris, Lorenz) are",
+        "adapted into lessons with offline fixtures, not copied as project instructions.",
+        "",
+    ]
+
+    for module in modules:
+        module_tasks = [task for task in tasks if task.get("module") == module]
+        if not module_tasks:
+            continue
+        lines += [
+            f"## {module} — {MODULE_TITLES.get(module, module)}",
+            "",
+            MODULE_OUTCOMES.get(module, ""),
+            "",
+        ]
+        lines += task_table(module_tasks)
+        lines.append("")
+
+    lines += [
+        "## Scheduled waves",
+        "",
+        "| Wave | Tasks |",
+        "| ---: | :--- |",
+    ]
+    for wave in sorted({int(task["wave"]) for task in tasks}):
+        wave_tasks = [task["id"] for task in tasks if int(task["wave"]) == wave]
+        lines.append(f"| {wave} | " + ", ".join(f"`{task_id}`" for task_id in wave_tasks) + " |")
+    lines += [
+        "",
+        "## Single-owner PyTorch and ecosystem gap matrix",
+        "",
+        "Every API below receives a dedicated just-in-time micro-lesson (toy tensor,",
+        "printed shape/dtype) in its owner notebook before production use. Other tasks",
+        "list it in `referenced_gap_apis` with a one-sentence reminder and a link.",
+        f"Owned APIs: **{len(owned)}**.",
+        "",
+        "| API | Category | Owner task | Owner notebook | Referenced by |",
+        "| :--- | :--- | :--- | :--- | :--- |",
+    ]
+    for api, task in owned:
+        refs = ", ".join(f"`{ref}`" for ref in sorted(set(referenced_by.get(api, [])))) or "—"
+        lines.append(
+            f"| `{api}` | {category(api)} | `{task['id']}` | "
+            f"[{Path(task['notebook_path']).name}]({task['notebook_path']}) | {refs} |"
+        )
+    lines += [
+        "",
+        "## Promoted library",
+        "",
+        "Each component is built inline in its notebook first and promoted only after QA.",
+        "Package `__init__.py` exports are wired by the Integrator.",
+        "",
+        "```text",
+        "src/from_scratch_lib/",
+        "├── common.py                  find_repo_root, get_artifacts_dir, get_device, set_seed, show_tensor",
+    ]
+    packages: dict[str, list[dict]] = {}
+    for task in promoted:
+        parts = Path(task["promoted_module"]).parts
+        package = parts[2] if len(parts) > 2 else "root"
+        packages.setdefault(package, []).append(task)
+    for package in sorted(packages):
+        pkg_tasks = packages[package]
+        lines.append(f"├── {package}/")
+        for index, task in enumerate(pkg_tasks):
+            branch = "└──" if index == len(pkg_tasks) - 1 else "├──"
+            lines.append(
+                f"│   {branch} {Path(task['promoted_module']).name:<26} {task['id']}"
+            )
+    lines += [
+        "```",
+        "",
+        f"Promoted modules: **{len(promoted)}**. Each has a CPU smoke test asserting shapes,",
+        "edge cases, gradients, and determinism, plus a notebook wrap-up cell that proves",
+        "the module matches the inline implementation.",
+        "",
+        "## Execution policy",
+        "",
+        "- Host is CPU-only: every notebook runs with `FAST_DEMO = True` in under 60 s with",
+        "  no network, using tiny deterministic fixtures under `get_artifacts_dir()`.",
+        "  Full-scale configurations stay in the `else:` branch.",
+        "- Parallelism: up to 3 Authors, 2 QA reviewers, and 1 Integrator. QA is always a",
+        "  fresh agent distinct from the author.",
+        "- Failing tasks are retried once; then they auto-block for a Debugger.",
+        "- `reclaim-stale` recovers abandoned claims after 45 minutes.",
+        "",
+        "## Where to look things up",
+        "",
+        "- `AGENTS.md` — onboarding, source aliases, ownership, CLI cheat sheet.",
+        "- `STYLE_GUIDE.md` — cell rhythm and the 10-point QA rubric.",
+        "- `INTERFACES.md` — signatures and tensor shapes for promoted modules.",
+        "- `PROGRESS.md` — generated status board.",
+        "",
+    ]
+    OUT.write_text("\n".join(lines), encoding="utf-8")
+    print(
+        f"wrote {OUT} ({len(tasks)} tasks, {len(modules)} modules, "
+        f"{len(owned)} gap APIs, {len(promoted)} promoted modules)"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

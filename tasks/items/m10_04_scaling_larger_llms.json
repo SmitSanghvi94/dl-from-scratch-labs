@@ -1,0 +1,59 @@
+{
+  "id": "m10_04_scaling_larger_llms",
+  "title": "M10.4 Scaling Up: Larger LLMs and Memory Budgets",
+  "part": "course",
+  "module": "M10",
+  "book": "book2",
+  "wave": 13,
+  "priority": 63,
+  "status": "queued",
+  "depends_on": [
+    "m06_06_qwen3_model",
+    "m10_01_kv_cache_compile"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 383,
+  "page_end": 389,
+  "printed_pages": "358-364",
+  "source_refs": [
+    {
+      "book": "book1",
+      "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+      "page_start": 23,
+      "page_end": 38,
+      "note": "big-picture LLM pipeline and architecture overview"
+    }
+  ],
+  "notebook_path": "10_deployment/m10_04_scaling_larger_llms.ipynb",
+  "owned_files": [
+    "10_deployment/m10_04_scaling_larger_llms.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "VRAM budgeting",
+    "quantized memory sizing"
+  ],
+  "referenced_gap_apis": [
+    "KV cache preallocation",
+    "torch.bfloat16"
+  ],
+  "required_lessons": [
+    "10.11 Larger dense Qwen3 configurations and the LLM pipeline",
+    "10.12 Parameter and KV-cache VRAM budgeting",
+    "10.13 Base versus reasoning checkpoints and practical deployment"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [],
+  "attempts": 0,
+  "max_attempts": 2,
+  "last_verified_cmd": null,
+  "last_duration_sec": null,
+  "review_report": null,
+  "request_file": null,
+  "history": [],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

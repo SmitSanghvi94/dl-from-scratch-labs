@@ -1,0 +1,185 @@
+{
+  "id": "m07_08_lora",
+  "title": "M7.8 Parameter-Efficient Fine-Tuning with LoRA",
+  "part": "course",
+  "module": "M7",
+  "book": "book1",
+  "wave": 14,
+  "priority": 17,
+  "status": "done",
+  "depends_on": [
+    "m07_06_classification_finetuning"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 344,
+  "page_end": 358,
+  "printed_pages": "322-336",
+  "source_refs": [],
+  "notebook_path": "07_llm_pipeline/m07_08_lora.ipynb",
+  "owned_files": [
+    "07_llm_pipeline/m07_08_lora.ipynb",
+    "src/from_scratch_lib/book1/lora.py",
+    "tests/book1/test_lora.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/lora.py",
+  "test_file": "tests/book1/test_lora.py",
+  "owned_gap_apis": [
+    "torch.nn.init.kaiming_uniform_",
+    "model.named_children()",
+    "isinstance",
+    "setattr",
+    "trainable-only parameter counting"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear",
+    "state_dict",
+    "requires_grad"
+  ],
+  "required_lessons": [
+    "7.26 Low-rank adaptation (LoRA)",
+    "7.27 Implementing LoRALinear",
+    "7.28 Applying LoRA to attention and MLP layers",
+    "7.29 Training and evaluating LoRA adapters"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf30-m07_08_lora",
+    "author-fix-m07-08",
+    "author-recheck-m07-08"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+ruff+pytest+rubric",
+  "last_duration_sec": 12.7,
+  "review_report": "tasks/reviews/m07_08_lora.md",
+  "request_file": "tasks/requests/m07_08_lora.md",
+  "history": [
+    {
+      "ts": "2026-12-14T08:48:30Z",
+      "agent": "author-wf30-m07_08_lora",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T09:42:20Z",
+      "agent": "author-wf30-m07_08_lora",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_08_lora.ipynb --device cpu",
+      "duration_sec": 10.5
+    },
+    {
+      "ts": "2026-12-14T09:43:39Z",
+      "agent": "qa-wf30-m07_08_lora",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T10:00:13Z",
+      "agent": "qa-wf30-m07_08_lora",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: cell 87 is 48 lines (>40 ceiling); gotchas in cells 41/82/18/70 do not reproduce vs stdout; FAST_DEMO=False else branch breaks at cell 56 (load_dataset('sms_spam') -> HfUriError under datasets 5.2.0)",
+      "duration_sec": 12.06,
+      "review_report": "tasks/reviews/m07_08_lora.md"
+    },
+    {
+      "ts": "2026-12-14T10:07:04Z",
+      "agent": "author-fix-m07-08",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T10:21:19Z",
+      "agent": "author-fix-m07-08",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author fix after QA; nb_tool execute 07_llm_pipeline/m07_08_lora.ipynb --device cpu",
+      "duration_sec": 12.65
+    },
+    {
+      "ts": "2026-12-14T10:22:20Z",
+      "agent": "qa-m07-08-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T10:31:17Z",
+      "agent": "qa-m07-08-final",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail attempt2: F5 cell71 clone()/state_dict() claims still false (clone has own storage; state_dict returns shared detached refs); F6 cell57 load_dataset('sms_spam') still HfUriError under datasets 5.2.0; new F7 cell90 'inline rank=0 fails later inside a matmul' false (silent zero-width no-op); prior F1-F4 verified fixed | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "qa execute+validate+ruff+pytest+rubric",
+      "duration_sec": 12.0,
+      "review_report": "tasks/reviews/m07_08_lora.md",
+      "request_file": "tasks/requests/m07_08_lora.md"
+    },
+    {
+      "ts": "2026-12-14T10:33:12Z",
+      "agent": "dbg-m07-08-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T10:50:33Z",
+      "agent": "dbg-m07-08-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed LoRA storage/full-dataset/rank-0 claims; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T10:52:06Z",
+      "agent": "author-recheck-m07-08",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T11:03:32Z",
+      "agent": "author-recheck-m07-08",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute 07_llm_pipeline/m07_08_lora.ipynb --device cpu",
+      "duration_sec": 686.0
+    },
+    {
+      "ts": "2026-12-14T11:04:34Z",
+      "agent": "qa-m07-08-final2",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T11:25:03Z",
+      "agent": "qa-m07-08-final2",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+ruff+pytest+rubric",
+      "duration_sec": 12.7,
+      "review_report": "tasks/reviews/m07_08_lora.md"
+    },
+    {
+      "ts": "2026-12-14T11:25:11Z",
+      "agent": "agent-200",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T11:25:46Z",
+      "agent": "agent-200",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

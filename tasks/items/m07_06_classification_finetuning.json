@@ -1,0 +1,257 @@
+{
+  "id": "m07_06_classification_finetuning",
+  "title": "M7.6 Fine-Tuning for Classification",
+  "part": "course",
+  "module": "M7",
+  "book": "book1",
+  "wave": 13,
+  "priority": 15,
+  "status": "done",
+  "depends_on": [
+    "m07_05_pretrained_weights"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 191,
+  "page_end": 225,
+  "printed_pages": "169-203",
+  "source_refs": [],
+  "notebook_path": "07_llm_pipeline/m07_06_classification_finetuning.ipynb",
+  "owned_files": [
+    "07_llm_pipeline/m07_06_classification_finetuning.ipynb",
+    "src/from_scratch_lib/book1/classification.py",
+    "tests/book1/test_classification.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/classification.py",
+  "test_file": "tests/book1/test_classification.py",
+  "owned_gap_apis": [
+    "selective layer freezing",
+    "replacing model.out_head",
+    "last-token slicing",
+    "pandas"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear",
+    "F.cross_entropy",
+    "requires_grad"
+  ],
+  "required_lessons": [
+    "7.18 Fine-tuning for classification",
+    "7.19 Replacing the language-model head",
+    "7.20 Freezing the backbone and training the head",
+    "7.21 Evaluating a spam classifier"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf26-m07_06_classification_finetuning",
+    "author-m07-06-2",
+    "author-recheck-m07-06",
+    "author-recheck-m07-06b",
+    "author-recheck-m07-06c"
+  ],
+  "attempts": 5,
+  "max_attempts": 5,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 680.0,
+  "review_report": "tasks/reviews/m07_06_classification_finetuning.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T02:13:09Z",
+      "agent": "author-wf26-m07_06_classification_finetuning",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T06:42:45Z",
+      "agent": "reclaim-stale",
+      "from": "in_progress",
+      "to": "queued",
+      "note": "reclaimed stale claim older than 1m"
+    },
+    {
+      "ts": "2026-12-14T06:43:18Z",
+      "agent": "author-m07-06-2",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T07:07:27Z",
+      "agent": "author-m07-06-2",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_06_classification_finetuning.ipynb --device cpu",
+      "duration_sec": 12.0
+    },
+    {
+      "ts": "2026-12-14T07:08:12Z",
+      "agent": "qa-m07-06",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T07:13:54Z",
+      "agent": "qa-m07-06",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail: rubric5 claims (cell 57 2112-vs-2046 diff; cell 81 137/140 should be 133/136; cell 88 non-reproducing missing-key claim) + rubric8 FAST_DEMO=False context_length 120 vs GPT-2 1024 pos_emb shape mismatch | auto-blocked: attempts >= max_attempts",
+      "duration_sec": 900.0,
+      "review_report": "tasks/reviews/m07_06_classification_finetuning.md"
+    },
+    {
+      "ts": "2026-12-14T07:14:20Z",
+      "agent": "dbg-m07-06-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T07:19:47Z",
+      "agent": "dbg-m07-06-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed classification counts/head/config; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T07:20:11Z",
+      "agent": "author-recheck-m07-06",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T07:23:06Z",
+      "agent": "author-recheck-m07-06",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 10.96
+    },
+    {
+      "ts": "2026-12-14T07:23:30Z",
+      "agent": "qa-m07-06-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T07:36:20Z",
+      "agent": "qa-m07-06-final",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail: rubric5 (cell 78 counts 17x8=136 not 140; cell 70 AdamW frozen-param moment buffers do not reproduce; cell 59 nothing-crashes/backward-succeeds false for zero-trainable model) + rubric3 (cell 89 46 lines > 40 hard ceiling). Fixed items 2046/133-136/head RuntimeError/context 1024 all reproduce | auto-blocked: attempts >= max_attempts",
+      "duration_sec": 720.0,
+      "review_report": "tasks/reviews/m07_06_classification_finetuning.md"
+    },
+    {
+      "ts": "2026-12-14T07:36:52Z",
+      "agent": "dbg-m07-06-2",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T07:45:15Z",
+      "agent": "dbg-m07-06-2",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed classification row/memory/crash/cell-size issues; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T07:45:45Z",
+      "agent": "author-recheck-m07-06b",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T07:52:13Z",
+      "agent": "author-recheck-m07-06b",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after second debugger; nb_tool execute --device cpu",
+      "duration_sec": 389.0
+    },
+    {
+      "ts": "2026-12-14T07:52:57Z",
+      "agent": "qa-m07-06-final2",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T08:00:19Z",
+      "agent": "qa-m07-06-final2",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail rubric5: cell 33 stale-optimizer loss symptom does not reproduce (loss 0.4076->0.0114, head unchanged); cell 45 post-training 0.9999/0.52 do not reproduce (max 0.9936, boundary 0.5722). All four previous FAIL items + required re-runs (136/20/40, AdamW 20/38, ValueError/RuntimeError, cell 59 12,768, cell 91 failures) reproduce; 9/10 otherwise | auto-blocked: attempts >= max_attempts",
+      "duration_sec": 437.0,
+      "review_report": "tasks/reviews/m07_06_classification_finetuning.md"
+    },
+    {
+      "ts": "2026-12-14T08:00:59Z",
+      "agent": "dbg-m07-06-3",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T08:10:44Z",
+      "agent": "dbg-m07-06-3",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger removed fragile M7.6 claims; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T08:11:21Z",
+      "agent": "author-recheck-m07-06c",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T08:27:53Z",
+      "agent": "author-recheck-m07-06c",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after third debugger; nb_tool execute --device cpu",
+      "duration_sec": 968.0
+    },
+    {
+      "ts": "2026-12-14T08:28:40Z",
+      "agent": "qa-m07-06-final3",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T08:39:13Z",
+      "agent": "qa-m07-06-final3",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 680.0,
+      "review_report": "tasks/reviews/m07_06_classification_finetuning.md"
+    },
+    {
+      "ts": "2026-12-14T08:41:41Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T08:44:24Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

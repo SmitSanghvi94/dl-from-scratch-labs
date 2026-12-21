@@ -1,0 +1,179 @@
+{
+  "id": "m09_01_rl_qlearning",
+  "title": "M9.1 Reinforcement Learning and Q-Learning",
+  "part": "course",
+  "module": "M9",
+  "book": "dl",
+  "wave": 4,
+  "priority": 50,
+  "status": "done",
+  "depends_on": [
+    "m01_03_regression_batches"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 588,
+  "page_end": 614,
+  "printed_pages": "558-584",
+  "source_refs": [],
+  "notebook_path": "09_reasoning_rl/m09_01_rl_qlearning.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_01_rl_qlearning.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "Q-learning",
+    "epsilon-greedy",
+    "replay buffer"
+  ],
+  "referenced_gap_apis": [
+    "torch.tensor",
+    "torch.argmax"
+  ],
+  "required_lessons": [
+    "9.1 Markov decision processes",
+    "9.2 Q-learning and the Bellman update",
+    "9.3 Epsilon-greedy exploration",
+    "9.4 Playing Tetris with tabular Q-learning"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf11-m09_01_rl_qlearning",
+    "author-wf12-m09_01_rl_qlearning",
+    "author-recheck-m09-01"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+replay+rubric",
+  "last_duration_sec": 1184.0,
+  "review_report": "tasks/reviews/m09_01_rl_qlearning.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T15:12:21Z",
+      "agent": "author-wf11-m09_01_rl_qlearning",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T16:13:19Z",
+      "agent": "author-wf11-m09_01_rl_qlearning",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_01_rl_qlearning.ipynb --device cpu",
+      "duration_sec": 9.5
+    },
+    {
+      "ts": "2026-12-12T16:13:47Z",
+      "agent": "qa-wf11-m09_01_rl_qlearning",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T16:31:59Z",
+      "agent": "qa-wf11-m09_01_rl_qlearning",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5+8, 8/10): [40] 'exactly fifty tiles' false-452/1000 full-length, 548 overflow; [40] FAST_DEMO=False random-tile path not wired (tile_sequence=None never passed); [46]/[55] false 'longest cell' counts; [30] epsilon-bias direction inverted (0.148<0.20); [53/54] trap misstates book's Q+=-50 (switches in 2 turns); [59] 'most early games never clear a line' (21/100); [42] stale-fixture IndexError; minor [10]/[52]/[62]. See review SS5/SS11.",
+      "review_report": "tasks/reviews/m09_01_rl_qlearning.md"
+    },
+    {
+      "ts": "2026-12-12T16:52:04Z",
+      "agent": "author-wf12-m09_01_rl_qlearning",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T17:25:50Z",
+      "agent": "author-wf12-m09_01_rl_qlearning",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_01_rl_qlearning.ipynb --device cpu",
+      "duration_sec": 8.5
+    },
+    {
+      "ts": "2026-12-12T17:47:09Z",
+      "agent": "qa-wf12-m09_01_rl_qlearning",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T18:02:55Z",
+      "agent": "qa-wf12-m09_01_rl_qlearning",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (rubric 5, 9/10): [34] epsilon=0.0 prose false (measured up 5183/down 5222 of 10495 steps, 92 +1 rewards, 4 wall bumps; cited (0.0,20,4) episode takes right,down,up and never action 0; empty-table greedy is (-2.0,20,0)); [40] 'no fixture is read at all' false in FAST_DEMO=False ([45] reads cache, prints 'cached tile count: 50'); [40] tile 1/2 ASCII diagram vertically mirrored vs executed footprints #.../.#.. and #.../##... All attempt-1 findings verified fixed. See review SS5/SS11. | auto-blocked: attempts >= max_attempts",
+      "duration_sec": 8.4,
+      "review_report": "tasks/reviews/m09_01_rl_qlearning.md"
+    },
+    {
+      "ts": "2026-12-12T18:13:58Z",
+      "agent": "dbg-m09-01-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-12T18:28:47Z",
+      "agent": "dbg-m09-01-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed RL counts/episode/fixture/diagram claims; ready for author/QA recheck",
+      "review_report": "tasks/reviews/m09_01_rl_qlearning.md"
+    },
+    {
+      "ts": "2026-12-12T18:33:10Z",
+      "agent": "author-recheck-m09-01",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T18:47:48Z",
+      "agent": "author-recheck-m09-01",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 8.5
+    },
+    {
+      "ts": "2026-12-12T18:49:39Z",
+      "agent": "qa-m09-01-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T19:09:23Z",
+      "agent": "qa-m09-01-final",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "note": "QA pass 10/10: attempt-2 blockers re-measured and reproduce (epsilon=0 probe, empty-table (-2.0,20,0), FAST_DEMO=False fixture disclosure, right-side-up tile footprints); 30/30 cells byte-identical replay, 8.4s, originality 0 shared 8-grams",
+      "verified_cmd": "qa execute+validate+replay+rubric",
+      "duration_sec": 1184.0,
+      "review_report": "tasks/reviews/m09_01_rl_qlearning.md"
+    },
+    {
+      "ts": "2026-12-12T19:10:40Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T19:10:53Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

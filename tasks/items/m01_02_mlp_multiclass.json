@@ -1,0 +1,144 @@
+{
+  "id": "m01_02_mlp_multiclass",
+  "title": "M1.2 Hidden Layers and Multiclass Classification",
+  "part": "course",
+  "module": "M1",
+  "book": "dl",
+  "wave": 2,
+  "priority": 11,
+  "status": "done",
+  "depends_on": [
+    "m01_01_neuron_classification"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 50,
+  "page_end": 80,
+  "printed_pages": "20-50",
+  "source_refs": [],
+  "notebook_path": "01_learning/m01_02_mlp_multiclass.ipynb",
+  "owned_files": [
+    "01_learning/m01_02_mlp_multiclass.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "torch.argmax",
+    "softmax classification",
+    "hidden layers",
+    "nonlinear activation",
+    "nn.Sequential",
+    "nn.ReLU",
+    "Dataset",
+    "DataLoader",
+    ".train",
+    ".eval",
+    ".to(device)"
+  ],
+  "referenced_gap_apis": [
+    "torch.tensor",
+    "nn.Linear",
+    ".parameters",
+    ".numel"
+  ],
+  "required_lessons": [
+    "1.5 Stacking neurons into a multilayer perceptron",
+    "1.6 Why nonlinear activations matter",
+    "1.7 Softmax and cross-entropy for many classes",
+    "1.8 Training an MLP on handwritten digits"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf5-m01_02_mlp_multiclass",
+    "author-wf6-m01_02_mlp_multiclass"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 609.0,
+  "review_report": "tasks/reviews/m01_02_mlp_multiclass.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T10:19:09Z",
+      "agent": "author-wf5-m01_02_mlp_multiclass",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T10:41:29Z",
+      "agent": "author-wf5-m01_02_mlp_multiclass",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 01_learning/m01_02_mlp_multiclass.ipynb --device cpu",
+      "duration_sec": 9.0
+    },
+    {
+      "ts": "2026-12-12T10:47:32Z",
+      "agent": "qa-wf5-m01_02_mlp_multiclass",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T11:01:18Z",
+      "agent": "qa-wf5-m01_02_mlp_multiclass",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: [64] 'more training would not help' contradicted (12 epochs -> 1.0000, 130/130); [35] 'larger loss' not general (mean CE 2.323 vs 5.060, smaller in 1579/2000 rows). Prose-only fixes; all quoted outputs reproduce.",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 796.0,
+      "review_report": "tasks/reviews/m01_02_mlp_multiclass.md"
+    },
+    {
+      "ts": "2026-12-12T11:04:35Z",
+      "agent": "author-wf6-m01_02_mlp_multiclass",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T11:14:30Z",
+      "agent": "author-wf6-m01_02_mlp_multiclass",
+      "from": "in_progress",
+      "to": "review",
+      "note": "QA retry 2: [64] false 'more training would not help' replaced and demonstrated by new executed continuation cell (12 epochs -> accuracy 1.0, 130/130, mistakes []); [35] 'larger loss' made direction-neutral and scoped to the measured 0.621627 -> 0.883434 instance; unsupported [41] 'trains, badly' removed. No code cell changed except one added continuation cell; validated 27/27 executed, 0 tracebacks, 9748 md words.",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 01_learning/m01_02_mlp_multiclass.ipynb --device cpu",
+      "duration_sec": 8.3
+    },
+    {
+      "ts": "2026-12-12T11:18:20Z",
+      "agent": "qa-wf6-m01_02_mlp_multiclass",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T11:28:32Z",
+      "agent": "qa-wf6-m01_02_mlp_multiclass",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 609.0,
+      "review_report": "tasks/reviews/m01_02_mlp_multiclass.md"
+    },
+    {
+      "ts": "2026-12-12T11:32:26Z",
+      "agent": "agent-42",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T11:32:39Z",
+      "agent": "agent-42",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

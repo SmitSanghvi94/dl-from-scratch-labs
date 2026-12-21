@@ -1,0 +1,131 @@
+{
+  "id": "m05_03_attention_alignment",
+  "title": "M5.3 Attention and Alignment",
+  "part": "course",
+  "module": "M5",
+  "book": "dl",
+  "wave": 6,
+  "priority": 32,
+  "status": "done",
+  "depends_on": [
+    "m05_02_lstm_seq2seq"
+  ],
+  "pdf_path": "books/[The BOOK of… 2026-jan 6] Deep Learning Crash Course_ A Hands-On, Project-Based Introduction to Artificial Intelligence{Giovanni Volpe (Author), Benjamin Midtvedt (Author), Jesús Pineda (Author), Henrik Klein Moberg.pdf",
+  "page_start": 356,
+  "page_end": 371,
+  "printed_pages": "326-341",
+  "source_refs": [],
+  "notebook_path": "05_sequences/m05_03_attention_alignment.ipynb",
+  "owned_files": [
+    "05_sequences/m05_03_attention_alignment.ipynb"
+  ],
+  "promoted_module": null,
+  "test_file": null,
+  "owned_gap_apis": [
+    "attention alignment",
+    "context vector",
+    ".softmax"
+  ],
+  "referenced_gap_apis": [
+    "nn.Linear"
+  ],
+  "required_lessons": [
+    "5.9 Attention as a soft lookup",
+    "5.10 Alignment scores and context vectors",
+    "5.11 Attention for machine translation"
+  ],
+  "requires_fast_demo": false,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf14-m05_03_attention_alignment",
+    "author-wf15-m05_03_attention_alignment"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+rubric",
+  "last_duration_sec": 479.0,
+  "review_report": "tasks/reviews/m05_03_attention_alignment.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T19:03:11Z",
+      "agent": "author-wf14-m05_03_attention_alignment",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T19:38:54Z",
+      "agent": "author-wf14-m05_03_attention_alignment",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 05_sequences/m05_03_attention_alignment.ipynb --device cpu",
+      "duration_sec": 6.3
+    },
+    {
+      "ts": "2026-12-12T19:49:39Z",
+      "agent": "qa-wf14-m05_03_attention_alignment",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T19:57:01Z",
+      "agent": "qa-wf14-m05_03_attention_alignment",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 5): cell 5 claims lesson 5.10 runs softmax(dim=0) and shows broken row sums but no such cell exists; cell 8 says score entry [0,0] is 1.0 vs printed 0.5; cell 23 says 1.8 is 0.5 above 0.4 (actually 1.4). 9/10 pass otherwise.",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 437.7,
+      "review_report": "tasks/reviews/m05_03_attention_alignment.md"
+    },
+    {
+      "ts": "2026-12-12T20:00:15Z",
+      "agent": "author-wf15-m05_03_attention_alignment",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T20:07:23Z",
+      "agent": "author-wf15-m05_03_attention_alignment",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 05_sequences/m05_03_attention_alignment.ipynb --device cpu",
+      "duration_sec": 6.3
+    },
+    {
+      "ts": "2026-12-12T20:15:01Z",
+      "agent": "qa-wf15-m05_03_attention_alignment",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-12T20:23:00Z",
+      "agent": "qa-wf15-m05_03_attention_alignment",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+rubric",
+      "duration_sec": 479.0,
+      "review_report": "tasks/reviews/m05_03_attention_alignment.md"
+    },
+    {
+      "ts": "2026-12-12T20:27:29Z",
+      "agent": "agent-103",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-12T20:28:01Z",
+      "agent": "agent-103",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

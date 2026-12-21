@@ -1,0 +1,185 @@
+{
+  "id": "m09_04_inference_scaling",
+  "title": "M9.4 Inference-Time Scaling",
+  "part": "course",
+  "module": "M9",
+  "book": "book2",
+  "wave": 12,
+  "priority": 53,
+  "status": "done",
+  "depends_on": [
+    "m06_06_qwen3_model",
+    "m09_03_math_verifier",
+    "m07_04_decoding"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 119,
+  "page_end": 160,
+  "printed_pages": "94-135",
+  "source_refs": [],
+  "notebook_path": "09_reasoning_rl/m09_04_inference_scaling.ipynb",
+  "owned_files": [
+    "09_reasoning_rl/m09_04_inference_scaling.ipynb",
+    "src/from_scratch_lib/book2/sampling.py",
+    "tests/book2/test_sampling.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/sampling.py",
+  "test_file": "tests/book2/test_sampling.py",
+  "owned_gap_apis": [
+    "torch.sort",
+    "torch.cumsum",
+    "top-p nucleus sampling",
+    "self-consistency"
+  ],
+  "referenced_gap_apis": [
+    "torch.multinomial",
+    "sympy"
+  ],
+  "required_lessons": [
+    "9.12 Chain-of-thought prompting",
+    "9.13 Temperature and diversity",
+    "9.14 Top-p sampling",
+    "9.15 Self-consistency voting"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf25-m09_04_inference_scaling",
+    "author-wf26-m09_04_inference_scaling",
+    "author-recheck-m09-04"
+  ],
+  "attempts": 3,
+  "max_attempts": 3,
+  "last_verified_cmd": "qa execute+validate+stats+read-outputs+ruff+pytest+FAST_DEMO=False+gotcha replay+solution replay",
+  "last_duration_sec": 307.0,
+  "review_report": "tasks/reviews/m09_04_inference_scaling.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T01:30:57Z",
+      "agent": "author-wf25-m09_04_inference_scaling",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T01:50:12Z",
+      "agent": "author-wf25-m09_04_inference_scaling",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_04_inference_scaling.ipynb --device cpu",
+      "duration_sec": 8.0
+    },
+    {
+      "ts": "2026-12-13T01:59:19Z",
+      "agent": "qa-wf25-m09_04_inference_scaling",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T02:06:59Z",
+      "agent": "qa-wf25-m09_04_inference_scaling",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail: FAST_DEMO=False branch is not the advertised real-Qwen3 path (V stays 26, config max_new_tokens unused, false claim in cells 1/2); 3 non-reproducing gotchas (multinomial half-mass, unrenormalized nucleus loses 5% of draws, clamp_min claimed for inline top_k_filter). See tasks/reviews/m09_04_inference_scaling.md",
+      "verified_cmd": "qa execute+validate+stats+read-outputs+ruff+pytest+full-mode",
+      "duration_sec": 9.13,
+      "review_report": "tasks/reviews/m09_04_inference_scaling.md"
+    },
+    {
+      "ts": "2026-12-13T02:13:08Z",
+      "agent": "author-wf26-m09_04_inference_scaling",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T02:20:32Z",
+      "agent": "author-wf26-m09_04_inference_scaling",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 09_reasoning_rl/m09_04_inference_scaling.ipynb --device cpu",
+      "duration_sec": 7.88
+    },
+    {
+      "ts": "2026-12-14T06:43:21Z",
+      "agent": "qa-m09-04-final",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T06:53:16Z",
+      "agent": "qa-m09-04-final",
+      "from": "in_review",
+      "to": "blocked",
+      "note": "QA fail (attempt 2, rubric 5): cell [30] torch.sort gotcha asserts a 'silently scrambled distribution' but for the float32 probabilities the cell sorted, scatter/indexing/gather with the values tensor raise RuntimeError/IndexError dtype errors - no silent scramble (silent only for integer tensors). Attempt-1 blockers B1-B4 verified genuinely fixed by re-execution: FAST_DEMO=False runs 10x2048 with max_new_tokens wired, multinomial normalization/re-normalization claims now match measured draws, inline top_k_filter clamps with zero-row nan/zeros demo and wrap-up parity. All 18 quoted-number blocks and 5 details solutions reproduce; ruff clean; 12/12 pytest; runtime 7.7s. See tasks/reviews/m09_04_inference_scaling.md | auto-blocked: attempts >= max_attempts",
+      "verified_cmd": "qa execute+validate+stats+read-outputs+ruff+pytest+full-mode+gotcha replay",
+      "duration_sec": 8.82,
+      "review_report": "tasks/reviews/m09_04_inference_scaling.md"
+    },
+    {
+      "ts": "2026-12-14T06:53:42Z",
+      "agent": "dbg-m09-04-1",
+      "from": "blocked",
+      "to": "debugging",
+      "note": "claimed for debugging"
+    },
+    {
+      "ts": "2026-12-14T06:56:16Z",
+      "agent": "dbg-m09-04-1",
+      "from": "debugging",
+      "to": "queued",
+      "note": "Debugger fixed sort-unpacking claim; ready for author/QA recheck"
+    },
+    {
+      "ts": "2026-12-14T06:56:36Z",
+      "agent": "author-recheck-m09-04",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-14T06:58:39Z",
+      "agent": "author-recheck-m09-04",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "author recheck after debugger; nb_tool execute --device cpu",
+      "duration_sec": 8.0
+    },
+    {
+      "ts": "2026-12-14T06:59:05Z",
+      "agent": "qa-m09-04-final2",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-14T07:04:18Z",
+      "agent": "qa-m09-04-final2",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute+validate+stats+read-outputs+ruff+pytest+FAST_DEMO=False+gotcha replay+solution replay",
+      "duration_sec": 307.0,
+      "review_report": "tasks/reviews/m09_04_inference_scaling.md"
+    },
+    {
+      "ts": "2026-12-14T07:04:45Z",
+      "agent": "integrator-m0-1",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-14T07:05:35Z",
+      "agent": "integrator-m0-1",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

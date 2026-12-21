@@ -1,0 +1,137 @@
+{
+  "id": "m10_01_kv_cache_compile",
+  "title": "M10.1 KV Caching and torch.compile",
+  "part": "course",
+  "module": "M10",
+  "book": "book2",
+  "wave": 12,
+  "priority": 60,
+  "status": "done",
+  "depends_on": [
+    "m06_06_qwen3_model"
+  ],
+  "pdf_path": "books/Build a Reasoning Model (From Scratch).pdf",
+  "page_start": 43,
+  "page_end": 81,
+  "printed_pages": "18-56",
+  "source_refs": [],
+  "notebook_path": "10_deployment/m10_01_kv_cache_compile.ipynb",
+  "owned_files": [
+    "10_deployment/m10_01_kv_cache_compile.ipynb",
+    "src/from_scratch_lib/book2/kv_cache.py",
+    "tests/book2/test_kv_cache.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book2/kv_cache.py",
+  "test_file": "tests/book2/test_kv_cache.py",
+  "owned_gap_apis": [
+    "torch.bfloat16",
+    "MPS caveats",
+    "KV cache preallocation",
+    "in-place slice writes",
+    "torch.compile",
+    "tokenizers"
+  ],
+  "referenced_gap_apis": [
+    "safetensors.torch"
+  ],
+  "required_lessons": [
+    "10.1 The cost of sequential generation",
+    "10.2 KV caching",
+    "10.3 torch.compile",
+    "10.4 Benchmarking inference speed"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf23-m10_01_kv_cache_compile",
+    "author-wf24-m10_01_kv_cache_compile"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute+validate+stats+ruff+pytest+rubric+FAST_DEMO=False e2e",
+  "last_duration_sec": 12.3,
+  "review_report": "tasks/reviews/m10_01_kv_cache_compile.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-13T00:36:05Z",
+      "agent": "author-wf23-m10_01_kv_cache_compile",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T00:53:21Z",
+      "agent": "author-wf23-m10_01_kv_cache_compile",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 10_deployment/m10_01_kv_cache_compile.ipynb --device cpu",
+      "duration_sec": 11.0
+    },
+    {
+      "ts": "2026-12-13T00:58:13Z",
+      "agent": "qa-wf23-m10_01_kv_cache_compile",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:05:50Z",
+      "agent": "qa-wf23-m10_01_kv_cache_compile",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (rubric 8): FAST_DEMO=False branch broken - cell 10 omits hidden_dim (SwiGLU 2731 vs checkpoint 3072 -> load_state_dict size mismatch) and pins rope_theta 10k vs 1e6; cell 4 has no full-branch tokenizer despite cells 2/3/5 claims. Fast path passes 9/10; advisories on count nits.",
+      "duration_sec": 18.4,
+      "review_report": "tasks/reviews/m10_01_kv_cache_compile.md"
+    },
+    {
+      "ts": "2026-12-13T01:09:08Z",
+      "agent": "author-wf24-m10_01_kv_cache_compile",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T01:21:41Z",
+      "agent": "author-wf24-m10_01_kv_cache_compile",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 10_deployment/m10_01_kv_cache_compile.ipynb --device cpu",
+      "duration_sec": 10.8
+    },
+    {
+      "ts": "2026-12-13T01:23:03Z",
+      "agent": "qa-m10-01",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T01:33:10Z",
+      "agent": "qa-m10-01",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "note": "QA PASS 10/10: fast path 12.3s, 0 tracebacks, all quoted numbers+15 gotchas reproduce; attempt-1 blocker fixed and verified end-to-end on published Qwen3-0.6B (tokenizer 11422654B/151669, ckpt 1433.7MB load_state_dict OK, ff width 3072, rope_theta 1e6, cached ids==naive); 6 advisories non-blocking.",
+      "verified_cmd": "qa execute+validate+stats+ruff+pytest+rubric+FAST_DEMO=False e2e",
+      "duration_sec": 12.3,
+      "review_report": "tasks/reviews/m10_01_kv_cache_compile.md"
+    },
+    {
+      "ts": "2026-12-13T01:33:19Z",
+      "agent": "integrator-agent-166",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T01:33:49Z",
+      "agent": "integrator-agent-166",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}

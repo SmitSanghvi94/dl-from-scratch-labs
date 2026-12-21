@@ -1,0 +1,137 @@
+{
+  "id": "m07_03_pretraining",
+  "title": "M7.3 Cross-Entropy, Perplexity, and Pretraining",
+  "part": "course",
+  "module": "M7",
+  "book": "book1",
+  "wave": 10,
+  "priority": 12,
+  "status": "done",
+  "depends_on": [
+    "m07_02_dataset_embeddings",
+    "m06_04_gpt_architecture",
+    "m02_01_optimizers"
+  ],
+  "pdf_path": "books/Build a Large Language Model (From Scratch).pdf",
+  "page_start": 150,
+  "page_end": 172,
+  "printed_pages": "128-150",
+  "source_refs": [],
+  "notebook_path": "07_llm_pipeline/m07_03_pretraining.ipynb",
+  "owned_files": [
+    "07_llm_pipeline/m07_03_pretraining.ipynb",
+    "src/from_scratch_lib/book1/training.py",
+    "tests/book1/test_training.py"
+  ],
+  "promoted_module": "src/from_scratch_lib/book1/training.py",
+  "test_file": "tests/book1/test_training.py",
+  "owned_gap_apis": [
+    "F.cross_entropy",
+    "nn.CrossEntropyLoss",
+    "perplexity",
+    ".flatten(0, 1)"
+  ],
+  "referenced_gap_apis": [
+    ".view",
+    "torch.optim.AdamW"
+  ],
+  "required_lessons": [
+    "7.8 Cross-entropy for language models",
+    "7.9 Perplexity",
+    "7.10 AdamW and the pretraining loop",
+    "7.11 Evaluating a pretrained model"
+  ],
+  "requires_fast_demo": true,
+  "needs_human": false,
+  "claimed_by": null,
+  "claimed_at": null,
+  "author_history": [
+    "author-wf21-m07_03_pretraining",
+    "author-wf22-m07_03_pretraining"
+  ],
+  "attempts": 2,
+  "max_attempts": 2,
+  "last_verified_cmd": "qa execute(cpu,10.0s)+validate+FAST_DEMO=False e2e(504.4s)+ruff+pytest+rubric10",
+  "last_duration_sec": 756.0,
+  "review_report": "tasks/reviews/m07_03_pretraining.md",
+  "request_file": null,
+  "history": [
+    {
+      "ts": "2026-12-12T23:24:13Z",
+      "agent": "author-wf21-m07_03_pretraining",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-12T23:49:59Z",
+      "agent": "author-wf21-m07_03_pretraining",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_03_pretraining.ipynb --device cpu",
+      "duration_sec": 1543.0
+    },
+    {
+      "ts": "2026-12-12T23:50:16Z",
+      "agent": "qa-wf21-m07_03_pretraining",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T00:06:09Z",
+      "agent": "qa-wf21-m07_03_pretraining",
+      "from": "in_review",
+      "to": "queued",
+      "note": "QA fail (9/10): rubric 8 - FAST_DEMO=False else branch invalid. Cell 3 CORPUS_URL 404 (01-main-chapter-code -> 01_main-chapter-code) and full path reuses the fast fixture (prints characters 2349, not the promised 20479). Fast path passes: 9.3s, offline, 27/27 fences, 5/5 solutions, ruff+pytest 30/30.",
+      "duration_sec": 954.0,
+      "review_report": "tasks/reviews/m07_03_pretraining.md"
+    },
+    {
+      "ts": "2026-12-13T00:08:26Z",
+      "agent": "author-wf22-m07_03_pretraining",
+      "from": "queued",
+      "to": "in_progress",
+      "note": "claimed"
+    },
+    {
+      "ts": "2026-12-13T00:19:05Z",
+      "agent": "author-wf22-m07_03_pretraining",
+      "from": "in_progress",
+      "to": "review",
+      "verified_cmd": "uv run python scripts/nb_tool.py execute 07_llm_pipeline/m07_03_pretraining.ipynb --device cpu",
+      "duration_sec": 639.0
+    },
+    {
+      "ts": "2026-12-13T00:23:08Z",
+      "agent": "qa-wf22-m07_03_pretraining",
+      "from": "review",
+      "to": "in_review",
+      "note": "claimed for QA"
+    },
+    {
+      "ts": "2026-12-13T00:35:51Z",
+      "agent": "qa-wf22-m07_03_pretraining",
+      "from": "in_review",
+      "to": "ready_to_integrate",
+      "verified_cmd": "qa execute(cpu,10.0s)+validate+FAST_DEMO=False e2e(504.4s)+ruff+pytest+rubric10",
+      "duration_sec": 756.0,
+      "review_report": "tasks/reviews/m07_03_pretraining.md"
+    },
+    {
+      "ts": "2026-12-13T00:37:34Z",
+      "agent": "agent-155",
+      "from": "ready_to_integrate",
+      "to": "integrating",
+      "note": "claimed for integration"
+    },
+    {
+      "ts": "2026-12-13T00:38:11Z",
+      "agent": "agent-155",
+      "from": "integrating",
+      "to": "done",
+      "note": "Integrated cleanly"
+    }
+  ],
+  "updated_at": "2026-12-19T07:24:41Z"
+}
