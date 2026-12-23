@@ -115,7 +115,19 @@ def main() -> int:
             if path.stat().st_size < 15000:
                 problems.append(f"{rel}: suspiciously small ({path.stat().st_size} bytes)")
 
-            text = path.read_text(encoding="utf-8")
+            # Check human-readable notebook content only. Scanning raw ipynb text
+            # would false-positive on random "M0" substrings inside base64 PNGs.
+            text_parts = [
+                "".join(cell.get("source", [])) for cell in nb.cells
+            ]
+            for cell in nb.cells:
+                for out in cell.get("outputs", []):
+                    if "text" in out:
+                        text_parts.append("".join(out["text"]))
+                    data = out.get("data", {})
+                    if "text/plain" in data:
+                        text_parts.append("".join(data["text/plain"]))
+            text = "\n".join(text_parts)
             for pattern in M0_PATTERNS:
                 hit = pattern.search(text)
                 if hit:

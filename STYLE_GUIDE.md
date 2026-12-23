@@ -204,6 +204,15 @@ attention        (B, T, C)  ← causal mask hides the future
   accents that Jupyter cannot render. Prefer simple notation.
 - Links to other notebooks must be **relative** and must resolve on disk.
 - No bare URLs to gated resources. No instructions that require a paid API key.
+- Presentation layer (course-wide): every notebook opens with a dark
+  Catppuccin-Mocha-style **visual roadmap** and every lesson opens with a
+  **lesson slide** showing its numbered section map, generated via
+  `from_scratch_lib.slides` (`show_notebook_roadmap`, `show_lesson_slide`).
+  Keep these figures original, offline, deterministic, and free of copied
+  book/repo assets; use bright pastel accents on dark cards and keep the
+  underlying teaching figures readable. Callout accents (🚨 Watch out,
+  👀 What to read, 💡 Why it matters) belong in the text after the exact
+  Markdown marker so heading and callout checks keep working.
 
 ### Code
 
