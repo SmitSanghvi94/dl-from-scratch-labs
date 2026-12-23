@@ -208,11 +208,15 @@ attention        (B, T, C)  ← causal mask hides the future
   Catppuccin-Mocha-style **visual roadmap** and every lesson opens with a
   **lesson slide** showing its numbered section map, generated via
   `from_scratch_lib.slides` (`show_notebook_roadmap`, `show_lesson_slide`).
-  Keep these figures original, offline, deterministic, and free of copied
-  book/repo assets; use bright pastel accents on dark cards and keep the
-  underlying teaching figures readable. Callout accents (🚨 Watch out,
-  👀 What to read, 💡 Why it matters) belong in the text after the exact
-  Markdown marker so heading and callout checks keep working.
+  The first notebook of each module also carries an original **module mental
+  model** flow (`show_mental_model`). Notebooks carry RISE `slideshow`
+  metadata (title, roadmap, mental model, and lesson-opener cells are slides;
+  setup/style are skipped; content cells are subslides). Keep these figures
+  original, offline, deterministic, and free of copied book/repo assets; use
+  bright pastel accents on dark cards and keep the underlying teaching figures
+  readable. Callout accents (🚨 Watch out, 👀 What to read, 💡 Why it matters)
+  belong in the text after the exact Markdown marker so heading and callout
+  checks keep working.
 
 ### Code
 

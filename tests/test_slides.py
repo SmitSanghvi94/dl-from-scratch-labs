@@ -40,8 +40,13 @@ def test_roadmap_and_lesson_slide_build_and_close(monkeypatch) -> None:
         ["Tensor axes", "Computation graphs", "Gradients"],
         "M1",
     )
-    assert len(shown) == 2
-    assert len(closed) == 2
+    slides.show_mental_model(
+        "Learning from data",
+        "M1",
+        ["Tensors", "Neuron", "Loss", "Prediction"],
+    )
+    assert len(shown) == 3
+    assert len(closed) == 3
     assert plt.get_fignums() == []
 
 
