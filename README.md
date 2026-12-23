@@ -30,6 +30,16 @@ graphs, and autograd, and builds a first neuron from them. Every later API is
 introduced at first use (see **New PyTorch features unlocked here** at the top of
 each notebook).
 
+## Presentation view (RISE)
+
+Every notebook carries dark Catppuccin-style visual slides (a notebook roadmap,
+a slide per lesson, and a module mental model in the first lesson of each module)
+plus RISE `slideshow` metadata. After `uv sync --all-groups`, open a notebook in
+JupyterLab and press **Ctrl+R** (or run **Start Presentation** from the command
+palette) to present it. Setup/style cells are skipped, lesson openers are slides,
+and the lesson content appears as vertical sub-slides; press **Ctrl+R** again to
+return to the notebook editor. The helper is in `src/from_scratch_lib/slides.py`.
+
 ## The course
 
 | Module | Theme |
