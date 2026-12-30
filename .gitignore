@@ -5,7 +5,7 @@ books/
 *.pdf
 
 # ---------------------------------------------------------------------------
-# Python / environments / caches
+# Python artifacts
 # ---------------------------------------------------------------------------
 __pycache__/
 *.py[cod]
@@ -13,12 +13,18 @@ __pycache__/
 build/
 dist/
 wheels/
+
+# Virtual environments & caches
 .venv/
 .venv*/
 venv/
 uv-cache/
+
+# Notebook state
 .ipynb_checkpoints/
 *.nbconvert.ipynb
+
+# Tests / lint caches
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
@@ -30,16 +36,6 @@ htmlcov/
 # ---------------------------------------------------------------------------
 artifacts/
 artifacts/tmp/
-artifacts/.gpu.lock
-tasks/.lock
-
-# Notebook runtime caches / outputs produced by running the new tracks
-**/data/
-MNIST_dataset/
-FashionMNIST_dataset/
-lightning_logs/
-.hf_cache/
-.cache/
 
 # Model weights / checkpoints / tokenizer blobs
 *.pth
@@ -50,8 +46,34 @@ lightning_logs/
 *.onnx
 *.gguf
 *.npz
+*.msgpack
 
-# editors / os
+# Dataset / download caches
+.cache/
+cache/
+data_cache/
+hf_cache/
+tiktoken_cache/
+tokenizer_cache/
+*.parquet
+*.arrow
+*.jsonl
+*.csv
+*.tsv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------------------------------------------------------------------------
+# Queue / process locks (owned by scripts/task_ctl.py)
+# ---------------------------------------------------------------------------
+tasks/.lock
+artifacts/.gpu.lock
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
 .vscode/
 .idea/
 .DS_Store
@@ -59,6 +81,6 @@ Thumbs.db
 desktop.ini
 *.swp
 
-# chainlit generated files
+# chainlit creates these on first import in some versions
 .chainlit/
 .files/

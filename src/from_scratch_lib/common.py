@@ -48,14 +48,34 @@ def find_repo_root(start: Path | None = None) -> Path:
     )
 
 
+def _artifacts_root() -> Path:
+    """Return the directory that holds run artifacts.
+
+    Inside a repo checkout this is ``<repo>/artifacts``. When the package is
+    installed outside a checkout (Google Colab, Kaggle) there is no
+    ``pyproject.toml`` above the working directory, so the session's writable
+    working folder is used instead: ``/content/artifacts`` on Colab,
+    ``/kaggle/working/artifacts`` on Kaggle, ``./artifacts`` elsewhere.
+    """
+    try:
+        return find_repo_root() / "artifacts"
+    except FileNotFoundError:
+        pass
+    if Path("/content").is_dir():
+        return Path("/content/artifacts")
+    if Path("/kaggle/working").is_dir():
+        return Path("/kaggle/working/artifacts")
+    return Path.cwd() / "artifacts"
+
+
 def get_artifacts_dir(subdir: str | None = None) -> Path:
-    """Create and return ``<repo>/artifacts[/subdir]``.
+    """Create and return ``<artifacts>/[subdir]``.
 
     All datasets, tokenizer files, checkpoints, and scratch fixtures belong here:
     the folder is gitignored, so a notebook can download or synthesise freely
     without polluting the course's tracked files.
     """
-    root = find_repo_root() / "artifacts"
+    root = _artifacts_root()
     if subdir:
         root = root / subdir
     root.mkdir(parents=True, exist_ok=True)

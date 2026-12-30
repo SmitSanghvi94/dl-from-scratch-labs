@@ -177,21 +177,34 @@ queued -> in_progress -> review -> in_review -> ready_to_integrate -> integratin
 Package `__init__.py` files are never listed in a task's `owned_files`; the
 Integrator owns them.
 
-## Content rules (non-negotiable)
+## Content rules (guidance)
 
-1. **Original prose only.** The PDFs define coverage and correctness; every
-   sentence, analogy, ASCII diagram, exercise, and comment is freshly written.
-2. **Executable, not illustrative.** Every notebook runs top-to-bottom on CPU in
-   under 60 s. `FAST_DEMO = True` is the default and must not need network access,
-   API keys, gated repos, or >20 MB downloads. Keep the faithful full-scale
-   configuration in the `else:` branch.
-3. **No invented outputs.** Every number, shape, dtype, loss, token, image size,
-   and metric quoted in Markdown must match executed stdout.
-4. **Offline fixtures.** For images, sequences, text, graphs, weights, or datasets,
-   synthesise a tiny deterministic fixture under `get_artifacts_dir()` that has the
-   same format, key names, and loader path as the real asset.
-5. **Device and reproducibility.** Import from `from_scratch_lib.common`; call
-   `set_seed(123)`, resolve `DEVICE = get_device()`, and print both.
-6. `books/` and governance files are never touched by workers.
+1. **Books lead, in fresh words.** Each notebook's explanation follows the
+   book passage that teaches the lesson (order of ideas, examples, terminology,
+   warnings), rewritten in original wording — never copied book text. Books are
+   not gospel: verify outdated or doubtful facts online with a fresh agent and
+   state the correct thing plainly, without meta labels.
+2. **Teach each concept once.** Overlapping books are deduplicated: use the
+   best treatment for the concept; fold important appendix material into the
+   normal flow. No provenance labels or callout boxes in the prose.
+3. **Code re-use follows licenses.** Verbatim reuse is fine for Apache-2.0
+   companion code (Raschka books) with notices in `THIRD_PARTY_NOTICES.md` and
+   `LICENSES/`. Deep Learning Crash Course has no license file: re-implement its
+   code and use its public datasets. No invented outputs: quoted numbers must
+   match executed stdout.
+4. **Mobile-first markdown.** Short paragraphs, no blockquotes/HTML boxes, no
+   wide tables, no poster/slide cards, phone-sized figures (~5.2 in wide),
+   lines wrapped near 75 characters.
+5. **Colab / Kaggle ready.** Each notebook starts with the install cell
+   (`pip install git+https://github.com/SmitSanghvi94/dl-from-scratch-labs@master`
+   when `from_scratch_lib` is missing); artifacts resolve to
+   `/content/artifacts` or `/kaggle/working/artifacts` via
+   `from_scratch_lib.common.get_artifacts_dir`. Internet is allowed for installs
+   and public downloads; no Drive dependency.
+6. **Author-faithful runtime.** Default to the authors' settings (no 60 s cap);
+   `get_device()` picks a GPU when present. `FAST_DEMO` remains an explicit
+   opt-in for quick runs. Call `set_seed(123)`, resolve `DEVICE = get_device()`
+   and print both. `books/` is read-only and never committed.
 
-The full cell contract and 10-point QA rubric are in `STYLE_GUIDE.md`.
+The full cell contract and QA rubric are in `STYLE_GUIDE.md` (updated guidance
+takes precedence where the two differ).
