@@ -7,17 +7,12 @@ mechanics of learning and the major architectures (MLPs, CNNs, autoencoders, RNN
 transformers, GANs, diffusion), and ends with modern LLM internals, reasoning models,
 RLVR/GRPO, distillation, and deployment.
 
-Three books in `books/` are used as references — not as a table of contents:
-
-1. *Deep Learning Crash Course* (fundamentals and hands-on projects)
-2. *Build a Large Language Model (From Scratch)* (LLM architecture and training)
-3. *Build a Reasoning Model (From Scratch)* (reasoning, RLVR, distillation)
-
-Explanations follow the three books closely — in the books' order, with their
-examples and voice — written in fresh wording. Code examples from the
-open-source companion repositories are reused where their licenses allow
-(see `THIRD_PARTY_NOTICES.md` and `LICENSES/`); everything else is written for
-this course.
+The course is one learning path from a single neuron to modern LLMs and
+reasoning models. Explanations are written in fresh wording and follow the
+source material closely in order, examples and voice. Code examples from
+open-source companion repositories are reused where their licenses allow (see
+`THIRD_PARTY_NOTICES.md` and `LICENSES/`); everything else is written for this
+course.
 
 ## Quick start
 
