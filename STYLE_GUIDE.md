@@ -45,6 +45,10 @@ reader has built the real thing with their own hands.
 
 ---
 
+## 2b. Teaching contract (supersedes older cell-order rules)
+
+Every notebook follows the **Teaching contract** in `AGENTS.md`: one book passage -> one tiny code cell -> one literal reading of the code and its output, repeated. Key values are quoted inline; every new library or matplotlib call is explained at first use; figures are phone-width; code cells are one idea with lines <= 60 chars. The five skills in `.agents/skills/` are used by trigger (formula bridge, shape trace, predict-first experiments, hint ladders, hygiene audit). Where older sections below conflict (for example the 60 s budget or offline-only defaults), the contract and the current `AGENTS.md` win.
+
 ## 3. Notebook anatomy (exact cell order)
 
 ### Cell 0 — Markdown: header

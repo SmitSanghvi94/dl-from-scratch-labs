@@ -177,6 +177,58 @@ queued -> in_progress -> review -> in_review -> ready_to_integrate -> integratin
 Package `__init__.py` files are never listed in a task's `owned_files`; the
 Integrator owns them.
 
+## Teaching contract (every notebook)
+
+Governing rhythm: **one book passage -> one tiny run -> one literal reading.**
+Follow the book's paragraph order in fresh words; cover a passage fully by
+adding cycles, never by compressing prose. Phone-first: short paragraphs, no
+blockquotes or wide tables or poster slides, code lines <= 60 chars, figures
+~5.2 in wide.
+
+Repeat for each idea:
+
+1. **Concept** — markdown in book order, every symbol defined on first use,
+   ending with a bolded one-line **So:** sentence. No hard word cap: split a
+   long passage into more cycles instead of truncating it.
+2. **API micro-lesson** (only when a new API, library call or matplotlib call
+   first appears) — two sentences, a 2-6 line toy cell, three lines reading its
+   shapes/dtypes. One new API per code cell; never teach an API for the first
+   time inside a model-building cell.
+3. **Code cell** — one idea; 5-20 lines typical (<= 12 for micro-lessons, 40
+   hard ceiling), lines <= 60 chars; print shape/dtype/device of every changed
+   tensor; assert beside the claim it checks; unexplained scaffolding lines
+   carry a short `# why` comment.
+4. **Reading this cell** — markdown immediately after every code cell: quote
+   the key executed values inline in backticks (exact, never rounded); use a
+   fenced stdout block only if <= 4 lines and <= 44 chars wide. One sentence
+   per non-trivial line naming the call and its effect; explain every printed
+   number or shape. Figures: explain every new plotting call the first time,
+   then axes, expected shape, what the picture shows. Formulas:
+   symbol -> variable -> shape map, sub-expression <-> code pairs, a tiny
+   hand-trace, and math-vs-code nuances (`dim`, row vs column, `eps`).
+5. **Predict first** — one concrete question (2-3 options) about the next
+   number, shape or plot; at checkpoints (1-3 per lesson) a safe scratch
+   experiment cell (fresh names, seconds on CPU, no upstream mutation) and a
+   debrief with the real result.
+
+Proportion rules: never 3+ markdown cells without code; never an API before its
+micro-lesson; never a code cell without its reading. Lesson close: 2-sentence
+Key Takeaway -> "Try it yourself" starter cell -> <details> hint ladder and
+solution -> wrap-up plus relative next-notebook link.
+
+Use the repository skills in `.agents/skills/` by trigger:
+
+- `concept-to-code-bridge`: every formula triplet.
+- `tensor-shape-visualizer`: every shape change or differing-shape elementwise op.
+- `ml-experiment-generator`: checkpoint and end-of-lesson ablations.
+- `socratic-ml-tutor`: graduated hint ladders in exercises.
+- `notebook-hygiene-auditor`: run `audit_notebook.py`, `nb_tool.py validate
+  --require-executed` and `check_course.py` before committing.
+
+Avoid: feature dumps followed by unrelated code cells; unexplained matplotlib
+or scaffolding; "as you can see"; invented outputs; two ideas in one cell;
+exercises needing untaught APIs; core explanation hidden in callouts.
+
 ## Content rules (guidance)
 
 1. **Books lead, in fresh words.** Each notebook's explanation follows the
