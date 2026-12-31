@@ -192,9 +192,12 @@ Integrator owns them.
    `LICENSES/`. Deep Learning Crash Course has no license file: re-implement its
    code and use its public datasets. No invented outputs: quoted numbers must
    match executed stdout.
-4. **Mobile-first markdown.** Short paragraphs, no blockquotes/HTML boxes, no
-   wide tables, no poster/slide cards, phone-sized figures (~5.2 in wide),
-   lines wrapped near 75 characters.
+4. **Mobile-first formatting.** Short paragraphs, no blockquotes/HTML boxes,
+   no wide tables, no poster/slide cards, phone-sized figures (~5.2 in wide),
+   lines wrapped near 75 characters. Code is split into small one-idea cells
+   with code lines <= 60 characters so nothing needs sideways scrolling.
+   Datasets are fetched with short download-and-cache cells rather than huge
+   embedded literals.
 5. **Colab / Kaggle ready.** Each notebook starts with the install cell
    (`pip install git+https://github.com/SmitSanghvi94/dl-from-scratch-labs@master`
    when `from_scratch_lib` is missing); artifacts resolve to
